@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:36:25.707Z",
+  "generatedAt": "2026-11-29T21:36:42.286Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,83 +76,45 @@
     }
   ],
   "totals": {
-    "fetched": 35,
+    "fetched": 32,
     "deduped": 24,
-    "new": 0,
+    "new": 2,
     "byKind": {
-      "official": 19,
-      "external": 5
+      "official": 21,
+      "external": 3
     }
   },
   "items": [
     {
-      "id": "7912312cc33bb5b1229098fe1892c7af14cfbe7f",
+      "id": "aa2d3d06dcb090bed64085a0f6f4faf16877e0ba",
       "company": "Microsoft",
       "sourceKind": "external",
       "sourceId": "external-microsoft-major",
       "sourceLabel": "Major External News - Microsoft",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGUweWw4Y2NIQUtVYmdIUHFaQkt6Y3cxZnBHVFBueFpuMjJxaDZCZEZLQS02TnZZX3pzcEUxLWM2N0tQQ0ZSQ1VxTlJ2RWoyLTdvWnJzaTFIa0xTektOMVQzWkdXZ1BGYzJGcGR5MGR5U1NjaUc1b1ZxNmZMUEpVRUdGbWdTTk9sbVNtZg?oc=5",
-      "title": "Judge Orders Release of OpenAI Engineer Accused of Secretly Recording Meetings",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemdNSjlnZzNrLVBDNXZ0M190eXl1TXB1akpmYkRRUWwyS3lQb2NzTlNrZG5yNlA2aXpWVkVKdC1hOFZhY1RXSHBHVjFaTmREV2JxbnhVQWc2T1JwcWQyTEpxem11S3lka1Y2VFIwbC1XSXpqZDFxZ3lwZXJWQkZXNjk5Z1lmZjctU3pvMFZiRU11Zw?oc=5",
+      "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
       "summary": "",
-      "publishedAt": "2026-11-24T01:36:37.000Z",
-      "publisher": "The New York Times",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 6,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "a3259d41f679654b56c8fcfe3e3ba024c1325c71",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN01LSjdJYUUteHQzTHdSV05vWFlYRUlFLWJDNFJ4R010dmMwX1NDcmNYM1IzZ0I0dHVrcWpVTGw0bnFiSTZ3dW9yZ19BWFZPZXRlVDlPbkhHNzJ2eWMzXzF5aGlqV05zbm9pYUMyUi1jZGxTdXROek9SQjdWTElDWDJjblo2UlNJaHNYaFRTWEtJeEdMdDNiNThxYXh0cDZzSGlJQWZkU3JVTnJMOW5HU243WQ?oc=5",
-      "title": "Pinterest announces partnership with Microsoft Ads",
-      "summary": "",
-      "publishedAt": "2026-11-23T21:10:29.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 6,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "6105ead950ef75e2503908921bbe6c614dc444c8",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0dTTDVDWmk0WWdoUjFkWkJQMDFoWVE4aUl5UFJqV01hMEZ1eEY1b2VVd041QThNLVQ3d3dQT19UZTVQU05yck9tQUMzb1E4bkgtTkpZN3RTU3RhaUw1TnRneWRTMWJ4SkVZdzNoNHlXTi1QX0U2YmxMNTlyWl9fbGVWS3hvX2xiaXFzX1VZUm5qZw?oc=5",
-      "title": "Why Cisco Fans May Look To ETFs After Its OpenAI Security Push",
-      "summary": "",
-      "publishedAt": "2026-11-24T12:10:37.000Z",
+      "publishedAt": "2026-11-29T18:06:23.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 4,
-        "reason": "Safety, security, or policy update"
+        "reason": "Trusted external coverage"
       }
     },
     {
-      "id": "01f2c80612a263a2c3bf7b58083df86ca8e6a1f7",
-      "company": "Anthropic",
+      "id": "6105ead950ef75e2503908921bbe6c614dc444c8",
+      "company": "Microsoft",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcG00NjY3R0Z5aTZDYkNMa2R3Q1F0blZvSHN5N1lGckwxa0R3LWdjc3ZIMFphcUxDdC1rWUVpVVNfN2VvOWJ3V09ELUNQQms1SzBBRWM2R0wxRGpFejc2b2k5MGNvb1lYT0xOcFE5S3ZiN0dFdEpSQkswWjlnMnZyU1BCQ095NG53U3RHMkJDZFowU28tcW9aS3RSMUcyeVlVc0E?oc=5",
-      "title": "Anthropic (ANT) Puts Claude Into Enterprise Security As Its AI Builds Successors",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0dTTDVDWmk0WWdoUjFkWkJQMDFoWVE4aUl5UFJqV01hMEZ1eEY1b2VVd041QThNLVQ3d3dQT19UZTVQU05yck9tQUMzb1E4bkgtTkpZN3RTU3RhaUw1TnRneWRTMWJ4SkVZdzNoNHlXTi1QX0U2YmxMNTlyWl9fbGVWS3hvX2xiaXFzX1VZUm5qZw?oc=5",
+      "title": "Why Cisco Fans May Look To ETFs After Its OpenAI Security Push",
       "summary": "",
-      "publishedAt": "2026-11-22T18:07:02.000Z",
+      "publishedAt": "2026-11-24T12:10:37.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
@@ -428,25 +390,6 @@
       }
     },
     {
-      "id": "de5cd1a6d51dc917ab910942b7b9fe70d73cd78c",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "title": "Perplexity and Intelligence",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "publishedAt": "2026-11-22T00:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
       "id": "10310c209328b333bcb74674a62790ce398884c7",
       "company": "Anthropic",
       "sourceKind": "official",
@@ -540,8 +483,104 @@
         "score": 1,
         "reason": "Routine official update"
       }
+    },
+    {
+      "id": "b76a749dab2b653813031b08c10f3c46ae5e91e3",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools",
+      "title": "Developer tools",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "b0d59d0ca7b39045f2d1ffda0415bcc4338380c0",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app",
+      "title": "Gemini app",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "dd1ac9ad528a63e3c57234d6ecc5b3cd0d8b9078",
+      "company": "Meta",
+      "sourceKind": "official",
+      "sourceId": "meta-newsroom",
+      "sourceLabel": "Meta Newsroom",
+      "homepageUrl": "https://about.fb.com/news/",
+      "url": "https://about.fb.com/news/2026/11/94-of-singapore-small-business-owners-surveyed-say-more-ai-guidance-is-needed",
+      "title": "94% of Singapore Small Business Owners Surveyed Say More AI Guidance Is Needed",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
     }
   ],
-  "newItems": [],
+  "newItems": [
+    {
+      "id": "aa2d3d06dcb090bed64085a0f6f4faf16877e0ba",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemdNSjlnZzNrLVBDNXZ0M190eXl1TXB1akpmYkRRUWwyS3lQb2NzTlNrZG5yNlA2aXpWVkVKdC1hOFZhY1RXSHBHVjFaTmREV2JxbnhVQWc2T1JwcWQyTEpxem11S3lka1Y2VFIwbC1XSXpqZDFxZ3lwZXJWQkZXNjk5Z1lmZjctU3pvMFZiRU11Zw?oc=5",
+      "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
+      "summary": "",
+      "publishedAt": "2026-11-29T18:06:23.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "b0d59d0ca7b39045f2d1ffda0415bcc4338380c0",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app",
+      "title": "Gemini app",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    }
+  ],
   "errors": []
 }
