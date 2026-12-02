@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:31:40.739Z",
+  "generatedAt": "2026-12-02T12:18:49.785Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,27 +76,27 @@
     }
   ],
   "totals": {
-    "fetched": 34,
+    "fetched": 36,
     "deduped": 24,
-    "new": 6,
+    "new": 8,
     "byKind": {
-      "official": 20,
-      "external": 4
+      "official": 18,
+      "external": 6
     }
   },
   "items": [
     {
-      "id": "785621b8b6b8baf9bb9518621f32df42364863a2",
+      "id": "4fb92e9cfa0339cf1a39d77bb240e1e099983326",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5",
-      "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGNlYXFZTFpsQ1ljYkdPbDJTOUhsdHJfTW9oaklKbDFKU2VvakxLSDBvZGJJVFVjSk0wRXVfeFhQMzhsQTlSdVBIY3VxR3RIR0hiOEdwWnFtd25rLVBJUG1WaVViWDlfX0k2RjQ3R0ltdVpBcmQ3aDAxU0NTMXpjLTNISWt1bHZIazRrMVh6QU9veXRlZWtIV1hZSG41UQ?oc=5",
+      "title": "Amazon, OpenAI announce expanded cybersecurity partnership",
       "summary": "",
-      "publishedAt": "2026-11-30T09:51:51.000Z",
-      "publisher": "Reuters",
+      "publishedAt": "2026-12-01T16:42:00.000Z",
+      "publisher": "CNBC",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -105,98 +105,98 @@
       }
     },
     {
-      "id": "164bc5eb0ed19a9ca7926eaa2323ac9473dc9d47",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlJqemhJZmU5M3BDNW0zTGFONmdWaVNraHh3T0o4bzhETUl4Wng4NTJ0Z2ZqeFZReUVfQjRYWHdIelBnX2I4ZDZnQUt0ZFFUZ0drLU1rVWh3a19keFdNTE5SbDE5Q2JpV1hrQ3JKNWZocGQzVTNRbG9ZMGJ2ZWE5dVhKWjVQZnJ0eVM3dkhkblpfS3VvN2RBWGxOaWt6YXhCYU1IQmdBZDdZWkRJamcw?oc=5",
-      "title": "Nvidia imposes restrictions on foreign chip buyers as Anthropic CEO calls for export controls",
-      "summary": "",
-      "publishedAt": "2026-11-30T16:14:27.000Z",
-      "publisher": "NBC News",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "aa2d3d06dcb090bed64085a0f6f4faf16877e0ba",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemdNSjlnZzNrLVBDNXZ0M190eXl1TXB1akpmYkRRUWwyS3lQb2NzTlNrZG5yNlA2aXpWVkVKdC1hOFZhY1RXSHBHVjFaTmREV2JxbnhVQWc2T1JwcWQyTEpxem11S3lka1Y2VFIwbC1XSXpqZDFxZ3lwZXJWQkZXNjk5Z1lmZjctU3pvMFZiRU11Zw?oc=5",
-      "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
-      "summary": "",
-      "publishedAt": "2026-11-29T18:06:23.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "6105ead950ef75e2503908921bbe6c614dc444c8",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0dTTDVDWmk0WWdoUjFkWkJQMDFoWVE4aUl5UFJqV01hMEZ1eEY1b2VVd041QThNLVQ3d3dQT19UZTVQU05yck9tQUMzb1E4bkgtTkpZN3RTU3RhaUw1TnRneWRTMWJ4SkVZdzNoNHlXTi1QX0U2YmxMNTlyWl9fbGVWS3hvX2xiaXFzX1VZUm5qZw?oc=5",
-      "title": "Why Cisco Fans May Look To ETFs After Its OpenAI Security Push",
-      "summary": "",
-      "publishedAt": "2026-11-24T12:10:37.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
+      "id": "574d73863e278ecf03a82d84050cc1ce8b927592",
       "company": "OpenAI",
       "sourceKind": "official",
       "sourceId": "openai-newsroom",
       "sourceLabel": "OpenAI Newsroom",
       "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "important",
-        "score": 4,
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "47c7b40db6f4aaf7b8e8adb8e35e112f0aa6b458",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTV1RlhONU8tZDFjR04tU2NmRUZNM3QxcExBb2JtYkNNMlJiNVJmZ1hiZ2twYmIxRzlqeVpaUnBtRktxX2lFeDhRalhxQWVQcWdhS2V1Z3dLbGtZcnNtekM2dHE3MmE1anlUSHBwTDF2TDh0ak9zaWtLdWVjOU94cDZodWhTNHNlUzc5LWFGc0RIVGY4ZFlfNlNwLTd4TFhEZ25VZWRQR3RjZw?oc=5",
+      "title": "Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact",
+      "summary": "",
+      "publishedAt": "2026-12-01T23:24:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
         "reason": "Safety, security, or policy update"
       }
     },
     {
-      "id": "5ace9de0dfdb0aed5363d94a10bee7ce5859d750",
-      "company": "Meta",
-      "sourceKind": "official",
-      "sourceId": "meta-newsroom",
-      "sourceLabel": "Meta Newsroom",
-      "homepageUrl": "https://about.fb.com/news/",
-      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
-      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
-      "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control",
-      "publishedAt": "2026-11-24T06:00:40.000Z",
-      "publisher": "",
+      "id": "7b159a9642eb73537fd0235c11c40eda3490e266",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjBVSUhad1h2U2dMZ1VpbmVWbjJnNWdDVmZBRFN1UTJYOTJfVTZGV0xZTUlQbzhmdFhJLS1YRE1hVVNFVVZxVFBUZklNV3NaQ0IzbDRjQlN6OGVHSUJuYjN5OWxaSEExNVFIcF9TblFNSGRHRm1SM3NCOE5EbG44ZHNfSHdfWjRiSXVscndyc1JvVzRTd2RPd18yQ1c?oc=5",
+      "title": "OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center",
+      "summary": "",
+      "publishedAt": "2026-12-02T00:53:00.000Z",
+      "publisher": "The Information",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 4,
-        "reason": "Flagship model or product launch"
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "5d194b7e20b18290bdf70e2b61810642db058eb6",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn?oc=5",
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "summary": "",
+      "publishedAt": "2026-12-01T22:37:56.000Z",
+      "publisher": "CNBC",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "4a0bceac51fc3f9d7624e2bc62b8676cd61c0a28",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQamplTm1PXzFKSkVXd0RZdEE3VzlUTnFuM3lsdWNmaXZpaDZPak5fbU5PSVN3YnpWNHk5S1NoekJCX3NObnRObUtsamJPYldud0dJVHRRbGZiSExIY0dSUENiakt6WEpmdVhSVnZoVUpQY1dvVXFJMGwwNEpFeGdSaGh4SnpGakF3WGNDMTlJbFhGNU9MejZVaTVEOER5TGVyQnYwTERCcw?oc=5",
+      "title": "OpenAI Reportedly Reduces Funding Target to $20 Billion as Investors Reassess $1.25 Trillion Valuation",
+      "summary": "",
+      "publishedAt": "2026-12-01T11:06:58.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
       }
     },
     {
@@ -219,6 +219,63 @@
       }
     },
     {
+      "id": "5ace9de0dfdb0aed5363d94a10bee7ce5859d750",
+      "company": "Meta",
+      "sourceKind": "official",
+      "sourceId": "meta-newsroom",
+      "sourceLabel": "Meta Newsroom",
+      "homepageUrl": "https://about.fb.com/news/",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
+      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "aa2d3d06dcb090bed64085a0f6f4faf16877e0ba",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemdNSjlnZzNrLVBDNXZ0M190eXl1TXB1akpmYkRRUWwyS3lQb2NzTlNrZG5yNlA2aXpWVkVKdC1hOFZhY1RXSHBHVjFaTmREV2JxbnhVQWc2T1JwcWQyTEpxem11S3lka1Y2VFIwbC1XSXpqZDFxZ3lwZXJWQkZXNjk5Z1lmZjctU3pvMFZiRU11Zw?oc=5",
+      "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
+      "summary": "",
+      "publishedAt": "2026-11-29T18:06:23.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "0a209611f4bf5e69587c051e2d1888a6bf73320f",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
       "id": "bfe2889e22dfdeff08f1441e6bbb0fa7f71d70c6",
       "company": "Google",
       "sourceKind": "official",
@@ -238,22 +295,41 @@
       }
     },
     {
-      "id": "a0fc52c7c407bf11d8b68ccf62e1b5e671a984b4",
+      "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "6ce110d5a1432a5a1a95690262d8acaa3ca4ec28",
       "company": "Microsoft",
       "sourceKind": "official",
       "sourceId": "microsoft-ai",
       "sourceLabel": "Microsoft AI",
       "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/emea/features/how-kier-groups-louisa-finlay-is-using-copilot-to-drive-safety-and-productivity-in-the-construction-industry",
-      "title": "Read the story titled How Kier Group’s Louisa Finlay is using Copilot to drive safety and productivity in the construction industry",
-      "summary": "",
-      "publishedAt": null,
+      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot",
+      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "summary": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "publishedAt": "2026-12-01T20:48:14.000Z",
       "publisher": "",
-      "discoveryMethod": "anchor",
+      "discoveryMethod": "feed",
       "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Safety, security, or policy update"
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
       }
     },
     {
@@ -273,82 +349,6 @@
         "bucket": "digest",
         "score": 2,
         "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "647f53f50f8d82bbfd7b21d4c59782b6acf60dc5",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders",
-      "title": "See what 5 builders are making with Gemini 4 Neon",
-      "summary": "See five projects builders created with Gemini 4 Neon, from a glowing 3D Earth and Three.js butterflies to an interactive black hole.",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "3c6728c1bfd198791155e7911f8c578086a9a218",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "publishedAt": "2026-11-24T13:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "f3aa9260f1094b3713b95db83158321ea63632fb",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "title": "Searching for distant planets with Astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "publishedAt": "2026-11-24T11:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "bdeaaf77ada1b1994c34c6e20afd27c4b456b3ec",
-      "company": "Meta",
-      "sourceKind": "official",
-      "sourceId": "meta-newsroom",
-      "sourceLabel": "Meta Newsroom",
-      "homepageUrl": "https://about.fb.com/news/",
-      "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control",
-      "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
-      "summary": "Muse, Meta&#8217;s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps yo...",
-      "publishedAt": "2026-11-24T06:00:04.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
       }
     },
     {
@@ -544,17 +544,17 @@
   ],
   "newItems": [
     {
-      "id": "785621b8b6b8baf9bb9518621f32df42364863a2",
+      "id": "4fb92e9cfa0339cf1a39d77bb240e1e099983326",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5",
-      "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGNlYXFZTFpsQ1ljYkdPbDJTOUhsdHJfTW9oaklKbDFKU2VvakxLSDBvZGJJVFVjSk0wRXVfeFhQMzhsQTlSdVBIY3VxR3RIR0hiOEdwWnFtd25rLVBJUG1WaVViWDlfX0k2RjQ3R0ltdVpBcmQ3aDAxU0NTMXpjLTNISWt1bHZIazRrMVh6QU9veXRlZWtIV1hZSG41UQ?oc=5",
+      "title": "Amazon, OpenAI announce expanded cybersecurity partnership",
       "summary": "",
-      "publishedAt": "2026-11-30T09:51:51.000Z",
-      "publisher": "Reuters",
+      "publishedAt": "2026-12-01T16:42:00.000Z",
+      "publisher": "CNBC",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -563,17 +563,55 @@
       }
     },
     {
-      "id": "164bc5eb0ed19a9ca7926eaa2323ac9473dc9d47",
+      "id": "574d73863e278ecf03a82d84050cc1ce8b927592",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "47c7b40db6f4aaf7b8e8adb8e35e112f0aa6b458",
       "company": "Anthropic",
       "sourceKind": "external",
       "sourceId": "external-anthropic-major",
       "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlJqemhJZmU5M3BDNW0zTGFONmdWaVNraHh3T0o4bzhETUl4Wng4NTJ0Z2ZqeFZReUVfQjRYWHdIelBnX2I4ZDZnQUt0ZFFUZ0drLU1rVWh3a19keFdNTE5SbDE5Q2JpV1hrQ3JKNWZocGQzVTNRbG9ZMGJ2ZWE5dVhKWjVQZnJ0eVM3dkhkblpfS3VvN2RBWGxOaWt6YXhCYU1IQmdBZDdZWkRJamcw?oc=5",
-      "title": "Nvidia imposes restrictions on foreign chip buyers as Anthropic CEO calls for export controls",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTV1RlhONU8tZDFjR04tU2NmRUZNM3QxcExBb2JtYkNNMlJiNVJmZ1hiZ2twYmIxRzlqeVpaUnBtRktxX2lFeDhRalhxQWVQcWdhS2V1Z3dLbGtZcnNtekM2dHE3MmE1anlUSHBwTDF2TDh0ak9zaWtLdWVjOU94cDZodWhTNHNlUzc5LWFGc0RIVGY4ZFlfNlNwLTd4TFhEZ25VZWRQR3RjZw?oc=5",
+      "title": "Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact",
       "summary": "",
-      "publishedAt": "2026-11-30T16:14:27.000Z",
-      "publisher": "NBC News",
+      "publishedAt": "2026-12-01T23:24:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "7b159a9642eb73537fd0235c11c40eda3490e266",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjBVSUhad1h2U2dMZ1VpbmVWbjJnNWdDVmZBRFN1UTJYOTJfVTZGV0xZTUlQbzhmdFhJLS1YRE1hVVNFVVZxVFBUZklNV3NaQ0IzbDRjQlN6OGVHSUJuYjN5OWxaSEExNVFIcF9TblFNSGRHRm1SM3NCOE5EbG44ZHNfSHdfWjRiSXVscndyc1JvVzRTd2RPd18yQ1c?oc=5",
+      "title": "OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center",
+      "summary": "",
+      "publishedAt": "2026-12-02T00:53:00.000Z",
+      "publisher": "The Information",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -582,35 +620,54 @@
       }
     },
     {
-      "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "publisher": "",
+      "id": "5d194b7e20b18290bdf70e2b61810642db058eb6",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn?oc=5",
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "summary": "",
+      "publishedAt": "2026-12-01T22:37:56.000Z",
+      "publisher": "CNBC",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 4,
-        "reason": "Safety, security, or policy update"
+        "reason": "Trusted external coverage"
       }
     },
     {
-      "id": "bfe2889e22dfdeff08f1441e6bbb0fa7f71d70c6",
+      "id": "4a0bceac51fc3f9d7624e2bc62b8676cd61c0a28",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQamplTm1PXzFKSkVXd0RZdEE3VzlUTnFuM3lsdWNmaXZpaDZPak5fbU5PSVN3YnpWNHk5S1NoekJCX3NObnRObUtsamJPYldud0dJVHRRbGZiSExIY0dSUENiakt6WEpmdVhSVnZoVUpQY1dvVXFJMGwwNEpFeGdSaGh4SnpGakF3WGNDMTlJbFhGNU9MejZVaTVEOER5TGVyQnYwTERCcw?oc=5",
+      "title": "OpenAI Reportedly Reduces Funding Target to $20 Billion as Investors Reassess $1.25 Trillion Valuation",
+      "summary": "",
+      "publishedAt": "2026-12-01T11:06:58.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "0a209611f4bf5e69587c051e2d1888a6bf73320f",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "title": "How agents are reshaping software engineering",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+      "publishedAt": "2026-12-01T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -620,40 +677,21 @@
       }
     },
     {
-      "id": "2c69a856ecbec7beed9dda4250b4219ab2cc7362",
-      "company": "Google",
+      "id": "6ce110d5a1432a5a1a95690262d8acaa3ca4ec28",
+      "company": "Microsoft",
       "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models",
-      "title": "Gemini models",
-      "summary": "",
-      "publishedAt": null,
+      "sourceId": "microsoft-ai",
+      "sourceLabel": "Microsoft AI",
+      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
+      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot",
+      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "summary": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "publishedAt": "2026-12-01T20:48:14.000Z",
       "publisher": "",
-      "discoveryMethod": "anchor",
+      "discoveryMethod": "feed",
       "classification": {
         "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "4f0a06af6891b32ffe6b63d1ab961bfeb507408b",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook",
-      "title": "Gemini Notebook",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
+        "score": 2,
         "reason": "Routine official update"
       }
     }
