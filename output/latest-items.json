@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:18:49.785Z",
+  "generatedAt": "2026-12-03T16:21:27.900Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,31 +76,107 @@
     }
   ],
   "totals": {
-    "fetched": 36,
+    "fetched": 38,
     "deduped": 24,
-    "new": 8,
+    "new": 14,
     "byKind": {
-      "official": 18,
-      "external": 6
+      "official": 17,
+      "external": 7
     }
   },
   "items": [
     {
-      "id": "4fb92e9cfa0339cf1a39d77bb240e1e099983326",
+      "id": "b3b94ae173f8f3d84427e8442d44180410b49520",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGNlYXFZTFpsQ1ljYkdPbDJTOUhsdHJfTW9oaklKbDFKU2VvakxLSDBvZGJJVFVjSk0wRXVfeFhQMzhsQTlSdVBIY3VxR3RIR0hiOEdwWnFtd25rLVBJUG1WaVViWDlfX0k2RjQ3R0ltdVpBcmQ3aDAxU0NTMXpjLTNISWt1bHZIazRrMVh6QU9veXRlZWtIV1hZSG41UQ?oc=5",
-      "title": "Amazon, OpenAI announce expanded cybersecurity partnership",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONlVYd1FEZmhtZ0ZOcWphaXpla1dQSEp5TDVTUnE0V1hDZXlveWZFNVkxRjFfZld3dlhqRFJNZFlFT3ZGZlBSbkQxb0pKV2pzTkNKVllLbXZPdUhOeDh3am1sZS1RTW9VbGl0X3BmQVo3ckRmVlloUFVLaDhDczM5ZmhqVVhTVk9LZGYtMWNUN3J6RGVK?oc=5",
+      "title": "OpenAI and Future renew strategic partnership on specialist content",
       "summary": "",
-      "publishedAt": "2026-12-01T16:42:00.000Z",
-      "publisher": "CNBC",
+      "publishedAt": "2026-12-03T13:47:00.000Z",
+      "publisher": "Yahoo Finance Singapore",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
         "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "3ce9bc02de21b7175ae41d1f581dc6a518432de4",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1hQSTZJR3VwTDlHSHNEVU5IdmdtOHBpYXRYdkVDamNDbzZUcGxoTm9mZ00xMFJoUkV4a2plNVhDVHhmN0txM3hiX0ZqbGh5VHpYbEtHZklzV21hdU9mT2NsQkxGSHQtcWItbV9zbnJ4VmtoUFdTWlRBbUREYVA4R2VmbnNMd05fRVNCNy1PdFdFQ3RRQ1Fn?oc=5",
+      "title": "Sam Altman’s Olive Branch to Elon Musk? OpenAI Reverses Cursor Ban, Restores Model Access Under New SpaceX Deal",
+      "summary": "",
+      "publishedAt": "2026-12-03T11:30:28.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "651d6bf23c3860ea8de0c4ddf11dad7eefe306f5",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONUQ2WThUUG0zblZMX2ZlT0k4WWFPWHpqMWVWQUNlZXpIVWs3bXZIUW5Mb0NkMF9PYjRPcVV2aENJUGFfV2NXTGljZ0MyZ1NBTThYUnVXVFZTWHdONW1Bc1VVNUpwSGFaem1pakRHbm96TmFFd0pzYnZkczhVYjdjMFJlaGRVLW5DMzIwRkREMHRRR2FkdEw2THBEN0oxMTBL?oc=5",
+      "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+      "summary": "",
+      "publishedAt": "2026-12-02T22:32:16.000Z",
+      "publisher": "Reuters",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "068c98b269b7296f0eda7bd5c3150c10b4679df7",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczl6QmZwclZHM1pvN0lYVGJzNDA2dGdIZ3U1TG16LUFKa1cxNDFkVDI3VGVkSXdWanpOQUJQbE84elBxd0N0TlY4VWk3aV9yYnNrUW1SODhsT2NzXzJVbFB2ZGx3ZkxaT0xGRk94cm1RZU1OTy01V1pwak4tMS1HYjNfdC0wdVZGSjUzcHVaNXM3M1FFMEJ4OFBMX0llVWFTbVl2ZExpS0c5VkFXZWZZ?oc=5",
+      "title": "Salesforce announces OpenAI partnership, stock sinks on guidance",
+      "summary": "",
+      "publishedAt": "2026-12-02T21:51:59.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "a7ba952ed867e5a71a7be750b8ccc5a136672cef",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
         "reason": "Corporate move or major external event"
       }
     },
@@ -124,16 +200,16 @@
       }
     },
     {
-      "id": "47c7b40db6f4aaf7b8e8adb8e35e112f0aa6b458",
-      "company": "Anthropic",
+      "id": "28c2b37d4799cbbba3b037e2775e9d5ac7e31bbb",
+      "company": "Microsoft",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTV1RlhONU8tZDFjR04tU2NmRUZNM3QxcExBb2JtYkNNMlJiNVJmZ1hiZ2twYmIxRzlqeVpaUnBtRktxX2lFeDhRalhxQWVQcWdhS2V1Z3dLbGtZcnNtekM2dHE3MmE1anlUSHBwTDF2TDh0ak9zaWtLdWVjOU94cDZodWhTNHNlUzc5LWFGc0RIVGY4ZFlfNlNwLTd4TFhEZ25VZWRQR3RjZw?oc=5",
-      "title": "Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmwyTGJyb014Rll6cEdUcGNNdFNMTzhKaTN6NUxYN0RRUU5nR01DM3pqY0ZDUWVTWGl5NWlCSmw1dzFsY2xiMWlFUUpGamhUX1daWVExU3Y1VnRoQ2ZyUl9GbU4xa2xySnQ0NTZEM1NPTm9Nc05BdGlpWk12UExDREdZQnRkTkJ3ZGJJUFhOTXIwalVuaUlPaWlGQ2hxNzFTTDl6XzRR?oc=5",
+      "title": "Microsoft Stock Faces A Quantum Security Test Alongside Cloud And AI Infrastructure",
       "summary": "",
-      "publishedAt": "2026-12-01T23:24:00.000Z",
+      "publishedAt": "2026-12-03T15:12:43.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
@@ -143,17 +219,36 @@
       }
     },
     {
-      "id": "7b159a9642eb73537fd0235c11c40eda3490e266",
+      "id": "bef04c4cd1bf5227610cc568e35d496d833a7c22",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "90a282f500e3bed85a8eecc100a4d9b1d0785e20",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjBVSUhad1h2U2dMZ1VpbmVWbjJnNWdDVmZBRFN1UTJYOTJfVTZGV0xZTUlQbzhmdFhJLS1YRE1hVVNFVVZxVFBUZklNV3NaQ0IzbDRjQlN6OGVHSUJuYjN5OWxaSEExNVFIcF9TblFNSGRHRm1SM3NCOE5EbG44ZHNfSHdfWjRiSXVscndyc1JvVzRTd2RPd18yQ1c?oc=5",
-      "title": "OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmwybGZ6NE5yZk96eFVJenZ1c3NnenZ4cnpvMWM3akRJblkzS2RRay03TEZBc1FOMkRlaTVMZlVUcFRKTWhmNERTZDRWTFNFZ0NFZk5PTVNvZ2hqaGlzdE9RM1Z6dmVEaFhvZ3dCcjA3TVFoREprZG8yTVlZZDJIZkNneF9USkotVXd5S1lLZWhMem1wcER3Wkp3?oc=5",
+      "title": "OpenAI and Elon Musk’s SpaceX Strike a Surprise AI Coding Deal",
       "summary": "",
-      "publishedAt": "2026-12-02T00:53:00.000Z",
-      "publisher": "The Information",
+      "publishedAt": "2026-12-03T13:37:22.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -162,35 +257,16 @@
       }
     },
     {
-      "id": "5d194b7e20b18290bdf70e2b61810642db058eb6",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn?oc=5",
-      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-      "summary": "",
-      "publishedAt": "2026-12-01T22:37:56.000Z",
-      "publisher": "CNBC",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "4a0bceac51fc3f9d7624e2bc62b8676cd61c0a28",
+      "id": "6eadd5eda429f210f0878937df14a06715e27b97",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQamplTm1PXzFKSkVXd0RZdEE3VzlUTnFuM3lsdWNmaXZpaDZPak5fbU5PSVN3YnpWNHk5S1NoekJCX3NObnRObUtsamJPYldud0dJVHRRbGZiSExIY0dSUENiakt6WEpmdVhSVnZoVUpQY1dvVXFJMGwwNEpFeGdSaGh4SnpGakF3WGNDMTlJbFhGNU9MejZVaTVEOER5TGVyQnYwTERCcw?oc=5",
-      "title": "OpenAI Reportedly Reduces Funding Target to $20 Billion as Investors Reassess $1.25 Trillion Valuation",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblhIYTNHS2JuWW82RE9INl9wQ2dZUktvbVJZWWlLVnpPMEo4Q0dEdHhBMDZkV2hSNVV3VjBwZ01wRGdGXzQtSVhpQmpQOHBGU3Z0enlack0zTG1Tam9aQUo5WE1RSE44WVdYSWsydjg3WDNxZFkwcTF4SGZrdndXOU1iYkU1RVFTbl9weFlHMzVwLTVHQjkwSDdxbVpsbk0?oc=5",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "summary": "",
-      "publishedAt": "2026-12-01T11:06:58.000Z",
+      "publishedAt": "2026-12-03T02:10:00.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
@@ -238,22 +314,41 @@
       }
     },
     {
-      "id": "aa2d3d06dcb090bed64085a0f6f4faf16877e0ba",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemdNSjlnZzNrLVBDNXZ0M190eXl1TXB1akpmYkRRUWwyS3lQb2NzTlNrZG5yNlA2aXpWVkVKdC1hOFZhY1RXSHBHVjFaTmREV2JxbnhVQWc2T1JwcWQyTEpxem11S3lka1Y2VFIwbC1XSXpqZDFxZ3lwZXJWQkZXNjk5Z1lmZjctU3pvMFZiRU11Zw?oc=5",
-      "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
-      "summary": "",
-      "publishedAt": "2026-11-29T18:06:23.000Z",
-      "publisher": "Yahoo Finance",
+      "id": "f2921a4160401be42a4d31b053a4f89959b12001",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 3,
-        "reason": "Trusted external coverage"
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "78decc669fd848c3e8e9aaaa91a4930d088f0f01",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia",
+      "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
       }
     },
     {
@@ -267,25 +362,6 @@
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
       "publishedAt": "2026-12-01T17:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "bfe2889e22dfdeff08f1441e6bbb0fa7f71d70c6",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "title": "How agents are reshaping software engineering",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -314,6 +390,63 @@
       }
     },
     {
+      "id": "cd9cee1b0154392958d94b76aa3cb6d4737e5df0",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "summary": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "97eeb16efc6f3bb58aa1dd101b9045238002c017",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "472e764eb88a464dfe06092658e962e337314572",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
       "id": "6ce110d5a1432a5a1a95690262d8acaa3ca4ec28",
       "company": "Microsoft",
       "sourceKind": "official",
@@ -330,6 +463,25 @@
         "bucket": "digest",
         "score": 2,
         "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "bfe2889e22dfdeff08f1441e6bbb0fa7f71d70c6",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Technical or research update"
       }
     },
     {
@@ -388,173 +540,21 @@
         "score": 1,
         "reason": "Routine official update"
       }
-    },
-    {
-      "id": "87253efedaff810e9e069125a5f7f7cc952dd69f",
-      "company": "Anthropic",
-      "sourceKind": "official",
-      "sourceId": "anthropic-news",
-      "sourceLabel": "Anthropic News",
-      "homepageUrl": "https://www.anthropic.com/news",
-      "url": "https://www.anthropic.com/news/singapore-office-opening",
-      "title": "Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "26f5049650b43a59d73f96eb79b5070801d88f60",
-      "company": "Anthropic",
-      "sourceKind": "official",
-      "sourceId": "anthropic-news",
-      "sourceLabel": "Anthropic News",
-      "homepageUrl": "https://www.anthropic.com/news",
-      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
-      "title": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "9f2dde650fe4660cd91f6f528574306888952f6f",
-      "company": "Anthropic",
-      "sourceKind": "official",
-      "sourceId": "anthropic-news",
-      "sourceLabel": "Anthropic News",
-      "homepageUrl": "https://www.anthropic.com/news",
-      "url": "https://www.anthropic.com/news/claude-frontier-academy",
-      "title": "Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "b76a749dab2b653813031b08c10f3c46ae5e91e3",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools",
-      "title": "Developer tools",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "b0d59d0ca7b39045f2d1ffda0415bcc4338380c0",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app",
-      "title": "Gemini app",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "2c69a856ecbec7beed9dda4250b4219ab2cc7362",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models",
-      "title": "Gemini models",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "4f0a06af6891b32ffe6b63d1ab961bfeb507408b",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook",
-      "title": "Gemini Notebook",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "dd1ac9ad528a63e3c57234d6ecc5b3cd0d8b9078",
-      "company": "Meta",
-      "sourceKind": "official",
-      "sourceId": "meta-newsroom",
-      "sourceLabel": "Meta Newsroom",
-      "homepageUrl": "https://about.fb.com/news/",
-      "url": "https://about.fb.com/news/2026/11/94-of-singapore-small-business-owners-surveyed-say-more-ai-guidance-is-needed",
-      "title": "94% of Singapore Small Business Owners Surveyed Say More AI Guidance Is Needed",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
     }
   ],
   "newItems": [
     {
-      "id": "4fb92e9cfa0339cf1a39d77bb240e1e099983326",
+      "id": "b3b94ae173f8f3d84427e8442d44180410b49520",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGNlYXFZTFpsQ1ljYkdPbDJTOUhsdHJfTW9oaklKbDFKU2VvakxLSDBvZGJJVFVjSk0wRXVfeFhQMzhsQTlSdVBIY3VxR3RIR0hiOEdwWnFtd25rLVBJUG1WaVViWDlfX0k2RjQ3R0ltdVpBcmQ3aDAxU0NTMXpjLTNISWt1bHZIazRrMVh6QU9veXRlZWtIV1hZSG41UQ?oc=5",
-      "title": "Amazon, OpenAI announce expanded cybersecurity partnership",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONlVYd1FEZmhtZ0ZOcWphaXpla1dQSEp5TDVTUnE0V1hDZXlveWZFNVkxRjFfZld3dlhqRFJNZFlFT3ZGZlBSbkQxb0pKV2pzTkNKVllLbXZPdUhOeDh3am1sZS1RTW9VbGl0X3BmQVo3ckRmVlloUFVLaDhDczM5ZmhqVVhTVk9LZGYtMWNUN3J6RGVK?oc=5",
+      "title": "OpenAI and Future renew strategic partnership on specialist content",
       "summary": "",
-      "publishedAt": "2026-12-01T16:42:00.000Z",
-      "publisher": "CNBC",
+      "publishedAt": "2026-12-03T13:47:00.000Z",
+      "publisher": "Yahoo Finance Singapore",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -563,16 +563,73 @@
       }
     },
     {
-      "id": "574d73863e278ecf03a82d84050cc1ce8b927592",
+      "id": "3ce9bc02de21b7175ae41d1f581dc6a518432de4",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1hQSTZJR3VwTDlHSHNEVU5IdmdtOHBpYXRYdkVDamNDbzZUcGxoTm9mZ00xMFJoUkV4a2plNVhDVHhmN0txM3hiX0ZqbGh5VHpYbEtHZklzV21hdU9mT2NsQkxGSHQtcWItbV9zbnJ4VmtoUFdTWlRBbUREYVA4R2VmbnNMd05fRVNCNy1PdFdFQ3RRQ1Fn?oc=5",
+      "title": "Sam Altman’s Olive Branch to Elon Musk? OpenAI Reverses Cursor Ban, Restores Model Access Under New SpaceX Deal",
+      "summary": "",
+      "publishedAt": "2026-12-03T11:30:28.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "651d6bf23c3860ea8de0c4ddf11dad7eefe306f5",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONUQ2WThUUG0zblZMX2ZlT0k4WWFPWHpqMWVWQUNlZXpIVWs3bXZIUW5Mb0NkMF9PYjRPcVV2aENJUGFfV2NXTGljZ0MyZ1NBTThYUnVXVFZTWHdONW1Bc1VVNUpwSGFaem1pakRHbm96TmFFd0pzYnZkczhVYjdjMFJlaGRVLW5DMzIwRkREMHRRR2FkdEw2THBEN0oxMTBL?oc=5",
+      "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+      "summary": "",
+      "publishedAt": "2026-12-02T22:32:16.000Z",
+      "publisher": "Reuters",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "068c98b269b7296f0eda7bd5c3150c10b4679df7",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczl6QmZwclZHM1pvN0lYVGJzNDA2dGdIZ3U1TG16LUFKa1cxNDFkVDI3VGVkSXdWanpOQUJQbE84elBxd0N0TlY4VWk3aV9yYnNrUW1SODhsT2NzXzJVbFB2ZGx3ZkxaT0xGRk94cm1RZU1OTy01V1pwak4tMS1HYjNfdC0wdVZGSjUzcHVaNXM3M1FFMEJ4OFBMX0llVWFTbVl2ZExpS0c5VkFXZWZZ?oc=5",
+      "title": "Salesforce announces OpenAI partnership, stock sinks on guidance",
+      "summary": "",
+      "publishedAt": "2026-12-02T21:51:59.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "a7ba952ed867e5a71a7be750b8ccc5a136672cef",
       "company": "OpenAI",
       "sourceKind": "official",
       "sourceId": "openai-newsroom",
       "sourceLabel": "OpenAI Newsroom",
       "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -582,16 +639,16 @@
       }
     },
     {
-      "id": "47c7b40db6f4aaf7b8e8adb8e35e112f0aa6b458",
-      "company": "Anthropic",
+      "id": "28c2b37d4799cbbba3b037e2775e9d5ac7e31bbb",
+      "company": "Microsoft",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTV1RlhONU8tZDFjR04tU2NmRUZNM3QxcExBb2JtYkNNMlJiNVJmZ1hiZ2twYmIxRzlqeVpaUnBtRktxX2lFeDhRalhxQWVQcWdhS2V1Z3dLbGtZcnNtekM2dHE3MmE1anlUSHBwTDF2TDh0ak9zaWtLdWVjOU94cDZodWhTNHNlUzc5LWFGc0RIVGY4ZFlfNlNwLTd4TFhEZ25VZWRQR3RjZw?oc=5",
-      "title": "Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmwyTGJyb014Rll6cEdUcGNNdFNMTzhKaTN6NUxYN0RRUU5nR01DM3pqY0ZDUWVTWGl5NWlCSmw1dzFsY2xiMWlFUUpGamhUX1daWVExU3Y1VnRoQ2ZyUl9GbU4xa2xySnQ0NTZEM1NPTm9Nc05BdGlpWk12UExDREdZQnRkTkJ3ZGJJUFhOTXIwalVuaUlPaWlGQ2hxNzFTTDl6XzRR?oc=5",
+      "title": "Microsoft Stock Faces A Quantum Security Test Alongside Cloud And AI Infrastructure",
       "summary": "",
-      "publishedAt": "2026-12-01T23:24:00.000Z",
+      "publishedAt": "2026-12-03T15:12:43.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
@@ -601,54 +658,35 @@
       }
     },
     {
-      "id": "7b159a9642eb73537fd0235c11c40eda3490e266",
+      "id": "bef04c4cd1bf5227610cc568e35d496d833a7c22",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "90a282f500e3bed85a8eecc100a4d9b1d0785e20",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjBVSUhad1h2U2dMZ1VpbmVWbjJnNWdDVmZBRFN1UTJYOTJfVTZGV0xZTUlQbzhmdFhJLS1YRE1hVVNFVVZxVFBUZklNV3NaQ0IzbDRjQlN6OGVHSUJuYjN5OWxaSEExNVFIcF9TblFNSGRHRm1SM3NCOE5EbG44ZHNfSHdfWjRiSXVscndyc1JvVzRTd2RPd18yQ1c?oc=5",
-      "title": "OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmwybGZ6NE5yZk96eFVJenZ1c3NnenZ4cnpvMWM3akRJblkzS2RRay03TEZBc1FOMkRlaTVMZlVUcFRKTWhmNERTZDRWTFNFZ0NFZk5PTVNvZ2hqaGlzdE9RM1Z6dmVEaFhvZ3dCcjA3TVFoREprZG8yTVlZZDJIZkNneF9USkotVXd5S1lLZWhMem1wcER3Wkp3?oc=5",
+      "title": "OpenAI and Elon Musk’s SpaceX Strike a Surprise AI Coding Deal",
       "summary": "",
-      "publishedAt": "2026-12-02T00:53:00.000Z",
-      "publisher": "The Information",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "5d194b7e20b18290bdf70e2b61810642db058eb6",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcm8tTjk0dm96cmh0bDZjd05fRGRCLTJmQmlCc2FRMFVlaEN5dGIyVWNmZUpTSWdyMlFPQWIzUXlwWkdXbFRIOW1LcEZjTWFPbllScWtPOUF2YkYyLThLUDJESU85bWFvRlh0bmd0YVJvR0xhTC1qZm96Q0NzVkdOdDZn?oc=5",
-      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-      "summary": "",
-      "publishedAt": "2026-12-01T22:37:56.000Z",
-      "publisher": "CNBC",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "4a0bceac51fc3f9d7624e2bc62b8676cd61c0a28",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQamplTm1PXzFKSkVXd0RZdEE3VzlUTnFuM3lsdWNmaXZpaDZPak5fbU5PSVN3YnpWNHk5S1NoekJCX3NObnRObUtsamJPYldud0dJVHRRbGZiSExIY0dSUENiakt6WEpmdVhSVnZoVUpQY1dvVXFJMGwwNEpFeGdSaGh4SnpGakF3WGNDMTlJbFhGNU9MejZVaTVEOER5TGVyQnYwTERCcw?oc=5",
-      "title": "OpenAI Reportedly Reduces Funding Target to $20 Billion as Investors Reassess $1.25 Trillion Valuation",
-      "summary": "",
-      "publishedAt": "2026-12-01T11:06:58.000Z",
+      "publishedAt": "2026-12-03T13:37:22.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
@@ -658,16 +696,35 @@
       }
     },
     {
-      "id": "0a209611f4bf5e69587c051e2d1888a6bf73320f",
-      "company": "Google",
+      "id": "6eadd5eda429f210f0878937df14a06715e27b97",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQblhIYTNHS2JuWW82RE9INl9wQ2dZUktvbVJZWWlLVnpPMEo4Q0dEdHhBMDZkV2hSNVV3VjBwZ01wRGdGXzQtSVhpQmpQOHBGU3Z0enlack0zTG1Tam9aQUo5WE1RSE44WVdYSWsydjg3WDNxZFkwcTF4SGZrdndXOU1iYkU1RVFTbl9weFlHMzVwLTVHQjkwSDdxbVpsbk0?oc=5",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "",
+      "publishedAt": "2026-12-03T02:10:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "f2921a4160401be42a4d31b053a4f89959b12001",
+      "company": "OpenAI",
       "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
-      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -677,16 +734,73 @@
       }
     },
     {
-      "id": "6ce110d5a1432a5a1a95690262d8acaa3ca4ec28",
-      "company": "Microsoft",
+      "id": "78decc669fd848c3e8e9aaaa91a4930d088f0f01",
+      "company": "Google",
       "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot",
-      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-      "summary": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-      "publishedAt": "2026-12-01T20:48:14.000Z",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia",
+      "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "cd9cee1b0154392958d94b76aa3cb6d4737e5df0",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "summary": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "97eeb16efc6f3bb58aa1dd101b9045238002c017",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "472e764eb88a464dfe06092658e962e337314572",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
