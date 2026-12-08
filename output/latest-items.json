@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:39:41.965Z",
+  "generatedAt": "2026-12-08T03:24:08.161Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -78,29 +78,48 @@
   "totals": {
     "fetched": 39,
     "deduped": 24,
-    "new": 2,
+    "new": 7,
     "byKind": {
-      "official": 16,
-      "external": 8
+      "official": 15,
+      "external": 9
     }
   },
   "items": [
     {
-      "id": "b27c282d8833c405402b8cb0144e771546ebf705",
-      "company": "Microsoft",
+      "id": "4a360c6a1f899e0652d3239db8e64241b3e563e4",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uVjM4enNTdWgxRXhEUThiUFZMVENhV2VmZ1Z2Znd1WDk4ZmlWbVVXZDhYWFBUaExPWUEzSHI4S3Yyb3BLVXk1VFFFMWgzcWtjSzdaWWlaYXNsNk5OaERpcGFwMnoxTWdZX3hvUlZWUUdFOG4wZHAwdF9BUlAwZw?oc=5",
-      "title": "AI Stocks Crash on OpenAI ARR, Core Scientific CEO Interview, Nebius Vineland Data Center Lawsuit",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjlhN1NSaU81eFk3TzNpRmxnLW9tWDVhNzByWEJXNVl4eE9QdVFVT3JjcDB3S3hoYmJFZU9yN3dYMTRudWpSUTltemFYaTRFbXl4dVZuNkQ5a242dVZ3UG95VXpZdjFOMm1OUVZQV2FaZWhyZnFGU1BvUzJzQ1BSOGdlS1BiNTNMVUpSTm5taFEyTF9uazdDMVo4amVtSVVLODVwTTVmaGU5T1FfSUxwOEVqaXpkeFgtc2ZMUXFQandBd3M?oc=5",
+      "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
       "summary": "",
-      "publishedAt": "2026-12-04T20:59:52.000Z",
+      "publishedAt": "2026-12-07T15:11:51.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 6,
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "f644c294d85f8f3636263fc3da2b5f7b6f668ca6",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFgzYkRNbk42ZG0xUEtQX0dNOUpOaThURFMtdGc2Z1RHM2plYmhYeUhKbVVKTVJqNE5tbnQ3QUdNZ002aFgzSzBHcHVtbGlna1llck55c1VDS25IczNfRDR5X1BacmFXU1RqQTN1VjRpMHdsT1ExYUhfY1dBMEQyYUU5ZVAzMjViRHAw?oc=5",
+      "title": "Bloomsbury Publishing Receives £7.2 Million Initial Payment From Anthropic Settlement",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:02:49.000Z",
+      "publisher": "Yahoo Finance UK",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
         "reason": "Corporate move or major external event"
       }
     },
@@ -124,22 +143,41 @@
       }
     },
     {
-      "id": "604611c96b5957908407a1d58e40c4f21e28d959",
-      "company": "OpenAI",
+      "id": "068c98b269b7296f0eda7bd5c3150c10b4679df7",
+      "company": "Microsoft",
       "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFhTZjVrdHpPTE1ycF9NTldSUl9nOUhXbVJXYlNnYnZoSnc4WkdaSVpYY1ZnSnVycFk5SjRPajNqS2JfWFhmdkVIajhoaW1MNkJkNlJBZEd3Q21yRXhjS1A3OE1VXzFFVkZvdGFjRXJuSXV0aGhvR0lhYllyNk9CU1RtdTBSRkhaS1hJLUZlNDNRQzNVNEZCcDRDNWt3MVFSYzQ5ZG5xbzVWaGI5VHVWenFJY2dVQQ?oc=5",
-      "title": "Anthropic and OpenAI speed up plans for new security to 2027 'from several years out'",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczl6QmZwclZHM1pvN0lYVGJzNDA2dGdIZ3U1TG16LUFKa1cxNDFkVDI3VGVkSXdWanpOQUJQbE84elBxd0N0TlY4VWk3aV9yYnNrUW1SODhsT2NzXzJVbFB2ZGx3ZkxaT0xGRk94cm1RZU1OTy01V1pwak4tMS1HYjNfdC0wdVZGSjUzcHVaNXM3M1FFMEJ4OFBMX0llVWFTbVl2ZExpS0c5VkFXZWZZ?oc=5",
+      "title": "Salesforce announces OpenAI partnership, stock sinks on guidance",
       "summary": "",
-      "publishedAt": "2026-12-05T23:16:00.000Z",
-      "publisher": "Fortune",
+      "publishedAt": "2026-12-02T21:51:59.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "84c676fec84ae494dd251b93a13515770aa1a1a8",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
         "score": 5,
-        "reason": "Safety, security, or policy update"
+        "reason": "Flagship model or product launch"
       }
     },
     {
@@ -162,22 +200,60 @@
       }
     },
     {
-      "id": "ad703442e39015fac7205a927c5429ceccb199a5",
-      "company": "Microsoft",
+      "id": "127753270f88bf4826d27065bea25edc2597bdac",
+      "company": "Meta",
       "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQm5faTIxMW9BdmlpVm9qT3Y2UzBmaUZEaTFPUjZNdVJET2FzY0NvRWd3VHBIUEJsX2s0Ry1nMmhDWnBOUy1mOWdYXzZlMTdmRG9EbXU2SEtFTGxQRDNfQ2xPdlZHUTdTMzNBakdDQk8xdFR1b0FUX3d3UVlxUzFkTWhnQ2thX0dXd3pmZ1psQ3NSQWJFRkVIT1o0MUEzenkteVlsMVZScW15MzB5?oc=5",
-      "title": "OpenAI’s Dour Revenue Report Sours Nascent AI Recovery",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OeGgtcy1ZUVhJNHg4eVVOcWdLenBGUHRybjNsN0tXZ1JVWmFZaHZIZmg0RU9KUW02S0JxNTV1b1hBZld3TDJxcFRaN2RzUm1icW1fYjdWazhVRmFfb2o3cHVWdnJHb2haZU9jS3ZSYzNpUkxPMjRyZlJ4UQ?oc=5",
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
       "summary": "",
-      "publishedAt": "2026-12-04T22:42:04.000Z",
-      "publisher": "Bloomberg",
+      "publishedAt": "2026-12-08T01:06:58.000Z",
+      "publisher": "The New York Times",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 4,
         "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "e3a525ab1b945b64b2e7cf0337648dc940050744",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXhLeEdfMnBFcGg3TDQwQzdLZE1XWkptYjFkWDJJSlhMa2FFVmlnT3JNUVBuNmZhcERZOU9ybVNlVkdQdVNwZE4xT0ZrZWtfUlY5eV9Fel9GM0NzenlUeFhHekM3WVlSVXVjTFZoZkw5cmtkX082amlxLUtLTGRDSEUtNlJwYzAyQzJma0RWSFFhUk9nR004dEhjYkliNHJBYTFIVTFOSQ?oc=5",
+      "title": "Residents want more from Meta's Huntsville data center",
+      "summary": "",
+      "publishedAt": "2026-12-07T12:18:56.000Z",
+      "publisher": "Axios",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "604611c96b5957908407a1d58e40c4f21e28d959",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFhTZjVrdHpPTE1ycF9NTldSUl9nOUhXbVJXYlNnYnZoSnc4WkdaSVpYY1ZnSnVycFk5SjRPajNqS2JfWFhmdkVIajhoaW1MNkJkNlJBZEd3Q21yRXhjS1A3OE1VXzFFVkZvdGFjRXJuSXV0aGhvR0lhYllyNk9CU1RtdTBSRkhaS1hJLUZlNDNRQzNVNEZCcDRDNWt3MVFSYzQ5ZG5xbzVWaGI5VHVWenFJY2dVQQ?oc=5",
+      "title": "Anthropic and OpenAI speed up plans for new security to 2027 ‘from several years out’",
+      "summary": "",
+      "publishedAt": "2026-12-05T23:16:00.000Z",
+      "publisher": "Fortune",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Safety, security, or policy update"
       }
     },
     {
@@ -192,25 +268,6 @@
       "summary": "",
       "publishedAt": "2026-12-04T15:17:51.000Z",
       "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "d8258d3c04b4cf526e8a68359f98f5053ec1f96b",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWVyTHFUbnJpclRSdkhHRzJ5OFJCeER4cS1jOHloY2M4S1VjNnAxWDR2T0lRUmUxME9rd25yRzNXZkVtaWRHX0x2UGFoLVp2c21pTmt5M3BacU1ta0pwR2h0UHduclVoVmdpbjdzSGZ1ZFhrRFBiTGpsR1BYLUxLbHlVUDRyTlNSZDE0?oc=5",
-      "title": "A viral TikTok about Copilot leaking layoffs is a joke. Security experts say the risk is real",
-      "summary": "",
-      "publishedAt": "2026-12-03T19:03:00.000Z",
-      "publisher": "Fortune",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -333,36 +390,17 @@
       }
     },
     {
-      "id": "c08cc7c4d753e9f534d7050b3daa2bcf235534e7",
+      "id": "1b94bef10c5099a547920826fb9930e5182fa2af",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmhRcUxZc1phY3BWS2dOdVhQU0htSDFWUUVXTkgzWmQ1cjVtWTdhdWVjRm9ITWdNQXF1UlVYd01lazR2M051VkJPdUpqTXdvQ2NyUl9XWkFwRkpwd21iX2Q3TTRrRURIUVJHSUxNdFlrd3paUWpBV1lyT21MOGYwcDJhbHNYRU5DVWtCVU1Mc0M2VUhl?oc=5",
-      "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVRoTk83blJReXBmYXk1SEljcGdpSGpxZXIxM0xMeUNTbjVJNC10ajNMZVZmY293SWMzZXp2WkdtSERqVnVPUlhFNHl5X2NUcTFJenpJWGZ1VFVaa2JyRUhvMUFYTGhWX0dueWV6anJJdmRNOVlESkN3Y2RacXp4cGtYRzd4OTFrLW15b2twSUNNRkpsUm5kT1h0eWFTeXRtZ3RYYk5GaXE?oc=5",
+      "title": "Watch OpenAI Board Chair, Sierra Founder Talks AI Capital, Cyber Threats",
       "summary": "",
-      "publishedAt": "2026-12-04T19:25:19.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "4f5eee755b302341b9ef11c0b4d78edba9a95a6a",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFFTRk9rd09vbnY2YnhfZVQ2alRrb3JRaTFEZzJVMzdEa0ctbkRYR2RJTVpGdDN1YV84Wmg5d2lnOU1vWU16WWltME00VHlIZUkxcEFUbTl5MWdKS2tVOUFiVlNNTmNwdDNuYU1fYk5Jd1dOeGpWZl9jWUNCUzNXZ1QzQ2t0bml5c0lFV3ZKcTJraVRoTzkwUFpR?oc=5",
-      "title": "Elon Musk’s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI’s Revenue Report Hits Chip Stocks",
-      "summary": "",
-      "publishedAt": "2026-12-04T16:55:58.000Z",
-      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "publisher": "Bloomberg.com",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -390,16 +428,16 @@
       }
     },
     {
-      "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
-      "company": "OpenAI",
+      "id": "538d73ca52941c080f5f2d2f000cdf60c7e6d2a4",
+      "company": "Meta",
       "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "sourceId": "meta-newsroom",
+      "sourceLabel": "Meta Newsroom",
+      "homepageUrl": "https://about.fb.com/news/",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta’s personal AI agent is availa...",
+      "publishedAt": "2026-12-07T14:00:55.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -428,6 +466,25 @@
       }
     },
     {
+      "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
       "id": "9d208886566157201476ec2257b0891d4e120b65",
       "company": "OpenAI",
       "sourceKind": "official",
@@ -438,6 +495,25 @@
       "title": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "publishedAt": "2026-12-04T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "4a57e168e7b471da4c9d594a77a6bbe62fca9745",
+      "company": "Microsoft",
+      "sourceKind": "official",
+      "sourceId": "microsoft-ai",
+      "sourceLabel": "Microsoft AI",
+      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
+      "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey",
+      "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
+      "summary": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -464,121 +540,140 @@
         "score": 1,
         "reason": "Routine official update"
       }
-    },
+    }
+  ],
+  "newItems": [
     {
-      "id": "ec02305e0a9f653f902d59c1f46764504f499b78",
+      "id": "4a360c6a1f899e0652d3239db8e64241b3e563e4",
       "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "publisher": "",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjlhN1NSaU81eFk3TzNpRmxnLW9tWDVhNzByWEJXNVl4eE9QdVFVT3JjcDB3S3hoYmJFZU9yN3dYMTRudWpSUTltemFYaTRFbXl4dVZuNkQ5a242dVZ3UG95VXpZdjFOMm1OUVZQV2FaZWhyZnFGU1BvUzJzQ1BSOGdlS1BiNTNMVUpSTm5taFEyTF9uazdDMVo4amVtSVVLODVwTTVmaGU5T1FfSUxwOEVqaXpkeFgtc2ZMUXFQandBd3M?oc=5",
+      "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+      "summary": "",
+      "publishedAt": "2026-12-07T15:11:51.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
       }
     },
     {
-      "id": "cd9cee1b0154392958d94b76aa3cb6d4737e5df0",
+      "id": "f644c294d85f8f3636263fc3da2b5f7b6f668ca6",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFgzYkRNbk42ZG0xUEtQX0dNOUpOaThURFMtdGc2Z1RHM2plYmhYeUhKbVVKTVJqNE5tbnQ3QUdNZ002aFgzSzBHcHVtbGlna1llck55c1VDS25IczNfRDR5X1BacmFXU1RqQTN1VjRpMHdsT1ExYUhfY1dBMEQyYUU5ZVAzMjViRHAw?oc=5",
+      "title": "Bloomsbury Publishing Receives £7.2 Million Initial Payment From Anthropic Settlement",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:02:49.000Z",
+      "publisher": "Yahoo Finance UK",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "84c676fec84ae494dd251b93a13515770aa1a1a8",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects",
-      "title": "See what 14 builders are making with Gemini 4 models",
-      "summary": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
-      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
       }
     },
     {
-      "id": "97eeb16efc6f3bb58aa1dd101b9045238002c017",
-      "company": "OpenAI",
+      "id": "127753270f88bf4826d27065bea25edc2597bdac",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OeGgtcy1ZUVhJNHg4eVVOcWdLenBGUHRybjNsN0tXZ1JVWmFZaHZIZmg0RU9KUW02S0JxNTV1b1hBZld3TDJxcFRaN2RzUm1icW1fYjdWazhVRmFfb2o3cHVWdnJHb2haZU9jS3ZSYzNpUkxPMjRyZlJ4UQ?oc=5",
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "summary": "",
+      "publishedAt": "2026-12-08T01:06:58.000Z",
+      "publisher": "The New York Times",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "e3a525ab1b945b64b2e7cf0337648dc940050744",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXhLeEdfMnBFcGg3TDQwQzdLZE1XWkptYjFkWDJJSlhMa2FFVmlnT3JNUVBuNmZhcERZOU9ybVNlVkdQdVNwZE4xT0ZrZWtfUlY5eV9Fel9GM0NzenlUeFhHekM3WVlSVXVjTFZoZkw5cmtkX082amlxLUtLTGRDSEUtNlJwYzAyQzJma0RWSFFhUk9nR004dEhjYkliNHJBYTFIVTFOSQ?oc=5",
+      "title": "Residents want more from Meta's Huntsville data center",
+      "summary": "",
+      "publishedAt": "2026-12-07T12:18:56.000Z",
+      "publisher": "Axios",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "538d73ca52941c080f5f2d2f000cdf60c7e6d2a4",
+      "company": "Meta",
       "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "sourceId": "meta-newsroom",
+      "sourceLabel": "Meta Newsroom",
+      "homepageUrl": "https://about.fb.com/news/",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta’s personal AI agent is availa...",
+      "publishedAt": "2026-12-07T14:00:55.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "digest",
-        "score": 1,
+        "score": 2,
         "reason": "Routine official update"
       }
     },
     {
-      "id": "6ce110d5a1432a5a1a95690262d8acaa3ca4ec28",
+      "id": "4a57e168e7b471da4c9d594a77a6bbe62fca9745",
       "company": "Microsoft",
       "sourceKind": "official",
       "sourceId": "microsoft-ai",
       "sourceLabel": "Microsoft AI",
       "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot",
-      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-      "summary": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-      "publishedAt": "2026-12-01T20:48:14.000Z",
+      "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey",
+      "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
+      "summary": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "digest",
         "score": 1,
         "reason": "Routine official update"
-      }
-    }
-  ],
-  "newItems": [
-    {
-      "id": "604611c96b5957908407a1d58e40c4f21e28d959",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFhTZjVrdHpPTE1ycF9NTldSUl9nOUhXbVJXYlNnYnZoSnc4WkdaSVpYY1ZnSnVycFk5SjRPajNqS2JfWFhmdkVIajhoaW1MNkJkNlJBZEd3Q21yRXhjS1A3OE1VXzFFVkZvdGFjRXJuSXV0aGhvR0lhYllyNk9CU1RtdTBSRkhaS1hJLUZlNDNRQzNVNEZCcDRDNWt3MVFSYzQ5ZG5xbzVWaGI5VHVWenFJY2dVQQ?oc=5",
-      "title": "Anthropic and OpenAI speed up plans for new security to 2027 'from several years out'",
-      "summary": "",
-      "publishedAt": "2026-12-05T23:16:00.000Z",
-      "publisher": "Fortune",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "c08cc7c4d753e9f534d7050b3daa2bcf235534e7",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmhRcUxZc1phY3BWS2dOdVhQU0htSDFWUUVXTkgzWmQ1cjVtWTdhdWVjRm9ITWdNQXF1UlVYd01lazR2M051VkJPdUpqTXdvQ2NyUl9XWkFwRkpwd21iX2Q3TTRrRURIUVJHSUxNdFlrd3paUWpBV1lyT21MOGYwcDJhbHNYRU5DVWtCVU1Mc0M2VUhl?oc=5",
-      "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
-      "summary": "",
-      "publishedAt": "2026-12-04T19:25:19.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
       }
     }
   ],
