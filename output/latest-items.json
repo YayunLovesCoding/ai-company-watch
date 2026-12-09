@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:24:08.161Z",
+  "generatedAt": "2026-12-09T00:34:27.587Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,46 +76,27 @@
     }
   ],
   "totals": {
-    "fetched": 39,
+    "fetched": 36,
     "deduped": 24,
     "new": 7,
     "byKind": {
-      "official": 15,
-      "external": 9
+      "official": 16,
+      "external": 8
     }
   },
   "items": [
     {
-      "id": "4a360c6a1f899e0652d3239db8e64241b3e563e4",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjlhN1NSaU81eFk3TzNpRmxnLW9tWDVhNzByWEJXNVl4eE9QdVFVT3JjcDB3S3hoYmJFZU9yN3dYMTRudWpSUTltemFYaTRFbXl4dVZuNkQ5a242dVZ3UG95VXpZdjFOMm1OUVZQV2FaZWhyZnFGU1BvUzJzQ1BSOGdlS1BiNTNMVUpSTm5taFEyTF9uazdDMVo4amVtSVVLODVwTTVmaGU5T1FfSUxwOEVqaXpkeFgtc2ZMUXFQandBd3M?oc=5",
-      "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
-      "summary": "",
-      "publishedAt": "2026-12-07T15:11:51.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "f644c294d85f8f3636263fc3da2b5f7b6f668ca6",
+      "id": "7fbfe8e3ce2a222dc8a53d966b990561ed81ef34",
       "company": "Anthropic",
       "sourceKind": "external",
       "sourceId": "external-anthropic-major",
       "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFgzYkRNbk42ZG0xUEtQX0dNOUpOaThURFMtdGc2Z1RHM2plYmhYeUhKbVVKTVJqNE5tbnQ3QUdNZ002aFgzSzBHcHVtbGlna1llck55c1VDS25IczNfRDR5X1BacmFXU1RqQTN1VjRpMHdsT1ExYUhfY1dBMEQyYUU5ZVAzMjViRHAw?oc=5",
-      "title": "Bloomsbury Publishing Receives £7.2 Million Initial Payment From Anthropic Settlement",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0txUTBwejVLd0xBNHN2TXVpc25aODZPeW9jZXFyRFd1THZWWGRzQzRheHQ2WTMwU1NsM1RFMkdFOVpBNzdyN2hvbjJiYm9GMmZobWk4NkRmVjM4SEViZVI5d083cVhLTUxhWE16R2Etb003cXNrUGw3azVoQzNScHdIbHBrZVdiN0w0Slctd3liZmZCNnZneTlLVGRNa1ZiX0h0N0ZKX182ek0?oc=5",
+      "title": "Intuit Expands Anthropic Partnership With Launch of QuickBooks and Accounting Plugins for Claude AI",
       "summary": "",
-      "publishedAt": "2026-12-07T08:02:49.000Z",
-      "publisher": "Yahoo Finance UK",
+      "publishedAt": "2026-12-08T14:23:38.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -162,6 +143,44 @@
       }
     },
     {
+      "id": "9d8294588bf0e28a92444706b015aaf9698e2fb7",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "cf0f43770c62817452db880942d3160181440db3",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
       "id": "84c676fec84ae494dd251b93a13515770aa1a1a8",
       "company": "Google",
       "sourceKind": "official",
@@ -181,22 +200,22 @@
       }
     },
     {
-      "id": "a7ba952ed867e5a71a7be750b8ccc5a136672cef",
+      "id": "1ea284714009c26426f98286861ea6139e0ed7d3",
       "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "publishedAt": "2026-12-02T01:05:00.000Z",
-      "publisher": "",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnVPY3pLLWhkTk50bGNsSXRfYjBYWEt0bEIxSGdraHUwVFBWWFdxRjl6dTRNVFh6cnlsYk1UaF9aMk1pamk1aENvMjZuMWtwNnd0QmVCTGVyaFR2R3NTOWdVZ3o4Q2ZoWEF6cWhwaHdiOVJ3MWJfOHljQV9mM29RSzNnNTc2Wlpvelk0LVBaRWJHaHlhVU16QWpJNExkRlFRZjlz?oc=5",
+      "title": "Jim Cramer Weighed Selling Microsoft Before Its OpenAI Deal Changed",
+      "summary": "",
+      "publishedAt": "2026-12-08T18:42:27.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Corporate move or major external event"
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
       }
     },
     {
@@ -257,25 +276,6 @@
       }
     },
     {
-      "id": "a7b04e4111508ef8edc55f7da5acaa9af1d58a18",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDNCNGh5SzNNakFnbEJtRC05UGNENTBSWXA1SEtRNjdRamwzT2hnXzQ2MXQ1QUNOLU1JU0FjR19iNkxJMVlWWTFVZ1ZMWjNsc3B1Yy0yMjRsRjhsSjgxRG5FeU1RUlVLZml3NUc3a00wS0owT1NhVUNhQ3dMQmN1bl9KbnBDMWpFQW5jRjJGNThSU0hwZVNOMU53?oc=5",
-      "title": "Anthropic (ANT) Stock May Trade Below Fair Value After Quantum Security News",
-      "summary": "",
-      "publishedAt": "2026-12-04T15:17:51.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
       "id": "36c7f1e7a273fa44ba9d3edaa113730565ef3f43",
       "company": "Google",
       "sourceKind": "official",
@@ -305,44 +305,6 @@
       "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
       "summary": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
       "publishedAt": "2026-12-03T17:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "42823a19708e3071f464bc6fcfafa75f2fce1f74",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "bef04c4cd1bf5227610cc568e35d496d833a7c22",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
-      "publishedAt": "2026-12-02T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -425,6 +387,63 @@
         "bucket": "important",
         "score": 3,
         "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "ec45af51734cda0c20c4991edeaa350f572e5e1a",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
+      "title": "Create comics with Gemini Notebook.",
+      "summary": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "babec62046a1ec5f591da217de991acff076d684",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
       }
     },
     {
@@ -521,39 +540,20 @@
         "score": 1,
         "reason": "Routine official update"
       }
-    },
-    {
-      "id": "62820b412c1173c9bb0e82eef9a993263486c321",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "title": "3 Gemini holiday trends",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "publisher": "and prompts to try",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
     }
   ],
   "newItems": [
     {
-      "id": "4a360c6a1f899e0652d3239db8e64241b3e563e4",
-      "company": "OpenAI",
+      "id": "7fbfe8e3ce2a222dc8a53d966b990561ed81ef34",
+      "company": "Anthropic",
       "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjlhN1NSaU81eFk3TzNpRmxnLW9tWDVhNzByWEJXNVl4eE9QdVFVT3JjcDB3S3hoYmJFZU9yN3dYMTRudWpSUTltemFYaTRFbXl4dVZuNkQ5a242dVZ3UG95VXpZdjFOMm1OUVZQV2FaZWhyZnFGU1BvUzJzQ1BSOGdlS1BiNTNMVUpSTm5taFEyTF9uazdDMVo4amVtSVVLODVwTTVmaGU5T1FfSUxwOEVqaXpkeFgtc2ZMUXFQandBd3M?oc=5",
-      "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0txUTBwejVLd0xBNHN2TXVpc25aODZPeW9jZXFyRFd1THZWWGRzQzRheHQ2WTMwU1NsM1RFMkdFOVpBNzdyN2hvbjJiYm9GMmZobWk4NkRmVjM4SEViZVI5d083cVhLTUxhWE16R2Etb003cXNrUGw3azVoQzNScHdIbHBrZVdiN0w0Slctd3liZmZCNnZneTlLVGRNa1ZiX0h0N0ZKX182ek0?oc=5",
+      "title": "Intuit Expands Anthropic Partnership With Launch of QuickBooks and Accounting Plugins for Claude AI",
       "summary": "",
-      "publishedAt": "2026-12-07T15:11:51.000Z",
+      "publishedAt": "2026-12-08T14:23:38.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
@@ -563,35 +563,35 @@
       }
     },
     {
-      "id": "f644c294d85f8f3636263fc3da2b5f7b6f668ca6",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFgzYkRNbk42ZG0xUEtQX0dNOUpOaThURFMtdGc2Z1RHM2plYmhYeUhKbVVKTVJqNE5tbnQ3QUdNZ002aFgzSzBHcHVtbGlna1llck55c1VDS25IczNfRDR5X1BacmFXU1RqQTN1VjRpMHdsT1ExYUhfY1dBMEQyYUU5ZVAzMjViRHAw?oc=5",
-      "title": "Bloomsbury Publishing Receives £7.2 Million Initial Payment From Anthropic Settlement",
-      "summary": "",
-      "publishedAt": "2026-12-07T08:02:49.000Z",
-      "publisher": "Yahoo Finance UK",
+      "id": "9d8294588bf0e28a92444706b015aaf9698e2fb7",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 7,
+        "score": 6,
         "reason": "Corporate move or major external event"
       }
     },
     {
-      "id": "84c676fec84ae494dd251b93a13515770aa1a1a8",
+      "id": "cf0f43770c62817452db880942d3160181440db3",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -601,17 +601,17 @@
       }
     },
     {
-      "id": "127753270f88bf4826d27065bea25edc2597bdac",
-      "company": "Meta",
+      "id": "1ea284714009c26426f98286861ea6139e0ed7d3",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OeGgtcy1ZUVhJNHg4eVVOcWdLenBGUHRybjNsN0tXZ1JVWmFZaHZIZmg0RU9KUW02S0JxNTV1b1hBZld3TDJxcFRaN2RzUm1icW1fYjdWazhVRmFfb2o3cHVWdnJHb2haZU9jS3ZSYzNpUkxPMjRyZlJ4UQ?oc=5",
-      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnVPY3pLLWhkTk50bGNsSXRfYjBYWEt0bEIxSGdraHUwVFBWWFdxRjl6dTRNVFh6cnlsYk1UaF9aMk1pamk1aENvMjZuMWtwNnd0QmVCTGVyaFR2R3NTOWdVZ3o4Q2ZoWEF6cWhwaHdiOVJ3MWJfOHljQV9mM29RSzNnNTc2Wlpvelk0LVBaRWJHaHlhVU16QWpJNExkRlFRZjlz?oc=5",
+      "title": "Jim Cramer Weighed Selling Microsoft Before Its OpenAI Deal Changed",
       "summary": "",
-      "publishedAt": "2026-12-08T01:06:58.000Z",
-      "publisher": "The New York Times",
+      "publishedAt": "2026-12-08T18:42:27.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -620,35 +620,16 @@
       }
     },
     {
-      "id": "e3a525ab1b945b64b2e7cf0337648dc940050744",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXhLeEdfMnBFcGg3TDQwQzdLZE1XWkptYjFkWDJJSlhMa2FFVmlnT3JNUVBuNmZhcERZOU9ybVNlVkdQdVNwZE4xT0ZrZWtfUlY5eV9Fel9GM0NzenlUeFhHekM3WVlSVXVjTFZoZkw5cmtkX082amlxLUtLTGRDSEUtNlJwYzAyQzJma0RWSFFhUk9nR004dEhjYkliNHJBYTFIVTFOSQ?oc=5",
-      "title": "Residents want more from Meta's Huntsville data center",
-      "summary": "",
-      "publishedAt": "2026-12-07T12:18:56.000Z",
-      "publisher": "Axios",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "538d73ca52941c080f5f2d2f000cdf60c7e6d2a4",
-      "company": "Meta",
+      "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
+      "company": "OpenAI",
       "sourceKind": "official",
-      "sourceId": "meta-newsroom",
-      "sourceLabel": "Meta Newsroom",
-      "homepageUrl": "https://about.fb.com/news/",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta’s personal AI agent is availa...",
-      "publishedAt": "2026-12-07T14:00:55.000Z",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -658,21 +639,40 @@
       }
     },
     {
-      "id": "4a57e168e7b471da4c9d594a77a6bbe62fca9745",
-      "company": "Microsoft",
+      "id": "ec45af51734cda0c20c4991edeaa350f572e5e1a",
+      "company": "Google",
       "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey",
-      "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
-      "summary": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
+      "title": "Create comics with Gemini Notebook.",
+      "summary": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "digest",
-        "score": 1,
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "babec62046a1ec5f591da217de991acff076d684",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
         "reason": "Routine official update"
       }
     }
