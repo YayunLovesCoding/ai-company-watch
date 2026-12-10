@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:34:27.587Z",
+  "generatedAt": "2026-12-10T04:56:48.625Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,12 +76,12 @@
     }
   ],
   "totals": {
-    "fetched": 36,
+    "fetched": 38,
     "deduped": 24,
-    "new": 7,
+    "new": 15,
     "byKind": {
-      "official": 16,
-      "external": 8
+      "official": 13,
+      "external": 11
     }
   },
   "items": [
@@ -105,17 +105,36 @@
       }
     },
     {
-      "id": "d0d25c5da4c8d783fc9ca06b01e2d979be0c7978",
+      "id": "897adc00adcb6ccc184e9bb596a640459defddc0",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlktYWt4S2x5M3MzZm1WZXYzeUVSa2ctM1F3cGhIZE8tTVdUVHJnczlXY1RBSEVDZk41S1RWSnJULXBoeDZncDcxbEN3UHBYeDZ3dFRZYmpSMF9WTF90SVV4ekt2X2Vqd1NJQ2p6eUhDUWhuNGd0RlFtcmZRTmhfNTdGdVE4em9hV01nYXUyQXBod05XanR3QkNYRHl5WEJwUnhfZVQyZkswQ0s3YUFCLTdHRFM2VWtTTW1EdTNyVWRJNDQ?oc=5",
-      "title": "US appeals court revives news outlets' AI training lawsuit against OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjNaZEw2TDU2dVgwekFnNjNUVVBPbTdkTkZQd0ZxNlFCWEoyaTlMbm85OERRQTd0T3VqZlctMDgzVTZJeDNPYlUxMGJzQVBjWnE1RVNxM2lzdjNBaGJHQ20xMFU0QnpCVlBPV21oQUFlRGtGRi1jckxRNUIyU3NMNTdJZGVXNE1nZWpQdVNwSUM5d0pqVTdsN0JDS2NzX1BhYkpnQTZlT3NISTAxbXd2VGN6b3l6Um9rR3RNcWJRcnNINWp4M3RhSEJCYTBIMzctc3lkQlgyV1FLMGc?oc=5",
+      "title": "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices",
       "summary": "",
-      "publishedAt": "2026-12-04T18:43:28.000Z",
-      "publisher": "Reuters",
+      "publishedAt": "2026-12-09T01:11:00.000Z",
+      "publisher": "Fortune",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "63cfe7f1793b05302549680ff03b08b4e707232b",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHhPU19YdWlXSy1lcnozWkRvQ2V2UHVVNDJXcFg1WHJBWWltdE02WlBHemhkNzBJYy13alNIekI2eXdhM3ZpNFNpWXZrODhMNDE5V0hVcE1ybXF0b1g0MHAwOFdkbWxQbUZhaXFzWW93MHR5VDdIV1o0ZUxreFhhelFnMkxaUl9UMmhGSFFxeDNlTTBtd0xBdzRNTEdnRE5tdHNyWGVwdUdBYUpZRzBmNlZOTGVsTzFkSVNsNGN3azF0MW5OWHRFRHcwYjhUTzdJcFE0?oc=5",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "",
+      "publishedAt": "2026-12-07T15:47:33.000Z",
+      "publisher": "TechCrunch",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -124,17 +143,17 @@
       }
     },
     {
-      "id": "068c98b269b7296f0eda7bd5c3150c10b4679df7",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczl6QmZwclZHM1pvN0lYVGJzNDA2dGdIZ3U1TG16LUFKa1cxNDFkVDI3VGVkSXdWanpOQUJQbE84elBxd0N0TlY4VWk3aV9yYnNrUW1SODhsT2NzXzJVbFB2ZGx3ZkxaT0xGRk94cm1RZU1OTy01V1pwak4tMS1HYjNfdC0wdVZGSjUzcHVaNXM3M1FFMEJ4OFBMX0llVWFTbVl2ZExpS0c5VkFXZWZZ?oc=5",
-      "title": "Salesforce announces OpenAI partnership, stock sinks on guidance",
-      "summary": "",
-      "publishedAt": "2026-12-02T21:51:59.000Z",
-      "publisher": "Yahoo Finance",
+      "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -162,16 +181,54 @@
       }
     },
     {
-      "id": "cf0f43770c62817452db880942d3160181440db3",
+      "id": "a89342c6a0a5a8e4d54681151be5b3c357d14988",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVF9Cc1hObjRybHA2NnJ5bUlRSDhVcTRoN19iek9RMjlpcUdjdHkyRDRuTndxeE5wdGFqZVphX0ExVXd0T1BtcF9IV3AzelU2QVJNUWVHQVMxNllMOHh4c2ZpOFZFVF94bV9DWkxjeFdJeUVORDV1VkdzMGVTaGpQRkoydzRjNDdlS1VFT0pULUhDblZQZWZJT01kcUFTUmNfQ0E?oc=5",
+      "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
+      "summary": "",
+      "publishedAt": "2026-12-09T22:11:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "5b26c9811e472f4ba32e03574bd099e2c606e465",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjhweTR5UUhjRk1udDZUbkdXRm5mc0V3T054V09KOGVWZGgweHZHNFI0VTJmMm1Kdi1aU2RJYVR0ZTZwdzFCb3R1NHg3TENsWmpPMnZIXzBVQldVMGlVY1o4MmRCUEhVbUREN0hldFp4Q1U0enNUVm5USG5Mb05zNlMyRGdHS01Jcl82UF92UFF6SjdNVjRDbjZtbGFidw?oc=5",
+      "title": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
+      "summary": "",
+      "publishedAt": "2026-12-09T02:12:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "6ac41826c16544464cee2f889bd29e19275d4bad",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
-      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-      "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -181,22 +238,41 @@
       }
     },
     {
-      "id": "84c676fec84ae494dd251b93a13515770aa1a1a8",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "publishedAt": "2026-12-07T18:00:00.000Z",
-      "publisher": "",
+      "id": "98335f29ae03741fbb2b7b461fba78ee6ad85501",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmpZaU5uR2Q5MUQ4aWNhOFdXa2plUU13dGQxQ2ZhNFBPY3laNDRmbXZXZ0kzbjNkdDZmdlBKUWJxTDRZZDFZT2oxYk42Yk9NdF9tS1VIdTd2Rk1DeXp4Ri0xdkM1N0JsS1ZLWFdELWtqdFMtaDd6NkxFRXg2akdPNzdMZzliRHh0THdiZFhR?oc=5",
+      "title": "From Anduril to OpenAI: Our Funding Tip Sheet",
+      "summary": "",
+      "publishedAt": "2026-12-09T01:36:00.000Z",
+      "publisher": "The Information",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "ac3252106cf7a357e167dcfc21d9e410c361b194",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX05td1pNWkQwbjRGYWR4NWNpY3lwSWhJVDVXTnowdnNoMjZVU0F5a3FKaXh1MzlRc0VQR3ZxYUN1Ulg5MDk1TW5xejJHejNPNE15d2g0dkw4dldxa1h6VHlFbXJFRWgyRkJyMVBJSkliVTJRdl9VV1lqVzNBcGx5S1VtbERrS0k?oc=5",
+      "title": "Meta Abandons NDAs for AI Data Center Construction as Secretive Projects Face Growing Community Backlash",
+      "summary": "",
+      "publishedAt": "2026-12-08T19:18:43.000Z",
+      "publisher": "Yahoo",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
       }
     },
     {
@@ -219,55 +295,17 @@
       }
     },
     {
-      "id": "127753270f88bf4826d27065bea25edc2597bdac",
-      "company": "Meta",
+      "id": "b5d80fe651464b6ab960caaa3c00b50e23a9c5e9",
+      "company": "Anthropic",
       "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OeGgtcy1ZUVhJNHg4eVVOcWdLenBGUHRybjNsN0tXZ1JVWmFZaHZIZmg0RU9KUW02S0JxNTV1b1hBZld3TDJxcFRaN2RzUm1icW1fYjdWazhVRmFfb2o3cHVWdnJHb2haZU9jS3ZSYzNpUkxPMjRyZlJ4UQ?oc=5",
-      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3ZaOWhxa0IxRzNaRDVtNkJsZGRlVnFWQUplV1pLemlQS2xVb2Fubk1NY0ZFYUNWTUhIa0JsVXpDRDcwc1FMWDBfY2NJNm4tVmFZQUlOc3RQcEM5QkRBeG5mdkV4cGtUdE8zend5UWNRYkRiYXptU3RwZWMyZHFFT1ZOdXhUcFBOdWFIVEF2dzdYRkhwZTlqMnl1dUhtV1BiQjdkag?oc=5",
+      "title": "Reco Extends Anthropic Claude Security Across Enterprise Agent Ecosystems",
       "summary": "",
-      "publishedAt": "2026-12-08T01:06:58.000Z",
-      "publisher": "The New York Times",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "e3a525ab1b945b64b2e7cf0337648dc940050744",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXhLeEdfMnBFcGg3TDQwQzdLZE1XWkptYjFkWDJJSlhMa2FFVmlnT3JNUVBuNmZhcERZOU9ybVNlVkdQdVNwZE4xT0ZrZWtfUlY5eV9Fel9GM0NzenlUeFhHekM3WVlSVXVjTFZoZkw5cmtkX082amlxLUtLTGRDSEUtNlJwYzAyQzJma0RWSFFhUk9nR004dEhjYkliNHJBYTFIVTFOSQ?oc=5",
-      "title": "Residents want more from Meta's Huntsville data center",
-      "summary": "",
-      "publishedAt": "2026-12-07T12:18:56.000Z",
-      "publisher": "Axios",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "604611c96b5957908407a1d58e40c4f21e28d959",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFhTZjVrdHpPTE1ycF9NTldSUl9nOUhXbVJXYlNnYnZoSnc4WkdaSVpYY1ZnSnVycFk5SjRPajNqS2JfWFhmdkVIajhoaW1MNkJkNlJBZEd3Q21yRXhjS1A3OE1VXzFFVkZvdGFjRXJuSXV0aGhvR0lhYllyNk9CU1RtdTBSRkhaS1hJLUZlNDNRQzNVNEZCcDRDNWt3MVFSYzQ5ZG5xbzVWaGI5VHVWenFJY2dVQQ?oc=5",
-      "title": "Anthropic and OpenAI speed up plans for new security to 2027 ‘from several years out’",
-      "summary": "",
-      "publishedAt": "2026-12-05T23:16:00.000Z",
-      "publisher": "Fortune",
+      "publishedAt": "2026-12-03T14:03:00.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -276,41 +314,22 @@
       }
     },
     {
-      "id": "36c7f1e7a273fa44ba9d3edaa113730565ef3f43",
+      "id": "756019390af2caae52eed1eea5f9b965ef6f4fa8",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 4,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "ade2913cb6817ee2abd05ce4b3b27d165405d55b",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
-      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
-      "summary": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Flagship model or product launch"
+        "reason": "Safety, security, or policy update"
       }
     },
     {
@@ -352,22 +371,117 @@
       }
     },
     {
-      "id": "1b94bef10c5099a547920826fb9930e5182fa2af",
-      "company": "OpenAI",
+      "id": "127753270f88bf4826d27065bea25edc2597bdac",
+      "company": "Meta",
       "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVRoTk83blJReXBmYXk1SEljcGdpSGpxZXIxM0xMeUNTbjVJNC10ajNMZVZmY293SWMzZXp2WkdtSERqVnVPUlhFNHl5X2NUcTFJenpJWGZ1VFVaa2JyRUhvMUFYTGhWX0dueWV6anJJdmRNOVlESkN3Y2RacXp4cGtYRzd4OTFrLW15b2twSUNNRkpsUm5kT1h0eWFTeXRtZ3RYYk5GaXE?oc=5",
-      "title": "Watch OpenAI Board Chair, Sierra Founder Talks AI Capital, Cyber Threats",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OeGgtcy1ZUVhJNHg4eVVOcWdLenBGUHRybjNsN0tXZ1JVWmFZaHZIZmg0RU9KUW02S0JxNTV1b1hBZld3TDJxcFRaN2RzUm1icW1fYjdWazhVRmFfb2o3cHVWdnJHb2haZU9jS3ZSYzNpUkxPMjRyZlJ4UQ?oc=5",
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
       "summary": "",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "publisher": "Bloomberg.com",
+      "publishedAt": "2026-12-08T01:06:58.000Z",
+      "publisher": "The New York Times",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 3,
         "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "e3a525ab1b945b64b2e7cf0337648dc940050744",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXhLeEdfMnBFcGg3TDQwQzdLZE1XWkptYjFkWDJJSlhMa2FFVmlnT3JNUVBuNmZhcERZOU9ybVNlVkdQdVNwZE4xT0ZrZWtfUlY5eV9Fel9GM0NzenlUeFhHekM3WVlSVXVjTFZoZkw5cmtkX082amlxLUtLTGRDSEUtNlJwYzAyQzJma0RWSFFhUk9nR004dEhjYkliNHJBYTFIVTFOSQ?oc=5",
+      "title": "Residents want more from Meta's Huntsville data center",
+      "summary": "",
+      "publishedAt": "2026-12-07T12:18:56.000Z",
+      "publisher": "Axios",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "94e2d8999918c231f998b0ac1add2050bf725d21",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook",
+      "title": "Raising the bar on quality in Gemini Notebook",
+      "summary": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "dff8c960a6e54b0b4880ab690980ba26d575604b",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships",
+      "title": "Partnering with scientists and clinicians to advance cancer research",
+      "summary": "How researchers and clinicians use Google’s AI tools to study tumor DNA, explore earlier detection, and tackle treatment resistance.",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "cb517d005a3843494079baa49b6d82d91621f321",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "e76431827bf285bad09ae573485af7883f9380b9",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
       }
     },
     {
@@ -390,35 +504,16 @@
       }
     },
     {
-      "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "ec45af51734cda0c20c4991edeaa350f572e5e1a",
+      "id": "70bbe1e044c96ae8353c4d0b5b41b2dca2907fcc",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
-      "title": "Create comics with Gemini Notebook.",
-      "summary": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
+      "title": "These organizations are applying AI to climate and nature solutions",
+      "summary": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+      "publishedAt": "2026-12-10T02:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -428,151 +523,75 @@
       }
     },
     {
-      "id": "babec62046a1ec5f591da217de991acff076d684",
+      "id": "14fd495f21ac0df8714ee4838681dc5a3671c02e",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "digest",
         "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "538d73ca52941c080f5f2d2f000cdf60c7e6d2a4",
-      "company": "Meta",
-      "sourceKind": "official",
-      "sourceId": "meta-newsroom",
-      "sourceLabel": "Meta Newsroom",
-      "homepageUrl": "https://about.fb.com/news/",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta’s personal AI agent is availa...",
-      "publishedAt": "2026-12-07T14:00:55.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "f2921a4160401be42a4d31b053a4f89959b12001",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "publishedAt": "2026-12-02T20:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "publishedAt": "2026-12-05T09:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "9d208886566157201476ec2257b0891d4e120b65",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "4a57e168e7b471da4c9d594a77a6bbe62fca9745",
-      "company": "Microsoft",
-      "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey",
-      "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
-      "summary": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
         "reason": "Routine official update"
       }
     }
   ],
   "newItems": [
     {
-      "id": "7fbfe8e3ce2a222dc8a53d966b990561ed81ef34",
-      "company": "Anthropic",
+      "id": "897adc00adcb6ccc184e9bb596a640459defddc0",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0txUTBwejVLd0xBNHN2TXVpc25aODZPeW9jZXFyRFd1THZWWGRzQzRheHQ2WTMwU1NsM1RFMkdFOVpBNzdyN2hvbjJiYm9GMmZobWk4NkRmVjM4SEViZVI5d083cVhLTUxhWE16R2Etb003cXNrUGw3azVoQzNScHdIbHBrZVdiN0w0Slctd3liZmZCNnZneTlLVGRNa1ZiX0h0N0ZKX182ek0?oc=5",
-      "title": "Intuit Expands Anthropic Partnership With Launch of QuickBooks and Accounting Plugins for Claude AI",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjNaZEw2TDU2dVgwekFnNjNUVVBPbTdkTkZQd0ZxNlFCWEoyaTlMbm85OERRQTd0T3VqZlctMDgzVTZJeDNPYlUxMGJzQVBjWnE1RVNxM2lzdjNBaGJHQ20xMFU0QnpCVlBPV21oQUFlRGtGRi1jckxRNUIyU3NMNTdJZGVXNE1nZWpQdVNwSUM5d0pqVTdsN0JDS2NzX1BhYkpnQTZlT3NISTAxbXd2VGN6b3l6Um9rR3RNcWJRcnNINWp4M3RhSEJCYTBIMzctc3lkQlgyV1FLMGc?oc=5",
+      "title": "OpenAI is launching a 'binary scanning service' to help businesses find hidden security flaws in hardware devices",
       "summary": "",
-      "publishedAt": "2026-12-08T14:23:38.000Z",
-      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-09T01:11:00.000Z",
+      "publisher": "Fortune",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 7,
+        "score": 6,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "63cfe7f1793b05302549680ff03b08b4e707232b",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHhPU19YdWlXSy1lcnozWkRvQ2V2UHVVNDJXcFg1WHJBWWltdE02WlBHemhkNzBJYy13alNIekI2eXdhM3ZpNFNpWXZrODhMNDE5V0hVcE1ybXF0b1g0MHAwOFdkbWxQbUZhaXFzWW93MHR5VDdIV1o0ZUxreFhhelFnMkxaUl9UMmhGSFFxeDNlTTBtd0xBdzRNTEdnRE5tdHNyWGVwdUdBYUpZRzBmNlZOTGVsTzFkSVNsNGN3azF0MW5OWHRFRHcwYjhUTzdJcFE0?oc=5",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "",
+      "publishedAt": "2026-12-07T15:47:33.000Z",
+      "publisher": "TechCrunch",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
         "reason": "Corporate move or major external event"
       }
     },
     {
-      "id": "9d8294588bf0e28a92444706b015aaf9698e2fb7",
+      "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
       "company": "OpenAI",
       "sourceKind": "official",
       "sourceId": "openai-newsroom",
       "sourceLabel": "OpenAI Newsroom",
       "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -582,16 +601,54 @@
       }
     },
     {
-      "id": "cf0f43770c62817452db880942d3160181440db3",
+      "id": "a89342c6a0a5a8e4d54681151be5b3c357d14988",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVF9Cc1hObjRybHA2NnJ5bUlRSDhVcTRoN19iek9RMjlpcUdjdHkyRDRuTndxeE5wdGFqZVphX0ExVXd0T1BtcF9IV3AzelU2QVJNUWVHQVMxNllMOHh4c2ZpOFZFVF94bV9DWkxjeFdJeUVORDV1VkdzMGVTaGpQRkoydzRjNDdlS1VFT0pULUhDblZQZWZJT01kcUFTUmNfQ0E?oc=5",
+      "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
+      "summary": "",
+      "publishedAt": "2026-12-09T22:11:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "5b26c9811e472f4ba32e03574bd099e2c606e465",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjhweTR5UUhjRk1udDZUbkdXRm5mc0V3T054V09KOGVWZGgweHZHNFI0VTJmMm1Kdi1aU2RJYVR0ZTZwdzFCb3R1NHg3TENsWmpPMnZIXzBVQldVMGlVY1o4MmRCUEhVbUREN0hldFp4Q1U0enNUVm5USG5Mb05zNlMyRGdHS01Jcl82UF92UFF6SjdNVjRDbjZtbGFidw?oc=5",
+      "title": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
+      "summary": "",
+      "publishedAt": "2026-12-09T02:12:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "6ac41826c16544464cee2f889bd29e19275d4bad",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
-      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-      "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -601,17 +658,17 @@
       }
     },
     {
-      "id": "1ea284714009c26426f98286861ea6139e0ed7d3",
+      "id": "98335f29ae03741fbb2b7b461fba78ee6ad85501",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnVPY3pLLWhkTk50bGNsSXRfYjBYWEt0bEIxSGdraHUwVFBWWFdxRjl6dTRNVFh6cnlsYk1UaF9aMk1pamk1aENvMjZuMWtwNnd0QmVCTGVyaFR2R3NTOWdVZ3o4Q2ZoWEF6cWhwaHdiOVJ3MWJfOHljQV9mM29RSzNnNTc2Wlpvelk0LVBaRWJHaHlhVU16QWpJNExkRlFRZjlz?oc=5",
-      "title": "Jim Cramer Weighed Selling Microsoft Before Its OpenAI Deal Changed",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmpZaU5uR2Q5MUQ4aWNhOFdXa2plUU13dGQxQ2ZhNFBPY3laNDRmbXZXZ0kzbjNkdDZmdlBKUWJxTDRZZDFZT2oxYk42Yk9NdF9tS1VIdTd2Rk1DeXp4Ri0xdkM1N0JsS1ZLWFdELWtqdFMtaDd6NkxFRXg2akdPNzdMZzliRHh0THdiZFhR?oc=5",
+      "title": "From Anduril to OpenAI: Our Funding Tip Sheet",
       "summary": "",
-      "publishedAt": "2026-12-08T18:42:27.000Z",
-      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-09T01:36:00.000Z",
+      "publisher": "The Information",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -620,16 +677,130 @@
       }
     },
     {
-      "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
+      "id": "ac3252106cf7a357e167dcfc21d9e410c361b194",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX05td1pNWkQwbjRGYWR4NWNpY3lwSWhJVDVXTnowdnNoMjZVU0F5a3FKaXh1MzlRc0VQR3ZxYUN1Ulg5MDk1TW5xejJHejNPNE15d2g0dkw4dldxa1h6VHlFbXJFRWgyRkJyMVBJSkliVTJRdl9VV1lqVzNBcGx5S1VtbERrS0k?oc=5",
+      "title": "Meta Abandons NDAs for AI Data Center Construction as Secretive Projects Face Growing Community Backlash",
+      "summary": "",
+      "publishedAt": "2026-12-08T19:18:43.000Z",
+      "publisher": "Yahoo",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "756019390af2caae52eed1eea5f9b965ef6f4fa8",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "94e2d8999918c231f998b0ac1add2050bf725d21",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook",
+      "title": "Raising the bar on quality in Gemini Notebook",
+      "summary": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "dff8c960a6e54b0b4880ab690980ba26d575604b",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships",
+      "title": "Partnering with scientists and clinicians to advance cancer research",
+      "summary": "How researchers and clinicians use Google’s AI tools to study tumor DNA, explore earlier detection, and tackle treatment resistance.",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "cb517d005a3843494079baa49b6d82d91621f321",
       "company": "OpenAI",
       "sourceKind": "official",
       "sourceId": "openai-newsroom",
       "sourceLabel": "OpenAI Newsroom",
       "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "e76431827bf285bad09ae573485af7883f9380b9",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "70bbe1e044c96ae8353c4d0b5b41b2dca2907fcc",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
+      "title": "These organizations are applying AI to climate and nature solutions",
+      "summary": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+      "publishedAt": "2026-12-10T02:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -639,35 +810,16 @@
       }
     },
     {
-      "id": "ec45af51734cda0c20c4991edeaa350f572e5e1a",
+      "id": "14fd495f21ac0df8714ee4838681dc5a3671c02e",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
-      "title": "Create comics with Gemini Notebook.",
-      "summary": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "babec62046a1ec5f591da217de991acff076d684",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
