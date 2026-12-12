@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:00:15.732Z",
+  "generatedAt": "2026-12-12T06:58:09.792Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,15 +76,34 @@
     }
   ],
   "totals": {
-    "fetched": 38,
+    "fetched": 41,
     "deduped": 24,
-    "new": 12,
+    "new": 7,
     "byKind": {
-      "official": 12,
-      "external": 12
+      "official": 9,
+      "external": 15
     }
   },
   "items": [
+    {
+      "id": "17cc7f9d56c75d20eb4e5b2f58d0f8dfbac1f263",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1VVdXBRZHJXa1Z3Y1RqSmRiMEE0S1VQQkVaTDh3VFdJY2dkRGt4OS1BLW9kV1lOTEllWTdPMlNObHh5ODJqQVZCbFBoQVBUUDVtU3RrTERuUkZFLUs0bXRhUm0xMFRmUXVhSDVKdUxNaUJXLVpTdVdqYVdNa1haZjEwdkV0eXI4YkxDVnh0b1JNRzNLRWRkTlRKMnBEdGRWYWhQWU1R?oc=5",
+      "title": "Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed",
+      "summary": "",
+      "publishedAt": "2026-12-11T17:47:00.000Z",
+      "publisher": "Bloomberg Law News",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
     {
       "id": "a92cfc266bb278c194d392f95589995ce58ab85f",
       "company": "Anthropic",
@@ -97,25 +116,6 @@
       "summary": "",
       "publishedAt": "2026-12-10T18:32:58.000Z",
       "publisher": "Reuters",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "e96149b8fbae5ff166fb57f5e1255c63243ee903",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU1uYy0tUVpCSjdtazhnSVlJZDNwRzdzNjhZbkRNWVNRSVY4UWNCWGNaamtBVklMNDhKRG5TVThrVklUXzlYcE9DT3JfMVd0d192YWNvdUdDdU5UeXlXVjhlQzBQN0Zqa2w4LUswamdmQTVBdi1aYTJTSFEzOTFqYnVCVDIxa1ZmSGRPaXpBYTkzTExOSHZIWU1xZXpJdVE?oc=5",
-      "title": "Lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI, being sued for $107 million — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training",
-      "summary": "",
-      "publishedAt": "2026-12-10T14:20:44.000Z",
-      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -162,44 +162,6 @@
       }
     },
     {
-      "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 6,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "a89342c6a0a5a8e4d54681151be5b3c357d14988",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVF9Cc1hObjRybHA2NnJ5bUlRSDhVcTRoN19iek9RMjlpcUdjdHkyRDRuTndxeE5wdGFqZVphX0ExVXd0T1BtcF9IV3AzelU2QVJNUWVHQVMxNllMOHh4c2ZpOFZFVF94bV9DWkxjeFdJeUVORDV1VkdzMGVTaGpQRkoydzRjNDdlS1VFT0pULUhDblZQZWZJT01kcUFTUmNfQ0E?oc=5",
-      "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
-      "summary": "",
-      "publishedAt": "2026-12-09T22:11:00.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
       "id": "897adc00adcb6ccc184e9bb596a640459defddc0",
       "company": "OpenAI",
       "sourceKind": "external",
@@ -211,6 +173,25 @@
       "summary": "",
       "publishedAt": "2026-12-09T01:11:00.000Z",
       "publisher": "Fortune",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -257,17 +238,93 @@
       }
     },
     {
-      "id": "b7444d22abec597d4b8be2d376a4c3b72b31f4ea",
+      "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
       "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "da7560e4558a11c2a98fc1e5794d1420b9457cac",
+      "company": "Meta",
       "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUJBUENBeXhRM0syU25Ebnhac2w3ZGpyUnRqMzhNS01sQjR5clduRjFHYlE0aFhyU0VITmYyTU1xdDhmV1RTUWpJcHNET2pZLUs2TDFIQnNXYk9UQUF5eGtTa3l6YU10dThZLVhXbWYwWE9ROUpIUkJhTGhqS1FjMkoyOFlMVU9DSVhzczM1X0tiTE9FeEp6S0ZxTnplZTduNm55Ug?oc=5",
-      "title": "Cloudflare CFO Dismisses Breach Rumors, Highlights OpenAI Project and Developer Growth",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZE40eVB4TnRRbm1FaGNjX05IWVVvS2stMzZNNUZmQkxmS2k3em5BZXpvLXVKRzBadVFXRFVWSjRYN0NMSVp3akwxZ2NmVmJhaTB1SV9pVE1RYkQ0Z05ESTJpVVdleTBTUS13QWM0WUcxOGtfeU53TC1aZ2lNbUlXcVBpSkREckFuVXRPQVAzWHc?oc=5",
+      "title": "Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If Even Meta, Who Has Niagara Falls…’",
       "summary": "",
-      "publishedAt": "2026-12-10T09:12:08.000Z",
+      "publishedAt": "2026-12-11T23:30:07.000Z",
       "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "c0152525bf54cbbe9c633174d58de9a980b7b2c4",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53OVBjS1ZzQ194S09Ja3JTX29OMllCMlBWcXU0bHV1aTBTcHFjTFNJWmJUOHlReTdYT2plUXhSUklBQlZPZmR3a3dNaHNRUUY4WG5ZLW9mWVllZE1Eb0lzQlhMOVVaLTBfNWJ4TTlGc0N5UQ?oc=5",
+      "title": "Anthropic co-founder gifts shares to U.S. children",
+      "summary": "",
+      "publishedAt": "2026-12-11T22:46:31.000Z",
+      "publisher": "Axios",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "bdec9608e84553b24baddfdcdd22d3e4689a87e7",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "summary": "",
+      "publishedAt": "2026-12-11T18:35:40.000Z",
+      "publisher": "TechCrunch",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "9d0b40301c4a636fdb655c9f54b612dd29d41dd6",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2xMVkJLQkFNZzN1VUpNSF9jekVRUVhBQjByZS1WMnVTVnk3YWFrLS05S1pEaUpwR0k0RFVlN2NsMWI5SDZ4c3N0QUNvenAzakRFTlBleEs2VHNpckJZckgydmxzNER0MXJtZHNB0gFzQVVfeXFMUGRjY2gxRDhzV1V3OEhsZV9qX1plYTVXSlRUVDh4UFlHZFM3MXBGSHROX3BxSUlrQmwzYjV4U0NtalBJYkRITjhVYXljMmN4Z0FKQ3h1ZTFrOHh3RVM3ZEVEdUZJSDVjNDRfeW9WaU1XOUItaw?oc=5",
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "summary": "",
+      "publishedAt": "2026-12-11T15:58:58.000Z",
+      "publisher": "CNBC",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -292,6 +349,44 @@
         "bucket": "important",
         "score": 4,
         "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "a89342c6a0a5a8e4d54681151be5b3c357d14988",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVF9Cc1hObjRybHA2NnJ5bUlRSDhVcTRoN19iek9RMjlpcUdjdHkyRDRuTndxeE5wdGFqZVphX0ExVXd0T1BtcF9IV3AzelU2QVJNUWVHQVMxNllMOHh4c2ZpOFZFVF94bV9DWkxjeFdJeUVORDV1VkdzMGVTaGpQRkoydzRjNDdlS1VFT0pULUhDblZQZWZJT01kcUFTUmNfQ0E?oc=5",
+      "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
+      "summary": "",
+      "publishedAt": "2026-12-09T22:11:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "604611c96b5957908407a1d58e40c4f21e28d959",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFhTZjVrdHpPTE1ycF9NTldSUl9nOUhXbVJXYlNnYnZoSnc4WkdaSVpYY1ZnSnVycFk5SjRPajNqS2JfWFhmdkVIajhoaW1MNkJkNlJBZEd3Q21yRXhjS1A3OE1VXzFFVkZvdGFjRXJuSXV0aGhvR0lhYllyNk9CU1RtdTBSRkhaS1hJLUZlNDNRQzNVNEZCcDRDNWt3MVFSYzQ5ZG5xbzVWaGI5VHVWenFJY2dVQQ?oc=5",
+      "title": "Anthropic and OpenAI speed up plans for new security to 2027 ‘from several years out’",
+      "summary": "",
+      "publishedAt": "2026-12-05T23:16:00.000Z",
+      "publisher": "Fortune",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Safety, security, or policy update"
       }
     },
     {
@@ -325,25 +420,6 @@
       "summary": "",
       "publishedAt": "2026-12-09T01:36:00.000Z",
       "publisher": "The Information",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "1ea284714009c26426f98286861ea6139e0ed7d3",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnVPY3pLLWhkTk50bGNsSXRfYjBYWEt0bEIxSGdraHUwVFBWWFdxRjl6dTRNVFh6cnlsYk1UaF9aMk1pamk1aENvMjZuMWtwNnd0QmVCTGVyaFR2R3NTOWdVZ3o4Q2ZoWEF6cWhwaHdiOVJ3MWJfOHljQV9mM29RSzNnNTc2Wlpvelk0LVBaRWJHaHlhVU16QWpJNExkRlFRZjlz?oc=5",
-      "title": "Jim Cramer Weighed Selling Microsoft Before Its OpenAI Deal Changed",
-      "summary": "",
-      "publishedAt": "2026-12-08T18:42:27.000Z",
-      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -390,54 +466,16 @@
       }
     },
     {
-      "id": "94e2d8999918c231f998b0ac1add2050bf725d21",
+      "id": "edfbd8a3cecd347611f51c1b2790f4a9e8bc8827",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook",
-      "title": "Raising the bar on quality in Gemini Notebook",
-      "summary": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
-      "publishedAt": "2026-12-09T23:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "cb517d005a3843494079baa49b6d82d91621f321",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "e76431827bf285bad09ae573485af7883f9380b9",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+      "title": "10 years of showing our work in health and AI",
+      "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -502,116 +540,21 @@
         "score": 2,
         "reason": "Routine official update"
       }
-    },
-    {
-      "id": "57393245b4320d497392b4cd1a3c898de1ed972a",
-      "company": "Microsoft",
-      "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake",
-      "title": "AI on pointe: How Dutch National Opera &#038; Ballet is aiming to help more people experience the magic of Swan Lake",
-      "summary": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
-      "publishedAt": "2026-12-10T14:29:42.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "26704865ba4f1c547bd02f2ffc8d93380c1fe332",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
     }
   ],
   "newItems": [
     {
-      "id": "a92cfc266bb278c194d392f95589995ce58ab85f",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3JXSFFKTmJxdkJfX1d3NWVEencxcExjOFBEVnRVeF80TW51cGFQd1RCWWJTMnZBOTViUVRmYWRiVDBfVVZTRWpvT05aUnFxR2NGcF9uM0dlUl9kTnN3ZmtTT0s3V2c1S09QU2JiaFpFS2ZhVGdHemd0Qy1WdFktZXFFc095Qm1zRVJnRjJUcGExeVdPam9sRGo0S2RNVy1uNDNLUHFJQW1Nd0lLSjFlM2VLTXI?oc=5",
-      "title": "Law firm cries foul over fees in $1.5 billion Anthropic settlement",
-      "summary": "",
-      "publishedAt": "2026-12-10T18:32:58.000Z",
-      "publisher": "Reuters",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "e96149b8fbae5ff166fb57f5e1255c63243ee903",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU1uYy0tUVpCSjdtazhnSVlJZDNwRzdzNjhZbkRNWVNRSVY4UWNCWGNaamtBVklMNDhKRG5TVThrVklUXzlYcE9DT3JfMVd0d192YWNvdUdDdU5UeXlXVjhlQzBQN0Zqa2w4LUswamdmQTVBdi1aYTJTSFEzOTFqYnVCVDIxa1ZmSGRPaXpBYTkzTExOSHZIWU1xZXpJdVE?oc=5",
-      "title": "Lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI, being sued for $107 million — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training",
-      "summary": "",
-      "publishedAt": "2026-12-10T14:20:44.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "3ae278473343f7425f380072574db668e0d5d054",
-      "company": "Google",
-      "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHZ6R1J0N0NQWEUwOGZTS2M3emRjWUlpenFjQWZmTGdhLVU5MjF5bFBaYThmY1N1ejhaRFFLVXN5UDF1b2NJQk1RR1UwQ0h5eE5OMEk2NUwwVEM0WUJWdmVaRGhZS2dJQ1dKcmttTDEtUG5TNUhMcmtLdDRTaHBhTmdTalNaWG9CVUNibG5OaE9PSks1WUVDMjBBUGVBc3VsSXJYYzBXbEdxbHJBN2ZKd2NUdmFxUUVpS1lWbTRUZFlhYkFIdTNHXzJIMDA?oc=5",
-      "title": "Google DeepMind veteran’s Latent Labs unveils new drug design model, signs AbbVie partnership",
-      "summary": "",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "publisher": "Fortune",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "62e7070af5f4f0e5c111ffff721a2f1e0de9b18f",
+      "id": "17cc7f9d56c75d20eb4e5b2f58d0f8dfbac1f263",
       "company": "Microsoft",
       "sourceKind": "external",
       "sourceId": "external-microsoft-major",
       "sourceLabel": "Major External News - Microsoft",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xobWtRUkNGMkVBNjdwN0dWX2Y0STh1TGhXMkRUcjVZVUU5N1IwUm5ZNGhiV2l3eFAtb1R1alNjOHUxVmRlaEoxV1MyRThuWU1Dcmd2d1Q3OFR3Rm0tY2Zfb2xzNlV2QnFCTlNZN2thRTYxOHh3MGRsNEdzdXNOMnI3QW5sdWpXekk2ekZGbml4SEZ1dTVMTGhGSl9vNWxEVUpKeW82endJMGQzYkNyQWUtN1ROQ2E2YnVtdg?oc=5",
-      "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1VVdXBRZHJXa1Z3Y1RqSmRiMEE0S1VQQkVaTDh3VFdJY2dkRGt4OS1BLW9kV1lOTEllWTdPMlNObHh5ODJqQVZCbFBoQVBUUDVtU3RrTERuUkZFLUs0bXRhUm0xMFRmUXVhSDVKdUxNaUJXLVpTdVdqYVdNa1haZjEwdkV0eXI4YkxDVnh0b1JNRzNLRWRkTlRKMnBEdGRWYWhQWU1R?oc=5",
+      "title": "Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed",
       "summary": "",
-      "publishedAt": "2026-12-10T09:00:00.000Z",
-      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-11T17:47:00.000Z",
+      "publisher": "Bloomberg Law News",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -620,54 +563,35 @@
       }
     },
     {
-      "id": "7ab12c5f26f4366217d53ba37e208c5f1fdae283",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",
-      "title": "Hand off more to-dos with new connected apps in Gemini.",
-      "summary": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "a89af57cf2dda5b628f69036190afd13f9022a2f",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-      "title": "New updates to SynthID Detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "b7444d22abec597d4b8be2d376a4c3b72b31f4ea",
+      "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
       "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "da7560e4558a11c2a98fc1e5794d1420b9457cac",
+      "company": "Meta",
       "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUJBUENBeXhRM0syU25Ebnhac2w3ZGpyUnRqMzhNS01sQjR5clduRjFHYlE0aFhyU0VITmYyTU1xdDhmV1RTUWpJcHNET2pZLUs2TDFIQnNXYk9UQUF5eGtTa3l6YU10dThZLVhXbWYwWE9ROUpIUkJhTGhqS1FjMkoyOFlMVU9DSVhzczM1X0tiTE9FeEp6S0ZxTnplZTduNm55Ug?oc=5",
-      "title": "Cloudflare CFO Dismisses Breach Rumors, Highlights OpenAI Project and Developer Growth",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZE40eVB4TnRRbm1FaGNjX05IWVVvS2stMzZNNUZmQkxmS2k3em5BZXpvLXVKRzBadVFXRFVWSjRYN0NMSVp3akwxZ2NmVmJhaTB1SV9pVE1RYkQ0Z05ESTJpVVdleTBTUS13QWM0WUcxOGtfeU53TC1aZ2lNbUlXcVBpSkREckFuVXRPQVAzWHc?oc=5",
+      "title": "Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If Even Meta, Who Has Niagara Falls…’",
       "summary": "",
-      "publishedAt": "2026-12-10T09:12:08.000Z",
+      "publishedAt": "2026-12-11T23:30:07.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
@@ -677,17 +601,17 @@
       }
     },
     {
-      "id": "528458869de687f292780d1427b68efe4e8bbfac",
-      "company": "Meta",
+      "id": "c0152525bf54cbbe9c633174d58de9a980b7b2c4",
+      "company": "Anthropic",
       "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXN5VUlKQmoxbjktRGNpczVXMGhaWk0xclpISVcyTXp5WC1yS3hfdldzYV9YYWFtaF9CS0V1Z0ZURnpSUThpRTEtY3lidlpGVzlWWDFELUVydGlVTFh4ZXI1M1htQUpzN25jemVWcV9LTDZZWGhHUy1nS2NnZGZ1T2ln?oc=5",
-      "title": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53OVBjS1ZzQ194S09Ja3JTX29OMllCMlBWcXU0bHV1aTBTcHFjTFNJWmJUOHlReTdYT2plUXhSUklBQlZPZmR3a3dNaHNRUUY4WG5ZLW9mWVllZE1Eb0lzQlhMOVVaLTBfNWJ4TTlGc0N5UQ?oc=5",
+      "title": "Anthropic co-founder gifts shares to U.S. children",
       "summary": "",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "publisher": "Fortune",
+      "publishedAt": "2026-12-11T22:46:31.000Z",
+      "publisher": "Axios",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -696,79 +620,60 @@
       }
     },
     {
-      "id": "943cb21e642c292e36285b0a1774e2961da3546c",
+      "id": "bdec9608e84553b24baddfdcdd22d3e4689a87e7",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "summary": "",
+      "publishedAt": "2026-12-11T18:35:40.000Z",
+      "publisher": "TechCrunch",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "9d0b40301c4a636fdb655c9f54b612dd29d41dd6",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2xMVkJLQkFNZzN1VUpNSF9jekVRUVhBQjByZS1WMnVTVnk3YWFrLS05S1pEaUpwR0k0RFVlN2NsMWI5SDZ4c3N0QUNvenAzakRFTlBleEs2VHNpckJZckgydmxzNER0MXJtZHNB0gFzQVVfeXFMUGRjY2gxRDhzV1V3OEhsZV9qX1plYTVXSlRUVDh4UFlHZFM3MXBGSHROX3BxSUlrQmwzYjV4U0NtalBJYkRITjhVYXljMmN4Z0FKQ3h1ZTFrOHh3RVM3ZEVEdUZJSDVjNDRfeW9WaU1XOUItaw?oc=5",
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "summary": "",
+      "publishedAt": "2026-12-11T15:58:58.000Z",
+      "publisher": "CNBC",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "edfbd8a3cecd347611f51c1b2790f4a9e8bc8827",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-      "title": "Accurate, robust transcription for real-world audio",
-      "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+      "title": "10 years of showing our work in health and AI",
+      "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "6038bf24f14a4bd6e1b6dee62430b5c5dd220ce3",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "57393245b4320d497392b4cd1a3c898de1ed972a",
-      "company": "Microsoft",
-      "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake",
-      "title": "AI on pointe: How Dutch National Opera &#038; Ballet is aiming to help more people experience the magic of Swan Lake",
-      "summary": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
-      "publishedAt": "2026-12-10T14:29:42.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "26704865ba4f1c547bd02f2ffc8d93380c1fe332",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
       }
     }
   ],

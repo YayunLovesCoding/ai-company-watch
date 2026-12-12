@@ -1,102 +1,67 @@
 # AI Company Watch
 
-Generated: Dec 10, 2026, 11:00 PM PST
+Generated: Dec 11, 2026, 10:58 PM PST
 Lookback window: 7 day(s)
 Sources checked: 12
-Items fetched: 38
+Items fetched: 41
 Items kept: 24
-New items: 12
-External items kept: 12
-Official items kept: 12
+New items: 7
+External items kept: 15
+Official items kept: 9
 
 ## Critical External News
 
-### Anthropic - Law firm cries foul over fees in $1.5 billion Anthropic settlement
-Source: Major External News - Anthropic
-Publisher: Reuters
-Published: Dec 10, 2026
-Why it matters: Corporate move or major external event
-Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3JXSFFKTmJxdkJfX1d3NWVEencxcExjOFBEVnRVeF80TW51cGFQd1RCWWJTMnZBOTViUVRmYWRiVDBfVVZTRWpvT05aUnFxR2NGcF9uM0dlUl9kTnN3ZmtTT0s3V2c1S09QU2JiaFpFS2ZhVGdHemd0Qy1WdFktZXFFc095Qm1zRVJnRjJUcGExeVdPam9sRGo0S2RNVy1uNDNLUHFJQW1Nd0lLSjFlM2VLTXI?oc=5
-
-### Anthropic - Lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI, being sued for $107 million — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training
-Source: Major External News - Anthropic
-Publisher: Yahoo Finance
-Published: Dec 10, 2026
-Why it matters: Corporate move or major external event
-Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU1uYy0tUVpCSjdtazhnSVlJZDNwRzdzNjhZbkRNWVNRSVY4UWNCWGNaamtBVklMNDhKRG5TVThrVklUXzlYcE9DT3JfMVd0d192YWNvdUdDdU5UeXlXVjhlQzBQN0Zqa2w4LUswamdmQTVBdi1aYTJTSFEzOTFqYnVCVDIxa1ZmSGRPaXpBYTkzTExOSHZIWU1xZXpJdVE?oc=5
-
-### Google - Google DeepMind veteran’s Latent Labs unveils new drug design model, signs AbbVie partnership
-Source: Major External News - Google
-Publisher: Fortune
-Published: Dec 10, 2026
-Why it matters: Corporate move or major external event
-Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHZ6R1J0N0NQWEUwOGZTS2M3emRjWUlpenFjQWZmTGdhLVU5MjF5bFBaYThmY1N1ejhaRFFLVXN5UDF1b2NJQk1RR1UwQ0h5eE5OMEk2NUwwVEM0WUJWdmVaRGhZS2dJQ1dKcmttTDEtUG5TNUhMcmtLdDRTaHBhTmdTalNaWG9CVUNibG5OaE9PSks1WUVDMjBBUGVBc3VsSXJYYzBXbEdxbHJBN2ZKd2NUdmFxUUVpS1lWbTRUZFlhYkFIdTNHXzJIMDA?oc=5
-
-### Microsoft - BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson
+### Microsoft - Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed
 Source: Major External News - Microsoft
-Publisher: Yahoo Finance
-Published: Dec 10, 2026
+Publisher: Bloomberg Law News
+Published: Dec 11, 2026
 Why it matters: Corporate move or major external event
-Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2xobWtRUkNGMkVBNjdwN0dWX2Y0STh1TGhXMkRUcjVZVUU5N1IwUm5ZNGhiV2l3eFAtb1R1alNjOHUxVmRlaEoxV1MyRThuWU1Dcmd2d1Q3OFR3Rm0tY2Zfb2xzNlV2QnFCTlNZN2thRTYxOHh3MGRsNEdzdXNOMnI3QW5sdWpXekk2ekZGbml4SEZ1dTVMTGhGSl9vNWxEVUpKeW82endJMGQzYkNyQWUtN1ROQ2E2YnVtdg?oc=5
+Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1VVdXBRZHJXa1Z3Y1RqSmRiMEE0S1VQQkVaTDh3VFdJY2dkRGt4OS1BLW9kV1lOTEllWTdPMlNObHh5ODJqQVZCbFBoQVBUUDVtU3RrTERuUkZFLUs0bXRhUm0xMFRmUXVhSDVKdUxNaUJXLVpTdVdqYVdNa1haZjEwdkV0eXI4YkxDVnh0b1JNRzNLRWRkTlRKMnBEdGRWYWhQWU1R?oc=5
 
 ## Important External News
 
-### OpenAI - Cloudflare CFO Dismisses Breach Rumors, Highlights OpenAI Project and Developer Growth
-Source: Major External News - OpenAI
-Publisher: Yahoo Finance
-Published: Dec 10, 2026
-Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUJBUENBeXhRM0syU25Ebnhac2w3ZGpyUnRqMzhNS01sQjR5clduRjFHYlE0aFhyU0VITmYyTU1xdDhmV1RTUWpJcHNET2pZLUs2TDFIQnNXYk9UQUF5eGtTa3l6YU10dThZLVhXbWYwWE9ROUpIUkJhTGhqS1FjMkoyOFlMVU9DSVhzczM1X0tiTE9FeEp6S0ZxTnplZTduNm55Ug?oc=5
-
-### Meta - How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt
+### Meta - Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If Even Meta, Who Has Niagara Falls…’
 Source: Major External News - Meta
-Publisher: Fortune
-Published: Dec 10, 2026
+Publisher: Yahoo Finance
+Published: Dec 11, 2026
 Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXN5VUlKQmoxbjktRGNpczVXMGhaWk0xclpISVcyTXp5WC1yS3hfdldzYV9YYWFtaF9CS0V1Z0ZURnpSUThpRTEtY3lidlpGVzlWWDFELUVydGlVTFh4ZXI1M1htQUpzN25jemVWcV9LTDZZWGhHUy1nS2NnZGZ1T2ln?oc=5
+Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxQZE40eVB4TnRRbm1FaGNjX05IWVVvS2stMzZNNUZmQkxmS2k3em5BZXpvLXVKRzBadVFXRFVWSjRYN0NMSVp3akwxZ2NmVmJhaTB1SV9pVE1RYkQ0Z05ESTJpVVdleTBTUS13QWM0WUcxOGtfeU53TC1aZ2lNbUlXcVBpSkREckFuVXRPQVAzWHc?oc=5
+
+### Anthropic - Anthropic co-founder gifts shares to U.S. children
+Source: Major External News - Anthropic
+Publisher: Axios
+Published: Dec 11, 2026
+Why it matters: Trusted external coverage
+Link: https://news.google.com/rss/articles/CBMickFVX3lxTE53OVBjS1ZzQ194S09Ja3JTX29OMllCMlBWcXU0bHV1aTBTcHFjTFNJWmJUOHlReTdYT2plUXhSUklBQlZPZmR3a3dNaHNRUUY4WG5ZLW9mWVllZE1Eb0lzQlhMOVVaLTBfNWJ4TTlGc0N5UQ?oc=5
+
+### Anthropic - Anthropic co-founder Tom Brown is giving kids a piece of the AI boom
+Source: Major External News - Anthropic
+Publisher: TechCrunch
+Published: Dec 11, 2026
+Why it matters: Trusted external coverage
+Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5
+
+### Anthropic - Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts
+Source: Major External News - Anthropic
+Publisher: CNBC
+Published: Dec 11, 2026
+Why it matters: Trusted external coverage
+Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2xMVkJLQkFNZzN1VUpNSF9jekVRUVhBQjByZS1WMnVTVnk3YWFrLS05S1pEaUpwR0k0RFVlN2NsMWI5SDZ4c3N0QUNvenAzakRFTlBleEs2VHNpckJZckgydmxzNER0MXJtZHNB0gFzQVVfeXFMUGRjY2gxRDhzV1V3OEhsZV9qX1plYTVXSlRUVDh4UFlHZFM3MXBGSHROX3BxSUlrQmwzYjV4U0NtalBJYkRITjhVYXljMmN4Z0FKQ3h1ZTFrOHh3RVM3ZEVEdUZJSDVjNDRfeW9WaU1XOUItaw?oc=5
 
 ## Critical Official Updates
 
-### Google - Hand off more to-dos with new connected apps in Gemini.
-Source: Google AI
-Published: Dec 10, 2026
-Why it matters: Flagship model or product launch
-Summary: We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…
-Link: https://blog.google/innovation-and-ai/products/gemini-app/connected-apps
-
-### Google - New updates to SynthID Detector
-Source: Google AI
-Published: Dec 10, 2026
-Why it matters: Flagship model or product launch
-Summary: Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.
-Link: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector
-
-## Official Company Updates
-
-### Google - Accurate, robust transcription for real-world audio
-Source: Google AI
-Published: Dec 10, 2026
-Why it matters: Routine official update
-Summary: Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.
-Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1
-
-### OpenAI - Investing in San Francisco
+### OpenAI - Introducing GPT‑6.3 Astra
 Source: OpenAI Newsroom
-Published: Dec 10, 2026
-Why it matters: Routine official update
-Summary: OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
-Link: https://openai.com/index/investing-in-san-francisco-housing
+Published: Dec 11, 2026
+Why it matters: Flagship model or product launch
+Summary: We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+Link: https://openai.com/index/introducing-gpt-6-3-astra
 
-### Microsoft - AI on pointe: How Dutch National Opera &#038; Ballet is aiming to help more people experience the magic of Swan Lake
-Source: Microsoft AI
-Published: Dec 10, 2026
-Why it matters: Routine official update
-Summary: AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake
-Link: https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake
+## Important Official Updates
 
-### OpenAI - Honoring human rights defenders
-Source: OpenAI Newsroom
-Published: Dec 10, 2026
-Why it matters: Routine official update
-Summary: On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
-Link: https://openai.com/index/honoring-human-rights-defenders
+### Google - 10 years of showing our work in health and AI
+Source: Google AI
+Published: Dec 11, 2026
+Why it matters: Technical or research update
+Summary: Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.
+Link: https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research
