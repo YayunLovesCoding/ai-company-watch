@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:53:13.237Z",
+  "generatedAt": "2026-12-15T11:14:35.032Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,27 +76,65 @@
     }
   ],
   "totals": {
-    "fetched": 39,
+    "fetched": 36,
     "deduped": 24,
-    "new": 1,
+    "new": 8,
     "byKind": {
-      "official": 11,
-      "external": 13
+      "official": 15,
+      "external": 9
     }
   },
   "items": [
     {
-      "id": "3ae278473343f7425f380072574db668e0d5d054",
-      "company": "Google",
+      "id": "e078b7d97d03b24d5b8616cab5c536e3bbe044fe",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHZ6R1J0N0NQWEUwOGZTS2M3emRjWUlpenFjQWZmTGdhLVU5MjF5bFBaYThmY1N1ejhaRFFLVXN5UDF1b2NJQk1RR1UwQ0h5eE5OMEk2NUwwVEM0WUJWdmVaRGhZS2dJQ1dKcmttTDEtUG5TNUhMcmtLdDRTaHBhTmdTalNaWG9CVUNibG5OaE9PSks1WUVDMjBBUGVBc3VsSXJYYzBXbEdxbHJBN2ZKd2NUdmFxUUVpS1lWbTRUZFlhYkFIdTNHXzJIMDA?oc=5",
-      "title": "Google DeepMind veteran’s Latent Labs unveils new drug design model, signs AbbVie partnership",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3RlNmFQc1hQbU9sT3NSQ3E4czNBajhZdk9qN0M1d0I0ZDNpTnhGYUN5RWIzcW9DWVZyaWoxalJhOEZVei1faTc2T0ZqZlZ1TDJxYzd3ZGU4STg4UTdkbUY5a19fSW1yTkVnTVhYa2NYZlhzbzg3V3NidWFUdXVXcXNhSkhyMFZxTm00WUJFWndhMmhHcm9vQ0xOZVU?oc=5",
+      "title": "Oracle Wraps Abilene Data Center Ahead of Schedule, Earning Praise From OpenAI’s Greg Brockman: ‘Grateful for Our Partnership’",
       "summary": "",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "publisher": "Fortune",
+      "publishedAt": "2026-12-15T01:46:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "a92cfc266bb278c194d392f95589995ce58ab85f",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3JXSFFKTmJxdkJfX1d3NWVEencxcExjOFBEVnRVeF80TW51cGFQd1RCWWJTMnZBOTViUVRmYWRiVDBfVVZTRWpvT05aUnFxR2NGcF9uM0dlUl9kTnN3ZmtTT0s3V2c1S09QU2JiaFpFS2ZhVGdHemd0Qy1WdFktZXFFc095Qm1zRVJnRjJUcGExeVdPam9sRGo0S2RNVy1uNDNLUHFJQW1Nd0lLSjFlM2VLTXI?oc=5",
+      "title": "Law firm cries foul over fees in $1.5 billion Anthropic settlement",
+      "summary": "",
+      "publishedAt": "2026-12-10T18:32:58.000Z",
+      "publisher": "Reuters",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "e96149b8fbae5ff166fb57f5e1255c63243ee903",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU1uYy0tUVpCSjdtazhnSVlJZDNwRzdzNjhZbkRNWVNRSVY4UWNCWGNaamtBVklMNDhKRG5TVThrVklUXzlYcE9DT3JfMVd0d192YWNvdUdDdU5UeXlXVjhlQzBQN0Zqa2w4LUswamdmQTVBdi1aYTJTSFEzOTFqYnVCVDIxa1ZmSGRPaXpBYTkzTExOSHZIWU1xZXpJdVE?oc=5",
+      "title": "Lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI, being sued for $107 million — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training",
+      "summary": "",
+      "publishedAt": "2026-12-10T14:20:44.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -124,55 +162,36 @@
       }
     },
     {
-      "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
-      "company": "OpenAI",
+      "id": "b787bb1601ee9ebc0cd7979ef8e2dac7379b6b5b",
+      "company": "Google",
       "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
         "score": 5,
-        "reason": "Corporate move or major external event"
+        "reason": "Flagship model or product launch"
       }
     },
     {
-      "id": "76916be0acd1a239693069e4911b0f30b253e966",
-      "company": "Anthropic",
+      "id": "3e8fd4c74aaaa82c717191b05ec6c91dff08218d",
+      "company": "Microsoft",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2JEa0NpNk8waUJsWWdYWVFVdEJlRndDa3duTk5kRTVQWWhiWlRkRTJzeHRGT2VId0NUMXVLX1hRcG5yOXEtblc3b3JHc3N4WkpXTktZOVpDSm5lT09xVFFGVjBIMUphYVhoQnd6SFF1WEVMWEF3VUd6STJuU2k0VGZZb2J0NmZNVjl2eFJwWWFzNmNyU3B3?oc=5",
-      "title": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX1gtU2YyUHNkTmhrOTFiVWk0M2g4VXdVaWJhTDUyVHowS3ZSSk5uQjZjT1A2WVJ6N2xYblJzYXlYbFFObTZvcW0xeGxMSkJ0bzF0UDZyY0VnVS1DUUpaVThYcm9DWlhtYnFRbF9FdGIxZ2lKQXk3OGF4Y1ZCOXlWekEwRGhqREREVVhQS0tPQTA?oc=5",
+      "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
       "summary": "",
-      "publishedAt": "2026-12-13T15:48:01.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "e364db2482bbb276ce3848d97debc7012490289c",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "",
-      "publishedAt": "2026-12-12T17:27:55.000Z",
-      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-14T17:06:54.000Z",
+      "publisher": "Yahoo",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -192,6 +211,25 @@
       "summary": "",
       "publishedAt": "2026-12-09T22:11:00.000Z",
       "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -276,74 +314,17 @@
       }
     },
     {
-      "id": "da7560e4558a11c2a98fc1e5794d1420b9457cac",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZE40eVB4TnRRbm1FaGNjX05IWVVvS2stMzZNNUZmQkxmS2k3em5BZXpvLXVKRzBadVFXRFVWSjRYN0NMSVp3akwxZ2NmVmJhaTB1SV9pVE1RYkQ0Z05ESTJpVVdleTBTUS13QWM0WUcxOGtfeU53TC1aZ2lNbUlXcVBpSkREckFuVXRPQVAzWHc?oc=5",
-      "title": "Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If Even Meta, Who Has Niagara Falls…’",
-      "summary": "",
-      "publishedAt": "2026-12-11T23:30:07.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "c0152525bf54cbbe9c633174d58de9a980b7b2c4",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53OVBjS1ZzQ194S09Ja3JTX29OMllCMlBWcXU0bHV1aTBTcHFjTFNJWmJUOHlReTdYT2plUXhSUklBQlZPZmR3a3dNaHNRUUY4WG5ZLW9mWVllZE1Eb0lzQlhMOVVaLTBfNWJ4TTlGc0N5UQ?oc=5",
-      "title": "Anthropic co-founder gifts shares to U.S. children",
-      "summary": "",
-      "publishedAt": "2026-12-11T18:38:10.000Z",
-      "publisher": "Axios",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "9d0b40301c4a636fdb655c9f54b612dd29d41dd6",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2xMVkJLQkFNZzN1VUpNSF9jekVRUVhBQjByZS1WMnVTVnk3YWFrLS05S1pEaUpwR0k0RFVlN2NsMWI5SDZ4c3N0QUNvenAzakRFTlBleEs2VHNpckJZckgydmxzNER0MXJtZHNB0gFzQVVfeXFMUGRjY2gxRDhzV1V3OEhsZV9qX1plYTVXSlRUVDh4UFlHZFM3MXBGSHROX3BxSUlrQmwzYjV4U0NtalBJYkRITjhVYXljMmN4Z0FKQ3h1ZTFrOHh3RVM3ZEVEdUZJSDVjNDRfeW9WaU1XOUItaw?oc=5",
-      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
-      "summary": "",
-      "publishedAt": "2026-12-11T15:58:58.000Z",
-      "publisher": "CNBC",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "b7444d22abec597d4b8be2d376a4c3b72b31f4ea",
+      "id": "e364db2482bbb276ce3848d97debc7012490289c",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUJBUENBeXhRM0syU25Ebnhac2w3ZGpyUnRqMzhNS01sQjR5clduRjFHYlE0aFhyU0VITmYyTU1xdDhmV1RTUWpJcHNET2pZLUs2TDFIQnNXYk9UQUF5eGtTa3l6YU10dThZLVhXbWYwWE9ROUpIUkJhTGhqS1FjMkoyOFlMVU9DSVhzczM1X0tiTE9FeEp6S0ZxTnplZTduNm55Ug?oc=5",
-      "title": "Cloudflare CFO Dismisses Breach Rumors, Highlights OpenAI Project and Developer Growth",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+      "title": "OpenAI reportedly sees major revenue slowdown",
       "summary": "",
-      "publishedAt": "2026-12-10T09:12:08.000Z",
-      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "publisher": "TechCrunch",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -371,17 +352,17 @@
       }
     },
     {
-      "id": "1ea284714009c26426f98286861ea6139e0ed7d3",
+      "id": "98335f29ae03741fbb2b7b461fba78ee6ad85501",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnVPY3pLLWhkTk50bGNsSXRfYjBYWEt0bEIxSGdraHUwVFBWWFdxRjl6dTRNVFh6cnlsYk1UaF9aMk1pamk1aENvMjZuMWtwNnd0QmVCTGVyaFR2R3NTOWdVZ3o4Q2ZoWEF6cWhwaHdiOVJ3MWJfOHljQV9mM29RSzNnNTc2Wlpvelk0LVBaRWJHaHlhVU16QWpJNExkRlFRZjlz?oc=5",
-      "title": "Jim Cramer Weighed Selling Microsoft Before Its OpenAI Deal Changed",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmpZaU5uR2Q5MUQ4aWNhOFdXa2plUU13dGQxQ2ZhNFBPY3laNDRmbXZXZ0kzbjNkdDZmdlBKUWJxTDRZZDFZT2oxYk42Yk9NdF9tS1VIdTd2Rk1DeXp4Ri0xdkM1N0JsS1ZLWFdELWtqdFMtaDd6NkxFRXg2akdPNzdMZzliRHh0THdiZFhR?oc=5",
+      "title": "From Anduril to OpenAI: Our Funding Tip Sheet",
       "summary": "",
-      "publishedAt": "2026-12-08T18:42:27.000Z",
-      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-09T01:36:00.000Z",
+      "publisher": "The Information",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -390,41 +371,22 @@
       }
     },
     {
-      "id": "127753270f88bf4826d27065bea25edc2597bdac",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OeGgtcy1ZUVhJNHg4eVVOcWdLenBGUHRybjNsN0tXZ1JVWmFZaHZIZmg0RU9KUW02S0JxNTV1b1hBZld3TDJxcFRaN2RzUm1icW1fYjdWazhVRmFfb2o3cHVWdnJHb2haZU9jS3ZSYzNpUkxPMjRyZlJ4UQ?oc=5",
-      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
-      "summary": "",
-      "publishedAt": "2026-12-08T01:06:58.000Z",
-      "publisher": "The New York Times",
+      "id": "763f7b94f11864e5572fdacbde3f9ebc600470e7",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "e3a525ab1b945b64b2e7cf0337648dc940050744",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXhLeEdfMnBFcGg3TDQwQzdLZE1XWkptYjFkWDJJSlhMa2FFVmlnT3JNUVBuNmZhcERZOU9ybVNlVkdQdVNwZE4xT0ZrZWtfUlY5eV9Fel9GM0NzenlUeFhHekM3WVlSVXVjTFZoZkw5cmtkX082amlxLUtLTGRDSEUtNlJwYzAyQzJma0RWSFFhUk9nR004dEhjYkliNHJBYTFIVTFOSQ?oc=5",
-      "title": "Residents want more from Meta's Huntsville data center",
-      "summary": "",
-      "publishedAt": "2026-12-07T12:18:56.000Z",
-      "publisher": "Axios",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
+        "reason": "Technical or research update"
       }
     },
     {
@@ -447,6 +409,63 @@
       }
     },
     {
+      "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/meet-skydive",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "c9299e788ee63bf8f0eefe3f6186ce992d6d82d5",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
       "id": "edfbd8a3cecd347611f51c1b2790f4a9e8bc8827",
       "company": "Google",
       "sourceKind": "official",
@@ -457,44 +476,6 @@
       "title": "10 years of showing our work in health and AI",
       "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
       "publishedAt": "2026-12-11T17:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "94e2d8999918c231f998b0ac1add2050bf725d21",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook",
-      "title": "Raising the bar on quality in Gemini Notebook",
-      "summary": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
-      "publishedAt": "2026-12-09T23:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "cb517d005a3843494079baa49b6d82d91621f321",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -540,26 +521,178 @@
         "score": 1,
         "reason": "Routine official update"
       }
+    },
+    {
+      "id": "57393245b4320d497392b4cd1a3c898de1ed972a",
+      "company": "Microsoft",
+      "sourceKind": "official",
+      "sourceId": "microsoft-ai",
+      "sourceLabel": "Microsoft AI",
+      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
+      "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake",
+      "title": "AI on pointe: How Dutch National Opera &#038; Ballet is aiming to help more people experience the magic of Swan Lake",
+      "summary": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
+      "publishedAt": "2026-12-10T14:29:42.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
     }
   ],
   "newItems": [
     {
-      "id": "76916be0acd1a239693069e4911b0f30b253e966",
-      "company": "Anthropic",
+      "id": "e078b7d97d03b24d5b8616cab5c536e3bbe044fe",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2JEa0NpNk8waUJsWWdYWVFVdEJlRndDa3duTk5kRTVQWWhiWlRkRTJzeHRGT2VId0NUMXVLX1hRcG5yOXEtblc3b3JHc3N4WkpXTktZOVpDSm5lT09xVFFGVjBIMUphYVhoQnd6SFF1WEVMWEF3VUd6STJuU2k0VGZZb2J0NmZNVjl2eFJwWWFzNmNyU3B3?oc=5",
-      "title": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3RlNmFQc1hQbU9sT3NSQ3E4czNBajhZdk9qN0M1d0I0ZDNpTnhGYUN5RWIzcW9DWVZyaWoxalJhOEZVei1faTc2T0ZqZlZ1TDJxYzd3ZGU4STg4UTdkbUY5a19fSW1yTkVnTVhYa2NYZlhzbzg3V3NidWFUdXVXcXNhSkhyMFZxTm00WUJFWndhMmhHcm9vQ0xOZVU?oc=5",
+      "title": "Oracle Wraps Abilene Data Center Ahead of Schedule, Earning Praise From OpenAI’s Greg Brockman: ‘Grateful for Our Partnership’",
       "summary": "",
-      "publishedAt": "2026-12-13T15:48:01.000Z",
+      "publishedAt": "2026-12-15T01:46:00.000Z",
       "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "b787bb1601ee9ebc0cd7979ef8e2dac7379b6b5b",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "3e8fd4c74aaaa82c717191b05ec6c91dff08218d",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX1gtU2YyUHNkTmhrOTFiVWk0M2g4VXdVaWJhTDUyVHowS3ZSSk5uQjZjT1A2WVJ6N2xYblJzYXlYbFFObTZvcW0xeGxMSkJ0bzF0UDZyY0VnVS1DUUpaVThYcm9DWlhtYnFRbF9FdGIxZ2lKQXk3OGF4Y1ZCOXlWekEwRGhqREREVVhQS0tPQTA?oc=5",
+      "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+      "summary": "",
+      "publishedAt": "2026-12-14T17:06:54.000Z",
+      "publisher": "Yahoo",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 4,
         "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "763f7b94f11864e5572fdacbde3f9ebc600470e7",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Technical or research update"
+      }
+    },
+    {
+      "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/meet-skydive",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "c9299e788ee63bf8f0eefe3f6186ce992d6d82d5",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
       }
     }
   ],
