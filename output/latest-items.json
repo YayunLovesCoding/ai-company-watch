@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:55:09.809Z",
+  "generatedAt": "2026-12-16T22:06:06.287Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,26 +76,121 @@
     }
   ],
   "totals": {
-    "fetched": 32,
+    "fetched": 42,
     "deduped": 24,
-    "new": 12,
+    "new": 13,
     "byKind": {
-      "official": 19,
-      "external": 5
+      "official": 14,
+      "external": 10
     }
   },
   "items": [
     {
-      "id": "65aef181957062db6d4477fb84f4740ea8b4789f",
-      "company": "Anthropic",
+      "id": "9af1c73f578cf115b65c29c92cb168910a3eb600",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWm85dTk0SU4ybldGLW5rQWVINTFLZGluSUQ4d3pscmdBclpqLUpVcHhfenhkLUtuakZlNWJONmVJOWUwYlJEcTl2bFU3ek5mYm9PUFVwYUVmR2tScjlaX2tiWjlBLVQ5RDNfV2pxVThkZE0yVWFmSGxnVG9VRWo1SWo4aEdzWVM5dldSTW9YYlBad1l0T0ZjV25WSl8zb1h0TTN1MS0tb2djTWJfYXBDSWx2aEJESTU5U1dVZkFJWTBKQQ?oc=5",
-      "title": "Anthropic cofounder Jack Clark hits back at critics who accuse the company of ‘regulatory capture’",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
       "summary": "",
-      "publishedAt": "2026-12-15T18:26:00.000Z",
+      "publishedAt": "2026-12-16T22:02:38.000Z",
+      "publisher": "The Washington Post",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "c2f2e4a360abc692748553b09896c6fd689bc567",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "summary": "",
+      "publishedAt": "2026-12-16T21:17:04.000Z",
+      "publisher": "Reuters",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "30966adc0110392cc91a91bad9c93741126007d7",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5",
+      "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "summary": "",
+      "publishedAt": "2026-12-16T19:11:29.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "202a83acc084e80db5467a88352625c8fdafda16",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21HRFRaOUFoT1ZmWU42MGRWT25kQkc4LXlQWlRiNDJGbzRBX1pLZktBWC1iWlphOHJTdkV5Z1d5X3dEN0o2REt4SmZ2Y3BMSUFBU0pJXzdMMUxyY25MS3hNWmFfdGJVRTRMRjA2by1zVkFGTDFLd2NHWXJVc2RldkRfcnZmNV94UGNOb0hfc2xTaEdiRzMzME1tWlBiVlJkUjVXWVplcFVZZGpzTklpbk55cWlNWnd1YmpnNQ?oc=5",
+      "title": "Google to let schools turn off AI search results in $1B FTC settlement",
+      "summary": "",
+      "publishedAt": "2026-12-16T19:00:15.000Z",
+      "publisher": "NBC News",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "153dc1203ac8c4df04499268b66eb957689fb868",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+      "summary": "",
+      "publishedAt": "2026-12-16T18:58:21.000Z",
+      "publisher": "Axios",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "e58d57a73ff2df33f2605ca6c93f0c75c0d93413",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ1ZGak8wRndUcE5lRU9uel90Z2l1aFlPSDEyWGVOck90Z0xvUm80MkVxWElJVHozUEY2RDhVQzBCS3lXTzIxU2dEX2MwNk9rOFBmSWRpNXpLWG1SZlQ5MHY1ODJkYy1vaVV1dlBoSFg4dDRtMUhpeWw1bTRUNjNWblFoLWQ0UGotcTN4T3dhdEF0QTRyUkxQRmJPUGhCZ0JnVVJkekVBMA?oc=5",
+      "title": "Google will pay $1 billion in a record FTC settlement and let schools turn off AI in Search",
+      "summary": "",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
       "publisher": "Fortune",
       "discoveryMethod": "feed",
       "classification": {
@@ -105,41 +200,60 @@
       }
     },
     {
-      "id": "a92cfc266bb278c194d392f95589995ce58ab85f",
+      "id": "540134ef3a192e0ef684ef8a7d22ebc471263c62",
       "company": "Anthropic",
       "sourceKind": "external",
       "sourceId": "external-anthropic-major",
       "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3JXSFFKTmJxdkJfX1d3NWVEencxcExjOFBEVnRVeF80TW51cGFQd1RCWWJTMnZBOTViUVRmYWRiVDBfVVZTRWpvT05aUnFxR2NGcF9uM0dlUl9kTnN3ZmtTT0s3V2c1S09QU2JiaFpFS2ZhVGdHemd0Qy1WdFktZXFFc095Qm1zRVJnRjJUcGExeVdPam9sRGo0S2RNVy1uNDNLUHFJQW1Nd0lLSjFlM2VLTXI?oc=5",
-      "title": "Law firm cries foul over fees in $1.5 billion Anthropic settlement",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVZvQ21pX1dNYzIycWVwVWNLX2MzeHU5Y0tqWUxhMHN6bjB2S01ENjdLWUpYZ0lOLUM3b0t2ODRXUUs5UGFUZUxIV1NvS205cU5yVDRSbmZLMjRjNXg2eG5zSGhOMm9rMnpxUzVOTDZxVFpnTDdKM2Vlb09qSkgxbFJzNlUzTW4yY0k4TzRybGN1Y1hTSXRlMVpNTEkxczNrLXJQOEpuaVM1N0pMOXFQZWdCcEFkZDJoSnhQZUZxaDlzWlFiMEE?oc=5",
+      "title": "Anthropic stock falls as states sue to halt advanced AI development",
       "summary": "",
-      "publishedAt": "2026-12-10T18:32:58.000Z",
-      "publisher": "Reuters",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 6,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "e96149b8fbae5ff166fb57f5e1255c63243ee903",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU1uYy0tUVpCSjdtazhnSVlJZDNwRzdzNjhZbkRNWVNRSVY4UWNCWGNaamtBVklMNDhKRG5TVThrVklUXzlYcE9DT3JfMVd0d192YWNvdUdDdU5UeXlXVjhlQzBQN0Zqa2w4LUswamdmQTVBdi1aYTJTSFEzOTFqYnVCVDIxa1ZmSGRPaXpBYTkzTExOSHZIWU1xZXpJdVE?oc=5",
-      "title": "Lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI, being sued for $107 million — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training",
-      "summary": "",
-      "publishedAt": "2026-12-10T14:20:44.000Z",
+      "publishedAt": "2026-12-16T16:25:47.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 6,
+        "score": 7,
         "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "7c849e9715bb586ad46d0f3fb794dd57ee9f39c6",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "summary": "",
+      "publishedAt": "2026-12-16T12:25:32.000Z",
+      "publisher": "CNBC",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "ae8ae64b3d29d0d34c2aaac0eeb457ee1c1841f0",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
       }
     },
     {
@@ -162,6 +276,25 @@
       }
     },
     {
+      "id": "30c8b65ad879bb67ae83a9c1906c2d7ed0bb4b70",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTI4Q3dyNW1sT0t2WGhNNVVWQUhVR1dxY2wyX2dFTHhic3lsaTJrZDZJZ2taUVl3cHJIa3EzdDdEaUNGSEJwUUNqRGF2WmNRLUI1S3NTRnI0dGdwXy1WX3gxWWFXQ05zQW5ZVU5tUlIwSHotcWMzTEdNcDVEcF9Wek42Rlltb0dBNDJFS3JfWTRmb0VXR0dLcjZYQ2toUWYxbU9UQjFaaw?oc=5",
+      "title": "Watch Anthropic Rebounds; STMicroelectronics Moves on Amazon Deal",
+      "summary": "",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "publisher": "Bloomberg.com",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
       "id": "a89342c6a0a5a8e4d54681151be5b3c357d14988",
       "company": "Microsoft",
       "sourceKind": "external",
@@ -173,25 +306,6 @@
       "summary": "",
       "publishedAt": "2026-12-09T22:11:00.000Z",
       "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "title": "Is insurance the answer?",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -219,79 +333,22 @@
       }
     },
     {
-      "id": "528458869de687f292780d1427b68efe4e8bbfac",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXN5VUlKQmoxbjktRGNpczVXMGhaWk0xclpISVcyTXp5WC1yS3hfdldzYV9YYWFtaF9CS0V1Z0ZURnpSUThpRTEtY3lidlpGVzlWWDFELUVydGlVTFh4ZXI1M1htQUpzN25jemVWcV9LTDZZWGhHUy1nS2NnZGZ1T2ln?oc=5",
-      "title": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt",
-      "summary": "",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "publisher": "Fortune",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "3068b48e9764170660750b085d57acbaa802cbf3",
-      "company": "Google",
+      "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
+      "company": "OpenAI",
       "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa",
-      "title": "Announcing the first research projects selected for REPLIQA",
-      "summary": "Today we’re announcing the selection of the first cohort of research projects for the REPLIQA initiative.",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "4a027f04eea337489487f29ba9e7954738283f01",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "publishedAt": "2026-12-15T17:30:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "d2e5e381a1adf89cbb7978cd93ab8b7cbec0c6b0",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "title": "How scientists really use AI, according to new data",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
+        "reason": "Safety, security, or policy update"
       }
     },
     {
@@ -333,6 +390,63 @@
       }
     },
     {
+      "id": "46a107ca0988dae486e0a907e02b24a63c3604e2",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "5315fd38f9158b30f10514b795f4e8478f802a91",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "6d1aade10c4ed9f336d872124b972ada642653d9",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
       "id": "708d63d6d7c24a24764785572fa15d6fba8d3a32",
       "company": "Meta",
       "sourceKind": "official",
@@ -362,25 +476,6 @@
       "title": "Gemini Decision 2: A frontier decision model",
       "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
       "publishedAt": "2026-12-15T21:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "c061f56dae5cd3203af0e79394595bfbdb1d62eb",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -445,115 +540,115 @@
         "score": 2,
         "reason": "Routine official update"
       }
-    },
-    {
-      "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "publishedAt": "2026-12-14T20:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/meet-skydive",
-      "title": "Meet Skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "57393245b4320d497392b4cd1a3c898de1ed972a",
-      "company": "Microsoft",
-      "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake",
-      "title": "AI on pointe: How Dutch National Opera &#038; Ballet is aiming to help more people experience the magic of Swan Lake",
-      "summary": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
-      "publishedAt": "2026-12-10T14:29:42.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "10310c209328b333bcb74674a62790ce398884c7",
-      "company": "Anthropic",
-      "sourceKind": "official",
-      "sourceId": "anthropic-news",
-      "sourceLabel": "Anthropic News",
-      "homepageUrl": "https://www.anthropic.com/news",
-      "url": "https://www.anthropic.com/news/announcements",
-      "title": "Announcements",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "87253efedaff810e9e069125a5f7f7cc952dd69f",
-      "company": "Anthropic",
-      "sourceKind": "official",
-      "sourceId": "anthropic-news",
-      "sourceLabel": "Anthropic News",
-      "homepageUrl": "https://www.anthropic.com/news",
-      "url": "https://www.anthropic.com/news/singapore-office-opening",
-      "title": "Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
     }
   ],
   "newItems": [
     {
-      "id": "65aef181957062db6d4477fb84f4740ea8b4789f",
-      "company": "Anthropic",
+      "id": "9af1c73f578cf115b65c29c92cb168910a3eb600",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWm85dTk0SU4ybldGLW5rQWVINTFLZGluSUQ4d3pscmdBclpqLUpVcHhfenhkLUtuakZlNWJONmVJOWUwYlJEcTl2bFU3ek5mYm9PUFVwYUVmR2tScjlaX2tiWjlBLVQ5RDNfV2pxVThkZE0yVWFmSGxnVG9VRWo1SWo4aEdzWVM5dldSTW9YYlBad1l0T0ZjV25WSl8zb1h0TTN1MS0tb2djTWJfYXBDSWx2aEJESTU5U1dVZkFJWTBKQQ?oc=5",
-      "title": "Anthropic cofounder Jack Clark hits back at critics who accuse the company of ‘regulatory capture’",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
       "summary": "",
-      "publishedAt": "2026-12-15T18:26:00.000Z",
+      "publishedAt": "2026-12-16T22:02:38.000Z",
+      "publisher": "The Washington Post",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "c2f2e4a360abc692748553b09896c6fd689bc567",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "summary": "",
+      "publishedAt": "2026-12-16T21:17:04.000Z",
+      "publisher": "Reuters",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "30966adc0110392cc91a91bad9c93741126007d7",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5",
+      "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "summary": "",
+      "publishedAt": "2026-12-16T19:11:29.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "202a83acc084e80db5467a88352625c8fdafda16",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21HRFRaOUFoT1ZmWU42MGRWT25kQkc4LXlQWlRiNDJGbzRBX1pLZktBWC1iWlphOHJTdkV5Z1d5X3dEN0o2REt4SmZ2Y3BMSUFBU0pJXzdMMUxyY25MS3hNWmFfdGJVRTRMRjA2by1zVkFGTDFLd2NHWXJVc2RldkRfcnZmNV94UGNOb0hfc2xTaEdiRzMzME1tWlBiVlJkUjVXWVplcFVZZGpzTklpbk55cWlNWnd1YmpnNQ?oc=5",
+      "title": "Google to let schools turn off AI search results in $1B FTC settlement",
+      "summary": "",
+      "publishedAt": "2026-12-16T19:00:15.000Z",
+      "publisher": "NBC News",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "153dc1203ac8c4df04499268b66eb957689fb868",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+      "summary": "",
+      "publishedAt": "2026-12-16T18:58:21.000Z",
+      "publisher": "Axios",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "e58d57a73ff2df33f2605ca6c93f0c75c0d93413",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ1ZGak8wRndUcE5lRU9uel90Z2l1aFlPSDEyWGVOck90Z0xvUm80MkVxWElJVHozUEY2RDhVQzBCS3lXTzIxU2dEX2MwNk9rOFBmSWRpNXpLWG1SZlQ5MHY1ODJkYy1vaVV1dlBoSFg4dDRtMUhpeWw1bTRUNjNWblFoLWQ0UGotcTN4T3dhdEF0QTRyUkxQRmJPUGhCZ0JnVVJkekVBMA?oc=5",
+      "title": "Google will pay $1 billion in a record FTC settlement and let schools turn off AI in Search",
+      "summary": "",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
       "publisher": "Fortune",
       "discoveryMethod": "feed",
       "classification": {
@@ -563,16 +658,54 @@
       }
     },
     {
-      "id": "116f61e384eaefda5fca656db66ea69593eace5c",
+      "id": "540134ef3a192e0ef684ef8a7d22ebc471263c62",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVZvQ21pX1dNYzIycWVwVWNLX2MzeHU5Y0tqWUxhMHN6bjB2S01ENjdLWUpYZ0lOLUM3b0t2ODRXUUs5UGFUZUxIV1NvS205cU5yVDRSbmZLMjRjNXg2eG5zSGhOMm9rMnpxUzVOTDZxVFpnTDdKM2Vlb09qSkgxbFJzNlUzTW4yY0k4TzRybGN1Y1hTSXRlMVpNTEkxczNrLXJQOEpuaVM1N0pMOXFQZWdCcEFkZDJoSnhQZUZxaDlzWlFiMEE?oc=5",
+      "title": "Anthropic stock falls as states sue to halt advanced AI development",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:25:47.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "7c849e9715bb586ad46d0f3fb794dd57ee9f39c6",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "summary": "",
+      "publishedAt": "2026-12-16T12:25:32.000Z",
+      "publisher": "CNBC",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "ae8ae64b3d29d0d34c2aaac0eeb457ee1c1841f0",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -582,111 +715,35 @@
       }
     },
     {
-      "id": "3068b48e9764170660750b085d57acbaa802cbf3",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa",
-      "title": "Announcing the first research projects selected for REPLIQA",
-      "summary": "Today we’re announcing the selection of the first cohort of research projects for the REPLIQA initiative.",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "4a027f04eea337489487f29ba9e7954738283f01",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "publishedAt": "2026-12-15T17:30:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "d2e5e381a1adf89cbb7978cd93ab8b7cbec0c6b0",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "title": "How scientists really use AI, according to new data",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "b12d9d8f20127ff65254e97c85104a407eed79b1",
+      "id": "30c8b65ad879bb67ae83a9c1906c2d7ed0bb4b70",
       "company": "Anthropic",
-      "sourceKind": "official",
-      "sourceId": "anthropic-news",
-      "sourceLabel": "Anthropic News",
-      "homepageUrl": "https://www.anthropic.com/news",
-      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-      "title": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTI4Q3dyNW1sT0t2WGhNNVVWQUhVR1dxY2wyX2dFTHhic3lsaTJrZDZJZ2taUVl3cHJIa3EzdDdEaUNGSEJwUUNqRGF2WmNRLUI1S3NTRnI0dGdwXy1WX3gxWWFXQ05zQW5ZVU5tUlIwSHotcWMzTEdNcDVEcF9Wek42Rlltb0dBNDJFS3JfWTRmb0VXR0dLcjZYQ2toUWYxbU9UQjFaaw?oc=5",
+      "title": "Watch Anthropic Rebounds; STMicroelectronics Moves on Amazon Deal",
       "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "publisher": "Bloomberg.com",
+      "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
-        "score": 3,
-        "reason": "Safety, security, or policy update"
+        "score": 4,
+        "reason": "Trusted external coverage"
       }
     },
     {
-      "id": "708d63d6d7c24a24764785572fa15d6fba8d3a32",
-      "company": "Meta",
-      "sourceKind": "official",
-      "sourceId": "meta-newsroom",
-      "sourceLabel": "Meta Newsroom",
-      "homepageUrl": "https://about.fb.com/news/",
-      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
-      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-      "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-      "publishedAt": "2026-12-16T05:16:27.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "e04ac360ed233e0611f61ce4e68f306b4817eac4",
+      "id": "46a107ca0988dae486e0a907e02b24a63c3604e2",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
-      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "publishedAt": "2026-12-16T20:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -696,16 +753,16 @@
       }
     },
     {
-      "id": "c061f56dae5cd3203af0e79394595bfbdb1d62eb",
+      "id": "5315fd38f9158b30f10514b795f4e8478f802a91",
       "company": "Google",
       "sourceKind": "official",
       "sourceId": "google-ai",
       "sourceLabel": "Google AI",
       "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -715,54 +772,16 @@
       }
     },
     {
-      "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
-      "company": "OpenAI",
+      "id": "6d1aade10c4ed9f336d872124b972ada642653d9",
+      "company": "Google",
       "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "6276ecf02783ca15b81a14020947d0dc3b700445",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
