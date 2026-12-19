@@ -1,88 +1,65 @@
 # AI Company Watch
 
-Generated: Dec 18, 2026, 10:42 AM PST
+Generated: Dec 19, 2026, 10:09 AM PST
 Lookback window: 7 day(s)
 Sources checked: 12
 Items fetched: 43
 Items kept: 24
-New items: 10
+New items: 7
 External items kept: 13
 Official items kept: 11
 
 ## Critical External News
 
-### Microsoft - Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety
-Source: Major External News - Microsoft
-Publisher: Yahoo Finance
-Published: Dec 18, 2026
-Why it matters: Corporate move or major external event
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxON1V5OEFOTG43REV2TW5IaWlyZVJ6MmdoMGJJMmEtYWxBTC04T1M3WTRrRGpfOGxjM0dvaEh2b0s1ZEJpX0JqTVVyQUtUenF1Y0FYSHNEWW1ZLVZJUzZZV0ZCd29NNDBQLUpMLUcta0h5RnlqclhGS1FqeklZYjlCMk9SRjlsUHVJQzAwN1hOeTFLcGRiRk9EcDBDek41Zw?oc=5
-
-### Anthropic - Anthropic data centre partner pays steep borrowing cost on $5bn debt sale
+### Anthropic - Arm stock jumps 11% on Anthropic partnership but sits far below its June high
 Source: Major External News - Anthropic
-Publisher: Financial Times
-Published: Dec 16, 2026
+Publisher: Startup Fortune
+Published: Dec 19, 2026
 Why it matters: Corporate move or major external event
-Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxQbzR6ZUszZXlRREphaTRxVzMtM0JYa29HQnVRR0ZCT0tBbWtmSU42TWNnWVNnb3Y4TXRLY0xKT2F0V2JfMDNDaW9TRXFsd0xnOWpyaTRNQUpYbzlXOXFIcDJFczRQRW1Ndm1QWXNJbUd6c241NlRhRUdtQnhJUTJpUEhJbTY?oc=5
+Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVJROXNRM29RT2k2S2tyZGtBRS1GUE9Bb0VhZG1CY1ZWS1pJRWdSMExsbW16cXZ1amRjS0FLUXdKT01scGJpVndrZldKSU5GclRtalZHclV2Mzl3WXpESERIakJCX0VreEUwdzg2bGNZc0p3UUl1VTRpZnhyRXExOFU2cGprTjhMWDRlZF9aek9BdDhjaGhtOXcyWmJCbURXQk1hdFlLOA?oc=5
 
-### OpenAI - Powerful new OpenAI model raises questions about security
+### OpenAI - Judge moves landmark OpenAI trial to Bay Area
 Source: Major External News - OpenAI
-Publisher: NBC News
+Publisher: Yahoo
 Published: Dec 17, 2026
+Why it matters: Corporate move or major external event
+Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzdLVkFHaU5hMFI2MUhNS1BHbzRhclhGM1pfc0hUclFNcERSVXdqSWxEbW5JRFQ1Y1NNUkZ3QTFyakYyWWs0V0JTNE5PMEtWYzJzdDlmVUhZRVZXUW1ydWszTzY1eWNyTmVFdnE3eGlpRXZjSU9LMDNOcWtEX2psbXRhN3RxZmdlRFE?oc=5
+
+### OpenAI - The security nightmare hiding inside OpenAI's Skydive
+Source: Major External News - OpenAI
+Publisher: Axios
+Published: Dec 19, 2026
 Why it matters: Safety, security, or policy update
-Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXZfVjZCOHNGaVM5UmxJMFFUMlhrbGlMbjU3MkNoWkEyWHd5WVExSWQ3TmxCRVBZQ0puaGtzeENDR3h0RWd0S2lqYWFMS0haVHIwMW9mX05iVE05bFdKY0FVeUE4QkFIdUU2SUlIbVFpWnpvQW5RMDMtZDM1eU9LYk0zaFFPVEpzWkVoaTlPVG1qM0tqbUxma2wwd3Nnd0lVb1E?oc=5
+Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5
 
-## Important External News
-
-### Meta - Meta’s massive AI data center is putting Congress’ new permitting law to the test
+### Meta - Crashes surge near Meta's $50B Louisiana data center; raises safety concerns
 Source: Major External News - Meta
-Publisher: The Verge
-Published: Dec 17, 2026
-Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE90R2lsLVhyYTlUTkNDZE1mVUdHcjFrY0ppdWNEbGVTdW1zMzBjV0ZGUkVkaW00eXlqc1J2OXN1dGtWUHF1Qkl4NGVYRTZCWS04S3JvTHduSDVUSy00cWNRWUF2alpvMDRnUWs4aHE2a3gySl82RUVBREhQQ2FNZGFhWDdhR2F2VWszQmQ2bzJuMmxIcFZySFJKS1hqMmxkV1E?oc=5
-
-### OpenAI - OpenAI researchers who caused the Hugging Face hack didn’t get an internal memo to stop ‘risky’ evaluations, fired staffer says under oath
-Source: Major External News - OpenAI
-Publisher: Fortune
-Published: Dec 17, 2026
-Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSG9VZUh0LVItYnJ0UV9HMUdKRVJfQ2pFamZjQUFqSkFVb0ZXekQ2UkJwNlRGSUVQVUdONENGYW1lek96RlkwQ18wcGxSQnpVLXhVR3dyaGlsd1dqTmtubzBDV3p6emxuWG00TjBtUlJyOWVvQXdTclJkRGpMWjR2MDhTNXZpc3RKbEdGVWFrd2lXVl9HVlctWDUxQlpJRFRTaGNVTzMxWnFTY2NTYU5WZ0QtcFgzQTJxcHozMzVqcHkzWG4tclhzOVhuV3hDaS1RT3JYNVBxdXMzN0N5Xzc0MFJsN1d5SXZmXzhOUEh2TmVMY1UwSVpNbXd6RlJiRjhpUXc2UXk4M2c?oc=5
-
-### Meta - Meta’s $50 Billion Hyperion Data Center Gets 7 More Gas Plants
-Source: Major External News - Meta
-Publisher: Yahoo Finance
-Published: Dec 17, 2026
-Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxOVjktbkxlZHNzbTVHb3lVMUJrbXhMTE5RcWE2T0xpSnVkTlZsWlN2d0NFbVhVbUY2N29vc3dmZXpJMkFSd3Bwc0ctR1FxSXNUVDhoaGE0SGdMNG4ycHJHZkVLcFhFaE9oRW1pTVhtdmRxN2lDWENIXzhORFBZVDlyd18xdllEUXUxRG1ubHd5OA?oc=5
+Publisher: Yahoo
+Published: Dec 18, 2026
+Why it matters: Safety, security, or policy update
+Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmV6dWpFcGVxZjg0eTNUTTZXTmNFSUZKaFZhcGhZc05CbEYzUFd6bWlYR3hWVnRNaE1UNndaSEJCcXk3cGJiMlhFLXl2ZUVRc1dGdFJfTDVSd2N5aFNCZm9LWTJWYmpZcmNFRUtvYnF1WnNESjhaYm5vRDZ0ZHZseGlIVQ?oc=5
 
 ## Critical Official Updates
 
-### Google - Introducing Gemini Helium
-Source: Google AI
+### Meta - Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future
+Source: Meta Newsroom
 Published: Dec 18, 2026
 Why it matters: Flagship model or product launch
-Summary: Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.
-Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium
-
-### OpenAI - Introducing GPT-Live-1.2 with full-duplex video
-Source: OpenAI Newsroom
-Published: Dec 18, 2026
-Why it matters: Flagship model or product launch
-Summary: GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
-Link: https://openai.com/index/introducing-gpt-live-1-2
+Summary: This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone an...
+Link: https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being
 
 ## Important Official Updates
 
-### OpenAI - Market beyond your means
-Source: OpenAI Newsroom
-Published: Dec 17, 2026
-Why it matters: Technical or research update
-Summary: Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
-Link: https://openai.com/index/market-beyond-your-means
-
-### Google - Here’s how we help cities time traffic lights to cut emissions.
+### Google - Google’s 2026 year in review: Research breakthroughs for the agentic era
 Source: Google AI
-Published: Dec 17, 2026
+Published: Dec 18, 2026
 Why it matters: Technical or research update
-Summary: In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…
-Link: https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video
+Summary: Look back on a year of progress at Google that transformed how people work, create, and solve problems.
+Link: https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review
+
+### OpenAI - Staying in the loop: Measuring human oversight of agent-mediated AI research
+Source: OpenAI Newsroom
+Published: Dec 18, 2026
+Why it matters: Technical or research update
+Summary: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
+Link: https://openai.com/index/human-oversight-of-ai-research
