@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:09:46.067Z",
+  "generatedAt": "2026-12-20T18:11:50.006Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,9 +76,9 @@
     }
   ],
   "totals": {
-    "fetched": 43,
+    "fetched": 42,
     "deduped": 24,
-    "new": 7,
+    "new": 1,
     "byKind": {
       "official": 11,
       "external": 13
@@ -119,26 +119,7 @@
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "6de04c6e972aeb59b2f79c129359278d666cf1ec",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzdLVkFHaU5hMFI2MUhNS1BHbzRhclhGM1pfc0hUclFNcERSVXdqSWxEbW5JRFQ1Y1NNUkZ3QTFyakYyWWs0V0JTNE5PMEtWYzJzdDlmVUhZRVZXUW1ydWszTzY1eWNyTmVFdnE3eGlpRXZjSU9LMDNOcWtEX2psbXRhN3RxZmdlRFE?oc=5",
-      "title": "Judge moves landmark OpenAI trial to Bay Area",
-      "summary": "",
-      "publishedAt": "2026-12-18T00:01:00.000Z",
-      "publisher": "Yahoo",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
+        "score": 6,
         "reason": "Corporate move or major external event"
       }
     },
@@ -190,7 +171,7 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
       "title": "The security nightmare hiding inside OpenAI's Skydive",
       "summary": "",
-      "publishedAt": "2026-12-19T15:07:26.000Z",
+      "publishedAt": "2026-12-19T15:09:09.000Z",
       "publisher": "Axios",
       "discoveryMethod": "feed",
       "classification": {
@@ -219,22 +200,22 @@
       }
     },
     {
-      "id": "73e2b1b3040c615abd54357c4b84833709ae2a97",
-      "company": "OpenAI",
+      "id": "53a81f60abeb54601fe5b311ecde57dba4694ec4",
+      "company": "Microsoft",
       "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXZfVjZCOHNGaVM5UmxJMFFUMlhrbGlMbjU3MkNoWkEyWHd5WVExSWQ3TmxCRVBZQ0puaGtzeENDR3h0RWd0S2lqYWFMS0haVHIwMW9mX05iVE05bFdKY0FVeUE4QkFIdUU2SUlIbVFpWnpvQW5RMDMtZDM1eU9LYk0zaFFPVEpzWkVoaTlPVG1qM0tqbUxma2wwd3Nnd0lVb1E?oc=5",
-      "title": "Powerful new OpenAI model raises questions about security",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWRzbzlKTWtyVno0Nkk0ZHAxaEdJdzJOWTV6N09Jb1RuRlBRZDE3Q0NQMS1qU3hoNmVoaDY2WHdubUpkSFVRZHRvb2NwVEFWeWNjT2Izb3hQamlTWEZ6Y1VZQlM0bzVqNzZkU09ydkZPVUFVR2paU1ZXYllwUy1TZVI4WWFCdm9KOEJpcWRrWkh0UU56RDNhTnFVXzhnN3kwYmNxLVFn?oc=5",
+      "title": "Microsoft Releases Update to Address Its Second Security Flaw in a Week. What All the Issues Mean for MSFT Stock.",
       "summary": "",
-      "publishedAt": "2026-12-18T01:52:33.000Z",
-      "publisher": "NBC News",
+      "publishedAt": "2026-12-15T19:55:59.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
         "score": 5,
-        "reason": "Safety, security, or policy update"
+        "reason": "Flagship model or product launch"
       }
     },
     {
@@ -257,6 +238,25 @@
       }
     },
     {
+      "id": "73e2b1b3040c615abd54357c4b84833709ae2a97",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXZfVjZCOHNGaVM5UmxJMFFUMlhrbGlMbjU3MkNoWkEyWHd5WVExSWQ3TmxCRVBZQ0puaGtzeENDR3h0RWd0S2lqYWFMS0haVHIwMW9mX05iVE05bFdKY0FVeUE4QkFIdUU2SUlIbVFpWnpvQW5RMDMtZDM1eU9LYk0zaFFPVEpzWkVoaTlPVG1qM0tqbUxma2wwd3Nnd0lVb1E?oc=5",
+      "title": "Powerful new OpenAI model raises questions about security",
+      "summary": "",
+      "publishedAt": "2026-12-18T01:52:33.000Z",
+      "publisher": "NBC News",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
       "id": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
       "company": "Google",
       "sourceKind": "official",
@@ -270,8 +270,8 @@
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
+        "bucket": "important",
+        "score": 4,
         "reason": "Flagship model or product launch"
       }
     },
@@ -289,47 +289,9 @@
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
+        "bucket": "important",
+        "score": 4,
         "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "401aa5d80df0431166daca572e21e01cefe9a310",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE90R2lsLVhyYTlUTkNDZE1mVUdHcjFrY0ppdWNEbGVTdW1zMzBjV0ZGUkVkaW00eXlqc1J2OXN1dGtWUHF1Qkl4NGVYRTZCWS04S3JvTHduSDVUSy00cWNRWUF2alpvMDRnUWs4aHE2a3gySl82RUVBREhQQ2FNZGFhWDdhR2F2VWszQmQ2bzJuMmxIcFZySFJKS1hqMmxkV1E?oc=5",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "",
-      "publishedAt": "2026-12-18T02:01:00.000Z",
-      "publisher": "The Verge",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "de694149e0135feb04572e6e1ec54edcebd0a532",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSG9VZUh0LVItYnJ0UV9HMUdKRVJfQ2pFamZjQUFqSkFVb0ZXekQ2UkJwNlRGSUVQVUdONENGYW1lek96RlkwQ18wcGxSQnpVLXhVR3dyaGlsd1dqTmtubzBDV3p6emxuWG00TjBtUlJyOWVvQXdTclJkRGpMWjR2MDhTNXZpc3RKbEdGVWFrd2lXVl9HVlctWDUxQlpJRFRTaGNVTzMxWnFTY2NTYU5WZ0QtcFgzQTJxcHozMzVqcHkzWG4tclhzOVhuV3hDaS1RT3JYNVBxdXMzN0N5Xzc0MFJsN1d5SXZmXzhOUEh2TmVMY1UwSVpNbXd6RlJiRjhpUXc2UXk4M2c?oc=5",
-      "title": "OpenAI researchers who caused the Hugging Face hack didn’t get an internal memo to stop ‘risky’ evaluations, fired staffer says under oath",
-      "summary": "",
-      "publishedAt": "2026-12-17T19:43:00.000Z",
-      "publisher": "Fortune",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
       }
     },
     {
@@ -368,6 +330,44 @@
         "bucket": "important",
         "score": 4,
         "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "401aa5d80df0431166daca572e21e01cefe9a310",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE90R2lsLVhyYTlUTkNDZE1mVUdHcjFrY0ppdWNEbGVTdW1zMzBjV0ZGUkVkaW00eXlqc1J2OXN1dGtWUHF1Qkl4NGVYRTZCWS04S3JvTHduSDVUSy00cWNRWUF2alpvMDRnUWs4aHE2a3gySl82RUVBREhQQ2FNZGFhWDdhR2F2VWszQmQ2bzJuMmxIcFZySFJKS1hqMmxkV1E?oc=5",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "",
+      "publishedAt": "2026-12-18T02:01:00.000Z",
+      "publisher": "The Verge",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "de694149e0135feb04572e6e1ec54edcebd0a532",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSG9VZUh0LVItYnJ0UV9HMUdKRVJfQ2pFamZjQUFqSkFVb0ZXekQ2UkJwNlRGSUVQVUdONENGYW1lek96RlkwQ18wcGxSQnpVLXhVR3dyaGlsd1dqTmtubzBDV3p6emxuWG00TjBtUlJyOWVvQXdTclJkRGpMWjR2MDhTNXZpc3RKbEdGVWFrd2lXVl9HVlctWDUxQlpJRFRTaGNVTzMxWnFTY2NTYU5WZ0QtcFgzQTJxcHozMzVqcHkzWG4tclhzOVhuV3hDaS1RT3JYNVBxdXMzN0N5Xzc0MFJsN1d5SXZmXzhOUEh2TmVMY1UwSVpNbXd6RlJiRjhpUXc2UXk4M2c?oc=5",
+      "title": "OpenAI researchers who caused the Hugging Face hack didn’t get an internal memo to stop ‘risky’ evaluations, fired staffer says under oath",
+      "summary": "",
+      "publishedAt": "2026-12-17T19:43:00.000Z",
+      "publisher": "Fortune",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Trusted external coverage"
       }
     },
     {
@@ -428,63 +428,6 @@
       }
     },
     {
-      "id": "6bce76f2428a65a8a2b47b1e70703e59de73e6ad",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "7937d54a3be5daec3de13cfff543576a1791928e",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "publishedAt": "2026-12-18T11:30:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
-      "id": "73dd2a7b8870ab5889b15f600137bef6535e2cb3",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Technical or research update"
-      }
-    },
-    {
       "id": "7379159793efdd5e636919084ef9743f2d8035a1",
       "company": "OpenAI",
       "sourceKind": "official",
@@ -540,102 +483,24 @@
         "score": 3,
         "reason": "Safety, security, or policy update"
       }
-    }
-  ],
-  "newItems": [
-    {
-      "id": "569e4da7c084f77f0b09106d337d3d9e13327cd9",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVJROXNRM29RT2k2S2tyZGtBRS1GUE9Bb0VhZG1CY1ZWS1pJRWdSMExsbW16cXZ1amRjS0FLUXdKT01scGJpVndrZldKSU5GclRtalZHclV2Mzl3WXpESERIakJCX0VreEUwdzg2bGNZc0p3UUl1VTRpZnhyRXExOFU2cGprTjhMWDRlZF9aek9BdDhjaGhtOXcyWmJCbURXQk1hdFlLOA?oc=5",
-      "title": "Arm stock jumps 11% on Anthropic partnership but sits far below its June high",
-      "summary": "",
-      "publishedAt": "2026-12-19T11:01:40.000Z",
-      "publisher": "Startup Fortune",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
     },
     {
-      "id": "6de04c6e972aeb59b2f79c129359278d666cf1ec",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzdLVkFHaU5hMFI2MUhNS1BHbzRhclhGM1pfc0hUclFNcERSVXdqSWxEbW5JRFQ1Y1NNUkZ3QTFyakYyWWs0V0JTNE5PMEtWYzJzdDlmVUhZRVZXUW1ydWszTzY1eWNyTmVFdnE3eGlpRXZjSU9LMDNOcWtEX2psbXRhN3RxZmdlRFE?oc=5",
-      "title": "Judge moves landmark OpenAI trial to Bay Area",
-      "summary": "",
-      "publishedAt": "2026-12-18T00:01:00.000Z",
-      "publisher": "Yahoo",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "b0fe1d7f278db5f69c14dc5d0b9f79c9a2b316c6",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
-      "title": "The security nightmare hiding inside OpenAI's Skydive",
-      "summary": "",
-      "publishedAt": "2026-12-19T15:07:26.000Z",
-      "publisher": "Axios",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "a6a7965b541d01154ed3a838a4b4f9d7d43beccc",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmV6dWpFcGVxZjg0eTNUTTZXTmNFSUZKaFZhcGhZc05CbEYzUFd6bWlYR3hWVnRNaE1UNndaSEJCcXk3cGJiMlhFLXl2ZUVRc1dGdFJfTDVSd2N5aFNCZm9LWTJWYmpZcmNFRUtvYnF1WnNESjhaYm5vRDZ0ZHZseGlIVQ?oc=5",
-      "title": "Crashes surge near Meta's $50B Louisiana data center; raises safety concerns",
-      "summary": "",
-      "publishedAt": "2026-12-19T01:36:00.000Z",
-      "publisher": "Yahoo",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "2d45cb4228140f28e2781953db727422dcedc4d1",
-      "company": "Meta",
+      "id": "008dedf75c006632585cdd4542a36458f09ab234",
+      "company": "Microsoft",
       "sourceKind": "official",
-      "sourceId": "meta-newsroom",
-      "sourceLabel": "Meta Newsroom",
-      "homepageUrl": "https://about.fb.com/news/",
-      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-      "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone an...",
-      "publishedAt": "2026-12-18T20:00:47.000Z",
+      "sourceId": "microsoft-ai",
+      "sourceLabel": "Microsoft AI",
+      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
+      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands",
+      "title": "Read the story titled A philosopher’s take on AI: Responsibility must rest in human hands",
+      "summary": "",
+      "publishedAt": null,
       "publisher": "",
-      "discoveryMethod": "feed",
+      "discoveryMethod": "anchor",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
+        "bucket": "important",
+        "score": 3,
+        "reason": "Safety, security, or policy update"
       }
     },
     {
@@ -652,8 +517,8 @@
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "important",
-        "score": 3,
+        "bucket": "digest",
+        "score": 2,
         "reason": "Technical or research update"
       }
     },
@@ -671,9 +536,30 @@
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "important",
-        "score": 3,
+        "bucket": "digest",
+        "score": 2,
         "reason": "Technical or research update"
+      }
+    }
+  ],
+  "newItems": [
+    {
+      "id": "53a81f60abeb54601fe5b311ecde57dba4694ec4",
+      "company": "Microsoft",
+      "sourceKind": "external",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWRzbzlKTWtyVno0Nkk0ZHAxaEdJdzJOWTV6N09Jb1RuRlBRZDE3Q0NQMS1qU3hoNmVoaDY2WHdubUpkSFVRZHRvb2NwVEFWeWNjT2Izb3hQamlTWEZ6Y1VZQlM0bzVqNzZkU09ydkZPVUFVR2paU1ZXYllwUy1TZVI4WWFCdm9KOEJpcWRrWkh0UU56RDNhTnFVXzhnN3kwYmNxLVFn?oc=5",
+      "title": "Microsoft Releases Update to Address Its Second Security Flaw in a Week. What All the Issues Mean for MSFT Stock.",
+      "summary": "",
+      "publishedAt": "2026-12-15T19:55:59.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
       }
     }
   ],
