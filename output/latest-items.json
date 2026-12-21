@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:11:50.006Z",
+  "generatedAt": "2026-12-21T21:57:57.341Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,89 +76,108 @@
     }
   ],
   "totals": {
-    "fetched": 42,
+    "fetched": 37,
     "deduped": 24,
-    "new": 1,
+    "new": 9,
     "byKind": {
-      "official": 11,
-      "external": 13
+      "official": 15,
+      "external": 9
     }
   },
   "items": [
     {
-      "id": "569e4da7c084f77f0b09106d337d3d9e13327cd9",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVJROXNRM29RT2k2S2tyZGtBRS1GUE9Bb0VhZG1CY1ZWS1pJRWdSMExsbW16cXZ1amRjS0FLUXdKT01scGJpVndrZldKSU5GclRtalZHclV2Mzl3WXpESERIakJCX0VreEUwdzg2bGNZc0p3UUl1VTRpZnhyRXExOFU2cGprTjhMWDRlZF9aek9BdDhjaGhtOXcyWmJCbURXQk1hdFlLOA?oc=5",
-      "title": "Arm stock jumps 11% on Anthropic partnership but sits far below its June high",
-      "summary": "",
-      "publishedAt": "2026-12-19T11:01:40.000Z",
-      "publisher": "Startup Fortune",
+      "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
+        "score": 5,
+        "reason": "Flagship model or product launch"
       }
     },
     {
-      "id": "992a63827f9a4ce9c65243fd2176c581e9a67e5e",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON1V5OEFOTG43REV2TW5IaWlyZVJ6MmdoMGJJMmEtYWxBTC04T1M3WTRrRGpfOGxjM0dvaEh2b0s1ZEJpX0JqTVVyQUtUenF1Y0FYSHNEWW1ZLVZJUzZZV0ZCd29NNDBQLUpMLUcta0h5RnlqclhGS1FqeklZYjlCMk9SRjlsUHVJQzAwN1hOeTFLcGRiRk9EcDBDek41Zw?oc=5",
-      "title": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety",
-      "summary": "",
-      "publishedAt": "2026-12-18T13:11:04.000Z",
-      "publisher": "Yahoo Finance",
+      "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 6,
-        "reason": "Corporate move or major external event"
+        "score": 5,
+        "reason": "Flagship model or product launch"
       }
     },
     {
-      "id": "158ce7a0a735fd59c05e3e2b56be2d25477355f2",
+      "id": "c18afa1627df007ad6b9743dd7648c07b526a989",
       "company": "OpenAI",
       "sourceKind": "external",
       "sourceId": "external-openai-major",
       "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
-      "title": "Music labels seek to overturn OpenAI's landmark court win in India",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGdUQk9ZZW9zZHhIMGp6SlB0YWE0d0s3bWF2YkdkT2xtOEY5eE0xQ3VGYUtaSDFoUDYtZGdjVDVTM0VKRGVCR3dfeE5kX3ZmbkUxY1hGa0R4cEkzN29kZi1jUHE5WTdSVDR5Mm9tNWN2VVFBZEVOS09qNVI5Q3E3bUt2QlRqTnNYSjJBVUI5eUJpQ3hqd0cyaWtnTQ?oc=5",
+      "title": "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
       "summary": "",
-      "publishedAt": "2026-12-17T11:47:50.000Z",
-      "publisher": "Reuters",
+      "publishedAt": "2026-12-21T21:30:08.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 6,
-        "reason": "Corporate move or major external event"
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
       }
     },
     {
-      "id": "c2f2e4a360abc692748553b09896c6fd689bc567",
-      "company": "Google",
+      "id": "2ab091aa2649efa625c26845d1931bdda6b0cb21",
+      "company": "Anthropic",
       "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcm52bzBPUjR4NURYeldoTi0ycW9raVZPbm4yQVpLWW9MX0dNUGI5c0ZScGdmeEpFa3pOOHd2V0ViaE05TmRHTXpBN0xVS1F2V3dTZjBvdmZPMmthR3NDbUFWTm1SOUYxaUM4ck96Ym9kc0tOeG95RlVybmVyalhad0dldEhZX1JXa0IzLUdVRzJDNGlqOXIteUhNdGpkdzM5?oc=5",
+      "title": "Mythos “Would Have Been Minting Money,” Says Anthropic CEO Dario Amodei. Anthropic Is Leaving That Revenue on the Table",
       "summary": "",
-      "publishedAt": "2026-12-16T22:11:43.000Z",
-      "publisher": "Reuters",
+      "publishedAt": "2026-12-21T12:21:38.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 6,
-        "reason": "Corporate move or major external event"
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "1400506aa1b86374a62bf86e84619894de46d002",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5",
+      "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+      "summary": "",
+      "publishedAt": "2026-12-21T02:53:33.000Z",
+      "publisher": "Axios",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
       }
     },
     {
@@ -175,47 +194,28 @@
       "publisher": "Axios",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
+        "bucket": "important",
+        "score": 4,
         "reason": "Safety, security, or policy update"
       }
     },
     {
-      "id": "a6a7965b541d01154ed3a838a4b4f9d7d43beccc",
+      "id": "2ae0bde6360186d39a4cf0672008f0c3c038800e",
       "company": "Meta",
       "sourceKind": "external",
       "sourceId": "external-meta-major",
       "sourceLabel": "Major External News - Meta",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmV6dWpFcGVxZjg0eTNUTTZXTmNFSUZKaFZhcGhZc05CbEYzUFd6bWlYR3hWVnRNaE1UNndaSEJCcXk3cGJiMlhFLXl2ZUVRc1dGdFJfTDVSd2N5aFNCZm9LWTJWYmpZcmNFRUtvYnF1WnNESjhaYm5vRDZ0ZHZseGlIVQ?oc=5",
-      "title": "Crashes surge near Meta's $50B Louisiana data center; raises safety concerns",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVZ6Rk5hc1RMbzc2S2FUdjE0UUlkWDVKZWwyNmJ0OU1qN2RaNEItbDNaWHNqSlJ4b2ZFcVVJYVpJY3NNY0p5XzNDcFZORTZvMzhCdnd2aEh0ZVIwMnI2cVU1Z0F3RjNLYXpkVWdyRXE5RlhHY3ZsM1JpUGl1RE5CZ0dPZ2U?oc=5",
+      "title": "Crashes surge near Meta’s $50B Louisiana data center; raises safety concerns",
       "summary": "",
-      "publishedAt": "2026-12-19T01:36:00.000Z",
+      "publishedAt": "2026-12-19T01:40:00.000Z",
       "publisher": "Yahoo",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
+        "bucket": "important",
+        "score": 4,
         "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "53a81f60abeb54601fe5b311ecde57dba4694ec4",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWRzbzlKTWtyVno0Nkk0ZHAxaEdJdzJOWTV6N09Jb1RuRlBRZDE3Q0NQMS1qU3hoNmVoaDY2WHdubUpkSFVRZHRvb2NwVEFWeWNjT2Izb3hQamlTWEZ6Y1VZQlM0bzVqNzZkU09ydkZPVUFVR2paU1ZXYllwUy1TZVI4WWFCdm9KOEJpcWRrWkh0UU56RDNhTnFVXzhnN3kwYmNxLVFn?oc=5",
-      "title": "Microsoft Releases Update to Address Its Second Security Flaw in a Week. What All the Issues Mean for MSFT Stock.",
-      "summary": "",
-      "publishedAt": "2026-12-15T19:55:59.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
       }
     },
     {
@@ -232,28 +232,9 @@
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "73e2b1b3040c615abd54357c4b84833709ae2a97",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXZfVjZCOHNGaVM5UmxJMFFUMlhrbGlMbjU3MkNoWkEyWHd5WVExSWQ3TmxCRVBZQ0puaGtzeENDR3h0RWd0S2lqYWFMS0haVHIwMW9mX05iVE05bFdKY0FVeUE4QkFIdUU2SUlIbVFpWnpvQW5RMDMtZDM1eU9LYk0zaFFPVEpzWkVoaTlPVG1qM0tqbUxma2wwd3Nnd0lVb1E?oc=5",
-      "title": "Powerful new OpenAI model raises questions about security",
-      "summary": "",
-      "publishedAt": "2026-12-18T01:52:33.000Z",
-      "publisher": "NBC News",
-      "discoveryMethod": "feed",
-      "classification": {
         "bucket": "important",
         "score": 4,
-        "reason": "Safety, security, or policy update"
+        "reason": "Flagship model or product launch"
       }
     },
     {
@@ -267,25 +248,6 @@
       "title": "Introducing Gemini Helium",
       "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
       "publishedAt": "2026-12-18T16:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -352,44 +314,6 @@
       }
     },
     {
-      "id": "de694149e0135feb04572e6e1ec54edcebd0a532",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSG9VZUh0LVItYnJ0UV9HMUdKRVJfQ2pFamZjQUFqSkFVb0ZXekQ2UkJwNlRGSUVQVUdONENGYW1lek96RlkwQ18wcGxSQnpVLXhVR3dyaGlsd1dqTmtubzBDV3p6emxuWG00TjBtUlJyOWVvQXdTclJkRGpMWjR2MDhTNXZpc3RKbEdGVWFrd2lXVl9HVlctWDUxQlpJRFRTaGNVTzMxWnFTY2NTYU5WZ0QtcFgzQTJxcHozMzVqcHkzWG4tclhzOVhuV3hDaS1RT3JYNVBxdXMzN0N5Xzc0MFJsN1d5SXZmXzhOUEh2TmVMY1UwSVpNbXd6RlJiRjhpUXc2UXk4M2c?oc=5",
-      "title": "OpenAI researchers who caused the Hugging Face hack didn’t get an internal memo to stop ‘risky’ evaluations, fired staffer says under oath",
-      "summary": "",
-      "publishedAt": "2026-12-17T19:43:00.000Z",
-      "publisher": "Fortune",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "aec561bb12d8db40c51776029d71f53b223b52cf",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2sxWFFENFJ6OHl4R2ktdkIzcmk2ZldoUW1vVWpGTXpEYjdwdHNFLTNNMlpvUWN2NHpHUVM1OGU0b1l6NVhSQ2c1R1BxaEp4ZWk3cEdOeExxNGpGS0gyeDIyZ1MxOXFkN2ZmdHJ6dTFUZWFlRWpyWGhiSnZteGpRRkxRTVkzQQ?oc=5",
-      "title": "Anthropic’s $17B chip deal takes shape",
-      "summary": "",
-      "publishedAt": "2026-12-17T13:46:00.000Z",
-      "publisher": "Semafor",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
       "id": "a069da744560bc3ad3d47cc7e760e13d9834e953",
       "company": "Meta",
       "sourceKind": "external",
@@ -419,7 +343,7 @@
       "title": "Meta Wins Louisiana Approval to Power Its Biggest Data Center",
       "summary": "",
       "publishedAt": "2026-12-16T23:26:14.000Z",
-      "publisher": "Bloomberg",
+      "publisher": "Bloomberg.com",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -428,22 +352,22 @@
       }
     },
     {
-      "id": "7379159793efdd5e636919084ef9743f2d8035a1",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/global-post-election-report",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "publisher": "",
+      "id": "30c8b65ad879bb67ae83a9c1906c2d7ed0bb4b70",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTI4Q3dyNW1sT0t2WGhNNVVWQUhVR1dxY2wyX2dFTHhic3lsaTJrZDZJZ2taUVl3cHJIa3EzdDdEaUNGSEJwUUNqRGF2WmNRLUI1S3NTRnI0dGdwXy1WX3gxWWFXQ05zQW5ZVU5tUlIwSHotcWMzTEdNcDVEcF9Wek42Rlltb0dBNDJFS3JfWTRmb0VXR0dLcjZYQ2toUWYxbU9UQjFaaw?oc=5",
+      "title": "Watch Anthropic Rebounds; STMicroelectronics Moves on Amazon Deal",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:14:37.000Z",
+      "publisher": "Bloomberg.com",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 3,
-        "reason": "Safety, security, or policy update"
+        "reason": "Trusted external coverage"
       }
     },
     {
@@ -504,6 +428,63 @@
       }
     },
     {
+      "id": "b2314f97e658b8a57d3faca5d3f74c993fb00a19",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "f63c4d8b71c53fa676cfc20c2a6bca90324ef12b",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
       "id": "6bce76f2428a65a8a2b47b1e70703e59de73e6ad",
       "company": "Google",
       "sourceKind": "official",
@@ -540,26 +521,197 @@
         "score": 2,
         "reason": "Technical or research update"
       }
+    },
+    {
+      "id": "56e7a2b1e50209e1be70f852bcf25c706d119dd0",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "summary": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Technical or research update"
+      }
     }
   ],
   "newItems": [
     {
-      "id": "53a81f60abeb54601fe5b311ecde57dba4694ec4",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWRzbzlKTWtyVno0Nkk0ZHAxaEdJdzJOWTV6N09Jb1RuRlBRZDE3Q0NQMS1qU3hoNmVoaDY2WHdubUpkSFVRZHRvb2NwVEFWeWNjT2Izb3hQamlTWEZ6Y1VZQlM0bzVqNzZkU09ydkZPVUFVR2paU1ZXYllwUy1TZVI4WWFCdm9KOEJpcWRrWkh0UU56RDNhTnFVXzhnN3kwYmNxLVFn?oc=5",
-      "title": "Microsoft Releases Update to Address Its Second Security Flaw in a Week. What All the Issues Mean for MSFT Stock.",
-      "summary": "",
-      "publishedAt": "2026-12-15T19:55:59.000Z",
-      "publisher": "Yahoo Finance",
+      "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
         "score": 5,
         "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "c18afa1627df007ad6b9743dd7648c07b526a989",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGdUQk9ZZW9zZHhIMGp6SlB0YWE0d0s3bWF2YkdkT2xtOEY5eE0xQ3VGYUtaSDFoUDYtZGdjVDVTM0VKRGVCR3dfeE5kX3ZmbkUxY1hGa0R4cEkzN29kZi1jUHE5WTdSVDR5Mm9tNWN2VVFBZEVOS09qNVI5Q3E3bUt2QlRqTnNYSjJBVUI5eUJpQ3hqd0cyaWtnTQ?oc=5",
+      "title": "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
+      "summary": "",
+      "publishedAt": "2026-12-21T21:30:08.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "2ab091aa2649efa625c26845d1931bdda6b0cb21",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcm52bzBPUjR4NURYeldoTi0ycW9raVZPbm4yQVpLWW9MX0dNUGI5c0ZScGdmeEpFa3pOOHd2V0ViaE05TmRHTXpBN0xVS1F2V3dTZjBvdmZPMmthR3NDbUFWTm1SOUYxaUM4ck96Ym9kc0tOeG95RlVybmVyalhad0dldEhZX1JXa0IzLUdVRzJDNGlqOXIteUhNdGpkdzM5?oc=5",
+      "title": "Mythos “Would Have Been Minting Money,” Says Anthropic CEO Dario Amodei. Anthropic Is Leaving That Revenue on the Table",
+      "summary": "",
+      "publishedAt": "2026-12-21T12:21:38.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "1400506aa1b86374a62bf86e84619894de46d002",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5",
+      "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+      "summary": "",
+      "publishedAt": "2026-12-21T02:53:33.000Z",
+      "publisher": "Axios",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "2ae0bde6360186d39a4cf0672008f0c3c038800e",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVZ6Rk5hc1RMbzc2S2FUdjE0UUlkWDVKZWwyNmJ0OU1qN2RaNEItbDNaWHNqSlJ4b2ZFcVVJYVpJY3NNY0p5XzNDcFZORTZvMzhCdnd2aEh0ZVIwMnI2cVU1Z0F3RjNLYXpkVWdyRXE5RlhHY3ZsM1JpUGl1RE5CZ0dPZ2U?oc=5",
+      "title": "Crashes surge near Meta’s $50B Louisiana data center; raises safety concerns",
+      "summary": "",
+      "publishedAt": "2026-12-19T01:40:00.000Z",
+      "publisher": "Yahoo",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "b2314f97e658b8a57d3faca5d3f74c993fb00a19",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "f63c4d8b71c53fa676cfc20c2a6bca90324ef12b",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
       }
     }
   ],
