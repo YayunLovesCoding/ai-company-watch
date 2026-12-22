@@ -1,79 +1,81 @@
 # AI Company Watch
 
-Generated: Dec 21, 2026, 1:57 PM PST
+Generated: Dec 22, 2026, 12:16 PM PST
 Lookback window: 7 day(s)
 Sources checked: 12
-Items fetched: 37
+Items fetched: 36
 Items kept: 24
 New items: 9
 External items kept: 9
 Official items kept: 15
 
+## Critical External News
+
+### OpenAI - Microsoft’s Nadella warns of rising AI security costs as OpenAI expands access to unreleased models
+Source: Major External News - OpenAI
+Publisher: CNBC
+Published: Dec 21, 2026
+Why it matters: Safety, security, or policy update
+Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVk5EYzc3SzZ5RFZjamVQYV9rT1lQSmtnLWFONkxURlRNQXBlWk5xWV9rUXRtT19oZXdSTVFwakszLVFuZldOdW1CZ0lhS3VBOG41MEloSWZ1THRHVzJlejg5aVFablAxNlRaN2doTGVWOE1ycl9UdXdxMlNFeXI5Q3pCLUVqdk5RaW52ajBFYlltektELUFXa1AwdDV0T3ROV2x0cTFVZGlTdW10MUx3QWNtNmRFSjV5Y2NUVDU0VFM1R0RkUHh2RzNmZkdkNWhsUmxTVU5mdlE?oc=5
+
 ## Important External News
 
-### OpenAI - Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic
-Source: Major External News - OpenAI
-Publisher: Yahoo Finance
-Published: Dec 21, 2026
-Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGdUQk9ZZW9zZHhIMGp6SlB0YWE0d0s3bWF2YkdkT2xtOEY5eE0xQ3VGYUtaSDFoUDYtZGdjVDVTM0VKRGVCR3dfeE5kX3ZmbkUxY1hGa0R4cEkzN29kZi1jUHE5WTdSVDR5Mm9tNWN2VVFBZEVOS09qNVI5Q3E3bUt2QlRqTnNYSjJBVUI5eUJpQ3hqd0cyaWtnTQ?oc=5
-
-### Anthropic - Mythos “Would Have Been Minting Money,” Says Anthropic CEO Dario Amodei. Anthropic Is Leaving That Revenue on the Table
+### Anthropic - Nscale probes collapse at West Virginia Anthropic site amid funding woes
 Source: Major External News - Anthropic
 Publisher: Yahoo Finance
-Published: Dec 21, 2026
+Published: Dec 22, 2026
 Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNcm52bzBPUjR4NURYeldoTi0ycW9raVZPbm4yQVpLWW9MX0dNUGI5c0ZScGdmeEpFa3pOOHd2V0ViaE05TmRHTXpBN0xVS1F2V3dTZjBvdmZPMmthR3NDbUFWTm1SOUYxaUM4ck96Ym9kc0tOeG95RlVybmVyalhad0dldEhZX1JXa0IzLUdVRzJDNGlqOXIteUhNdGpkdzM5?oc=5
+Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxQV3F6UzMtYXVWR0xPTWpuNlBWYzVkR0NkUENoN19PZG43aDMwWWwyMmJoS3p5YUlCN2p6ZVZKSTZyc2dvQ2UzWklTb3l0Q2t2azBBTGlOS3dlUWVzYmM3WXExVzlJek1ud1lOaWhwZDJyN2VxdlRLUEtpOVV6OHQxRms3a25hcU1nWWc?oc=5
 
-### OpenAI - OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding
-Source: Major External News - OpenAI
-Publisher: Axios
-Published: Dec 20, 2026
-Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5
-
-### Meta - Crashes surge near Meta’s $50B Louisiana data center; raises safety concerns
+### Meta - Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending
 Source: Major External News - Meta
-Publisher: Yahoo
-Published: Dec 18, 2026
+Publisher: Yahoo Finance
+Published: Dec 22, 2026
+Why it matters: Trusted external coverage
+Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG1rbzRQU3NqWm5TXzl2bU1lMHhpX2swNE5uWnJjZzJNYVotSlJwRG81NG9NNkNTam81eXJoaWd1SElLMmZVbE1XWURGSzRQLXU2dWdYeG5TUDQxLU5YbG9zLUR2dXZVUHBIbTkwcGNtcTkzWlltbDFIeFBiZmtQV3k1dDVWTDhqR25BME1tS3lIVW5ZdWlfcGJR?oc=5
+
+## Important Official Updates
+
+### Google - Bringing real-time security oversight to AI agents
+Source: Google AI
+Published: Dec 22, 2026
 Why it matters: Safety, security, or policy update
-Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVZ6Rk5hc1RMbzc2S2FUdjE0UUlkWDVKZWwyNmJ0OU1qN2RaNEItbDNaWHNqSlJ4b2ZFcVVJYVpJY3NNY0p5XzNDcFZORTZvMzhCdnd2aEh0ZVIwMnI2cVU1Z0F3RjNLYXpkVWdyRXE5RlhHY3ZsM1JpUGl1RE5CZ0dPZ2U?oc=5
+Summary: Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.
+Link: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents
 
-## Critical Official Updates
-
-### OpenAI - Introducing OpenAI Voyager
+### OpenAI - An update on OpenAI’s approach to safety cases
 Source: OpenAI Newsroom
-Published: Dec 21, 2026
-Why it matters: Flagship model or product launch
-Summary: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
-Link: https://openai.com/index/voyager
-
-### OpenAI - Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
-Source: OpenAI Newsroom
-Published: Dec 20, 2026
-Why it matters: Flagship model or product launch
-Summary: Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
-Link: https://openai.com/index/introducing-gpt-6-2-cyber
+Published: Dec 22, 2026
+Why it matters: Safety, security, or policy update
+Summary: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
+Link: https://openai.com/index/openai-safety-cases-update
 
 ## Official Company Updates
 
-### Google - 70 of our most helpful tips and prompts of 2026
+### Google - How we got Gemini back to the frontier
 Source: Google AI
+Published: Dec 22, 2026
+Why it matters: Routine official update
+Summary: Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.
+Link: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson
+
+### OpenAI - The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+Source: OpenAI Newsroom
+Published: Dec 22, 2026
+Why it matters: Routine official update
+Summary: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
+Link: https://openai.com/index/chatgpt-financial-services-updates
+
+### Google - GM is building its new in-car OnStar assistant with Google Cloud and Gemini
+Source: Google AI
+Published: Dec 22, 2026
+Why it matters: Routine official update
+Summary: GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.
+Link: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq
+
+### OpenAI - Opening an OpenAI Office in Canada
+Source: OpenAI Newsroom
 Published: Dec 21, 2026
 Why it matters: Routine official update
-Summary: Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.
-Link: https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026
-
-### OpenAI - GPT-Ada helps physicists make progress on decades-old problems
-Source: OpenAI Newsroom
-Published: Dec 20, 2026
-Why it matters: Routine official update
-Summary: In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
-Link: https://openai.com/index/gpt-ada-physics
-
-### OpenAI - The next generation of game development
-Source: OpenAI Newsroom
-Published: Dec 20, 2026
-Why it matters: Routine official update
-Summary: OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
-Link: https://openai.com/index/next-generation-game-development
+Summary: OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
+Link: https://openai.com/index/opening-an-openai-office-in-canada
