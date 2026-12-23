@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:16:36.334Z",
+  "generatedAt": "2026-12-23T19:50:20.456Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,15 +76,34 @@
     }
   ],
   "totals": {
-    "fetched": 36,
+    "fetched": 37,
     "deduped": 24,
-    "new": 9,
+    "new": 3,
     "byKind": {
-      "official": 15,
-      "external": 9
+      "official": 14,
+      "external": 10
     }
   },
   "items": [
+    {
+      "id": "1a2f8317b3f69a263dfd93801009fdb62ad7c6b4",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk1kcFBJa0lBV2Z1YVNMdUlGYmg1M3hJN3NOUFBqczBPT2RCVHo1LVZ1WTJMa1pzLU1kUVVuWlludUF3SWY5WVJuZDZ0dHZOU3pjaFN3cUs1eFdkRTFEbEdDMC1ocm5KVU4tbmUzUjR6YTRDQnhGdWtjWnZwZy0wQldMVWdtVVhkXzRoMG9ycVZVSklSVXc?oc=5",
+      "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research",
+      "summary": "",
+      "publishedAt": "2026-12-22T23:09:29.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Flagship model or product launch"
+      }
+    },
     {
       "id": "158ce7a0a735fd59c05e3e2b56be2d25477355f2",
       "company": "OpenAI",
@@ -102,6 +121,25 @@
         "bucket": "critical",
         "score": 6,
         "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "640c3975e11602417b4bc86e3092079e4bccfe5a",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQnd0dXF1S1pLd0FMQlhHT0pjcXA5Smc5MG1LTzVRQUZRZzJjYktFRWUxRmhyOHJnamNTTFFQUGRfNHF3SV9ESFNSZ21vU2VpZUNueUo4QWVCcTJBUmhqU0YxU0hlRHZwTGlGY3pwbWlsVnJkX1N3TkJkRk1Za3VTZWx5dnpUQTFEdHhvQ2czZXM1NlFCeERiSGZmQjBoUQ?oc=5",
+      "title": "ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’",
+      "summary": "",
+      "publishedAt": "2026-12-23T04:45:00.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Safety, security, or policy update"
       }
     },
     {
@@ -124,16 +162,16 @@
       }
     },
     {
-      "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
+      "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
       "company": "OpenAI",
       "sourceKind": "official",
       "sourceId": "openai-newsroom",
       "sourceLabel": "OpenAI Newsroom",
       "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/voyager",
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
@@ -200,25 +238,6 @@
       }
     },
     {
-      "id": "1400506aa1b86374a62bf86e84619894de46d002",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTltUGFKRW5zUDl4Wk9hUlpHZEV3SWs2Z3pZVm9HMmJSVjQyUTVKRWx5TWNoNXhEUl91VU5qOEF1Z0h2Q1FKRVpPQmlrWElHYUdNYmR2ZjJDMzBLaUtXZTNUYjI0c3dpcjdxSTdhU0N2dTUxRlNBZmw4YjhWOTBRdA?oc=5",
-      "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-      "summary": "",
-      "publishedAt": "2026-12-21T04:46:35.000Z",
-      "publisher": "Axios",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
       "id": "b0fe1d7f278db5f69c14dc5d0b9f79c9a2b316c6",
       "company": "OpenAI",
       "sourceKind": "external",
@@ -273,6 +292,25 @@
         "bucket": "important",
         "score": 4,
         "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Flagship model or product launch"
       }
     },
     {
@@ -342,7 +380,7 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE90R2lsLVhyYTlUTkNDZE1mVUdHcjFrY0ppdWNEbGVTdW1zMzBjV0ZGUkVkaW00eXlqc1J2OXN1dGtWUHF1Qkl4NGVYRTZCWS04S3JvTHduSDVUSy00cWNRWUF2alpvMDRnUWs4aHE2a3gySl82RUVBREhQQ2FNZGFhWDdhR2F2VWszQmQ2bzJuMmxIcFZySFJKS1hqMmxkV1E?oc=5",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "summary": "",
-      "publishedAt": "2026-12-18T02:01:00.000Z",
+      "publishedAt": "2026-12-18T02:01:55.000Z",
       "publisher": "The Verge",
       "discoveryMethod": "feed",
       "classification": {
@@ -502,59 +540,40 @@
         "score": 2,
         "reason": "Routine official update"
       }
-    },
-    {
-      "id": "b2314f97e658b8a57d3faca5d3f74c993fb00a19",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "publishedAt": "2026-12-21T06:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
     }
   ],
   "newItems": [
     {
-      "id": "4fc955b3e422244985ea51c0178d13c3f8d1424f",
-      "company": "OpenAI",
+      "id": "1a2f8317b3f69a263dfd93801009fdb62ad7c6b4",
+      "company": "Anthropic",
       "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVk5EYzc3SzZ5RFZjamVQYV9rT1lQSmtnLWFONkxURlRNQXBlWk5xWV9rUXRtT19oZXdSTVFwakszLVFuZldOdW1CZ0lhS3VBOG41MEloSWZ1THRHVzJlejg5aVFablAxNlRaN2doTGVWOE1ycl9UdXdxMlNFeXI5Q3pCLUVqdk5RaW52ajBFYlltektELUFXa1AwdDV0T3ROV2x0cTFVZGlTdW10MUx3QWNtNmRFSjV5Y2NUVDU0VFM1R0RkUHh2RzNmZkdkNWhsUmxTVU5mdlE?oc=5",
-      "title": "Microsoft’s Nadella warns of rising AI security costs as OpenAI expands access to unreleased models",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk1kcFBJa0lBV2Z1YVNMdUlGYmg1M3hJN3NOUFBqczBPT2RCVHo1LVZ1WTJMa1pzLU1kUVVuWlludUF3SWY5WVJuZDZ0dHZOU3pjaFN3cUs1eFdkRTFEbEdDMC1ocm5KVU4tbmUzUjR6YTRDQnhGdWtjWnZwZy0wQldMVWdtVVhkXzRoMG9ycVZVSklSVXc?oc=5",
+      "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research",
       "summary": "",
-      "publishedAt": "2026-12-22T03:50:37.000Z",
-      "publisher": "CNBC",
+      "publishedAt": "2026-12-22T23:09:29.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "640c3975e11602417b4bc86e3092079e4bccfe5a",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQnd0dXF1S1pLd0FMQlhHT0pjcXA5Smc5MG1LTzVRQUZRZzJjYktFRWUxRmhyOHJnamNTTFFQUGRfNHF3SV9ESFNSZ21vU2VpZUNueUo4QWVCcTJBUmhqU0YxU0hlRHZwTGlGY3pwbWlsVnJkX1N3TkJkRk1Za3VTZWx5dnpUQTFEdHhvQ2czZXM1NlFCeERiSGZmQjBoUQ?oc=5",
+      "title": "ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’",
+      "summary": "",
+      "publishedAt": "2026-12-23T04:45:00.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -563,155 +582,22 @@
       }
     },
     {
-      "id": "c492a147600f902c0eaf09a023674b56ce55330c",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV3F6UzMtYXVWR0xPTWpuNlBWYzVkR0NkUENoN19PZG43aDMwWWwyMmJoS3p5YUlCN2p6ZVZKSTZyc2dvQ2UzWklTb3l0Q2t2azBBTGlOS3dlUWVzYmM3WXExVzlJek1ud1lOaWhwZDJyN2VxdlRLUEtpOVV6OHQxRms3a25hcU1nWWc?oc=5",
-      "title": "Nscale probes collapse at West Virginia Anthropic site amid funding woes",
-      "summary": "",
-      "publishedAt": "2026-12-22T09:49:28.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "9a268a2a5004de0cfede68ca7f1ba3004da535be",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG1rbzRQU3NqWm5TXzl2bU1lMHhpX2swNE5uWnJjZzJNYVotSlJwRG81NG9NNkNTam81eXJoaWd1SElLMmZVbE1XWURGSzRQLXU2dWdYeG5TUDQxLU5YbG9zLUR2dXZVUHBIbTkwcGNtcTkzWlltbDFIeFBiZmtQV3k1dDVWTDhqR25BME1tS3lIVW5ZdWlfcGJR?oc=5",
-      "title": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
-      "summary": "",
-      "publishedAt": "2026-12-22T09:09:42.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "50f2912878014c0262338b246d40ef19f85d08df",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
-      "publishedAt": "2026-12-22T14:30:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
+      "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
       "company": "OpenAI",
       "sourceKind": "official",
       "sourceId": "openai-newsroom",
       "sourceLabel": "OpenAI Newsroom",
       "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "bc5ac5f251f83bf9843c1569597c4dfd8d12a33e",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "title": "How we got Gemini back to the frontier",
-      "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
-      "publishedAt": "2026-12-22T19:20:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "92213aa7c141718dbefe87b2a43b032f7ff0e2d9",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq",
-      "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
-      "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "28d968d7b7b008c06ca7a23da717a787f52f92ef",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 2,
-        "reason": "Routine official update"
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Flagship model or product launch"
       }
     }
   ],
