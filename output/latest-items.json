@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:50:20.456Z",
+  "generatedAt": "2026-12-24T19:51:07.661Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,89 +76,89 @@
     }
   ],
   "totals": {
-    "fetched": 37,
+    "fetched": 34,
     "deduped": 24,
-    "new": 3,
+    "new": 5,
     "byKind": {
-      "official": 14,
-      "external": 10
+      "official": 17,
+      "external": 7
     }
   },
   "items": [
     {
-      "id": "1a2f8317b3f69a263dfd93801009fdb62ad7c6b4",
-      "company": "Anthropic",
+      "id": "6e284665bda6dfbe44e29e240f4dde61d70c7f8e",
+      "company": "Meta",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk1kcFBJa0lBV2Z1YVNMdUlGYmg1M3hJN3NOUFBqczBPT2RCVHo1LVZ1WTJMa1pzLU1kUVVuWlludUF3SWY5WVJuZDZ0dHZOU3pjaFN3cUs1eFdkRTFEbEdDMC1ocm5KVU4tbmUzUjR6YTRDQnhGdWtjWnZwZy0wQldMVWdtVVhkXzRoMG9ycVZVSklSVXc?oc=5",
-      "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSk5UblFTSHU2MFhYaXlqdmNEaUdVd0tvdDVFcmNlaENaY3VtR2lac2VfS1VDRWlON0tjcjNKdjZNV1hxT2pvV0RrV19kbzBEX2lRVEJpTHhVczZXdmZyeDBIcUVUZVFXc3R4c0ZoeTZvQW1fV3NaenRFQlFOa0hEWW9ISm81eEhSWXRhMUhCNjVBVFdhaVUzR05PdUw?oc=5",
+      "title": "Entergy Sues 14 Louisiana Owners for Meta AI Power Line",
       "summary": "",
-      "publishedAt": "2026-12-22T23:09:29.000Z",
+      "publishedAt": "2026-12-24T15:35:40.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 6,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "158ce7a0a735fd59c05e3e2b56be2d25477355f2",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
-      "title": "Music labels seek to overturn OpenAI's landmark court win in India",
-      "summary": "",
-      "publishedAt": "2026-12-17T11:47:50.000Z",
-      "publisher": "Reuters",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 6,
+        "score": 7,
         "reason": "Corporate move or major external event"
       }
     },
     {
-      "id": "640c3975e11602417b4bc86e3092079e4bccfe5a",
+      "id": "a9445e98e4d5917978c5d131cfe53815e47f8979",
       "company": "Anthropic",
       "sourceKind": "external",
       "sourceId": "external-anthropic-major",
       "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQnd0dXF1S1pLd0FMQlhHT0pjcXA5Smc5MG1LTzVRQUZRZzJjYktFRWUxRmhyOHJnamNTTFFQUGRfNHF3SV9ESFNSZ21vU2VpZUNueUo4QWVCcTJBUmhqU0YxU0hlRHZwTGlGY3pwbWlsVnJkX1N3TkJkRk1Za3VTZWx5dnpUQTFEdHhvQ2czZXM1NlFCeERiSGZmQjBoUQ?oc=5",
-      "title": "ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmtSRFFueXgwejY1UGNYNEFQUjdkUWFrd1kwLWU5bVdSdzJUVHMwY3RCazA0aHVjVnZXd3BndjFIWTktRVN2SjhWQmhvLUM2SzJ5Z0tVU1J3VkZXOGdsUjcxOVBjUDF5WG1qTTFoa0FGaFRUa1h5eHhLTXdHbldSajRXMV9uMy1jM2d6NWQtRzhUQ3hEUUdyT1J3cnRYU2JKemc?oc=5",
+      "title": "How Anthropic and Rivals Are Building a Quasi Safety Regulator With the White House",
       "summary": "",
-      "publishedAt": "2026-12-23T04:45:00.000Z",
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "publisher": "The Information",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "a894a387e75aad30d60d282d2757b7fe43e8fe4c",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUtwdi1rRC03Q2RhMGtqb2dhVWFuUkJLRjFRNVF1cUI4MjAzVkplRGNzSG9ubEJkNGNYSEtqb3FPREVYQUEyTzVrS3dLOURRVWxQLXg5MlFWZHZKUVRqLXp5V0I4VDJuVG9LODFPTjUzS0xiczJRUG1jbUQ4MlhHM1JTYjFCSG13SFF5ZlJXLWZkNFVZdm1weUZSVWVxbURhdG1RUUYxOFZvTV83?oc=5",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "summary": "",
+      "publishedAt": "2026-12-24T13:45:26.000Z",
+      "publisher": "TechCrunch",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "fcbe64ec8045bd6434ddc2040563a99084ff5796",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHU1V2oxSGd6YWNPVWxHSDhXVU9qNGNuWmtGTE9yT1Q4emxHRk1NQVlkalJpUkMzY3ZCbVBDMzFpZEsyV2kxUzJsMFBaQS1qalFlN2JfRVpXcG16S1prWHNvOGRjOGVDTGJCb2tuOHl4T1AzcVN0OUUxN0xZYlU0TkUzN2EwQ0NWc2RBVFdxUFRaY3EyWFlZejZn?oc=5",
+      "title": "Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued",
+      "summary": "",
+      "publishedAt": "2026-12-24T13:30:00.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 5,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "4fc955b3e422244985ea51c0178d13c3f8d1424f",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVk5EYzc3SzZ5RFZjamVQYV9rT1lQSmtnLWFONkxURlRNQXBlWk5xWV9rUXRtT19oZXdSTVFwakszLVFuZldOdW1CZ0lhS3VBOG41MEloSWZ1THRHVzJlejg5aVFablAxNlRaN2doTGVWOE1ycl9UdXdxMlNFeXI5Q3pCLUVqdk5RaW52ajBFYlltektELUFXa1AwdDV0T3ROV2x0cTFVZGlTdW10MUx3QWNtNmRFSjV5Y2NUVDU0VFM1R0RkUHh2RzNmZkdkNWhsUmxTVU5mdlE?oc=5",
-      "title": "Microsoft’s Nadella warns of rising AI security costs as OpenAI expands access to unreleased models",
-      "summary": "",
-      "publishedAt": "2026-12-22T03:50:37.000Z",
-      "publisher": "CNBC",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Safety, security, or policy update"
+        "score": 7,
+        "reason": "Corporate move or major external event"
       }
     },
     {
@@ -181,60 +181,22 @@
       }
     },
     {
-      "id": "c492a147600f902c0eaf09a023674b56ce55330c",
-      "company": "Anthropic",
+      "id": "4fc955b3e422244985ea51c0178d13c3f8d1424f",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV3F6UzMtYXVWR0xPTWpuNlBWYzVkR0NkUENoN19PZG43aDMwWWwyMmJoS3p5YUlCN2p6ZVZKSTZyc2dvQ2UzWklTb3l0Q2t2azBBTGlOS3dlUWVzYmM3WXExVzlJek1ud1lOaWhwZDJyN2VxdlRLUEtpOVV6OHQxRms3a25hcU1nWWc?oc=5",
-      "title": "Nscale probes collapse at West Virginia Anthropic site amid funding woes",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVk5EYzc3SzZ5RFZjamVQYV9rT1lQSmtnLWFONkxURlRNQXBlWk5xWV9rUXRtT19oZXdSTVFwakszLVFuZldOdW1CZ0lhS3VBOG41MEloSWZ1THRHVzJlejg5aVFablAxNlRaN2doTGVWOE1ycl9UdXdxMlNFeXI5Q3pCLUVqdk5RaW52ajBFYlltektELUFXa1AwdDV0T3ROV2x0cTFVZGlTdW10MUx3QWNtNmRFSjV5Y2NUVDU0VFM1R0RkUHh2RzNmZkdkNWhsUmxTVU5mdlE?oc=5",
+      "title": "Microsoft’s Nadella warns of rising AI security costs as OpenAI expands access to unreleased models",
       "summary": "",
-      "publishedAt": "2026-12-22T09:49:28.000Z",
-      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-22T03:50:00.000Z",
+      "publisher": "CNBC",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "9a268a2a5004de0cfede68ca7f1ba3004da535be",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG1rbzRQU3NqWm5TXzl2bU1lMHhpX2swNE5uWnJjZzJNYVotSlJwRG81NG9NNkNTam81eXJoaWd1SElLMmZVbE1XWURGSzRQLXU2dWdYeG5TUDQxLU5YbG9zLUR2dXZVUHBIbTkwcGNtcTkzWlltbDFIeFBiZmtQV3k1dDVWTDhqR25BME1tS3lIVW5ZdWlfcGJR?oc=5",
-      "title": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
-      "summary": "",
-      "publishedAt": "2026-12-22T09:09:42.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "c18afa1627df007ad6b9743dd7648c07b526a989",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGdUQk9ZZW9zZHhIMGp6SlB0YWE0d0s3bWF2YkdkT2xtOEY5eE0xQ3VGYUtaSDFoUDYtZGdjVDVTM0VKRGVCR3dfeE5kX3ZmbkUxY1hGa0R4cEkzN29kZi1jUHE5WTdSVDR5Mm9tNWN2VVFBZEVOS09qNVI5Q3E3bUt2QlRqTnNYSjJBVUI5eUJpQ3hqd0cyaWtnTQ?oc=5",
-      "title": "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
-      "summary": "",
-      "publishedAt": "2026-12-21T21:30:08.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
+        "reason": "Safety, security, or policy update"
       }
     },
     {
@@ -249,44 +211,6 @@
       "summary": "",
       "publishedAt": "2026-12-19T15:09:09.000Z",
       "publisher": "Axios",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "50f2912878014c0262338b246d40ef19f85d08df",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
-      "publishedAt": "2026-12-22T14:30:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -371,17 +295,17 @@
       }
     },
     {
-      "id": "401aa5d80df0431166daca572e21e01cefe9a310",
+      "id": "9a268a2a5004de0cfede68ca7f1ba3004da535be",
       "company": "Meta",
       "sourceKind": "external",
       "sourceId": "external-meta-major",
       "sourceLabel": "Major External News - Meta",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE90R2lsLVhyYTlUTkNDZE1mVUdHcjFrY0ppdWNEbGVTdW1zMzBjV0ZGUkVkaW00eXlqc1J2OXN1dGtWUHF1Qkl4NGVYRTZCWS04S3JvTHduSDVUSy00cWNRWUF2alpvMDRnUWs4aHE2a3gySl82RUVBREhQQ2FNZGFhWDdhR2F2VWszQmQ2bzJuMmxIcFZySFJKS1hqMmxkV1E?oc=5",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG1rbzRQU3NqWm5TXzl2bU1lMHhpX2swNE5uWnJjZzJNYVotSlJwRG81NG9NNkNTam81eXJoaWd1SElLMmZVbE1XWURGSzRQLXU2dWdYeG5TUDQxLU5YbG9zLUR2dXZVUHBIbTkwcGNtcTkzWlltbDFIeFBiZmtQV3k1dDVWTDhqR25BME1tS3lIVW5ZdWlfcGJR?oc=5",
+      "title": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
       "summary": "",
-      "publishedAt": "2026-12-18T02:01:55.000Z",
-      "publisher": "The Verge",
+      "publishedAt": "2026-12-22T09:09:42.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -390,22 +314,41 @@
       }
     },
     {
-      "id": "c0d6cf52b4f669455058ebde2f55d5980c40f8f6",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHhmUUl4a3oyMkJfRWF3WGFrTkI2SlRRZ3ppNlBOUXJYQnBibW1ZdW80OWpOMzVYQlhlNmFnNzNjZUk0RW5wRmZrdW5WZ1oyZmhwVUh0X2JOT25FdFotWGl4MjZxNWt3NHo5ZkktTFBONUNFSXljRDdWeGhNQ2VwZTRGZ1ZnTS1tVmZhRUdNNkNKajh4RHZsLWxlUThwblFUZjJhRGNUT0VwdmY2ZmwwZDZ3?oc=5",
-      "title": "Meta Wins Louisiana Approval to Power Its Biggest Data Center",
-      "summary": "",
-      "publishedAt": "2026-12-16T23:26:14.000Z",
-      "publisher": "Bloomberg.com",
+      "id": "50f2912878014c0262338b246d40ef19f85d08df",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+      "publishedAt": "2026-12-22T14:30:00.000Z",
+      "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 3,
-        "reason": "Trusted external coverage"
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Safety, security, or policy update"
       }
     },
     {
@@ -466,6 +409,44 @@
       }
     },
     {
+      "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "6bce76f2428a65a8a2b47b1e70703e59de73e6ad",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Technical or research update"
+      }
+    },
+    {
       "id": "bc5ac5f251f83bf9843c1569597c4dfd8d12a33e",
       "company": "Google",
       "sourceKind": "official",
@@ -480,7 +461,7 @@
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "digest",
-        "score": 2,
+        "score": 1,
         "reason": "Routine official update"
       }
     },
@@ -499,7 +480,7 @@
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "digest",
-        "score": 2,
+        "score": 1,
         "reason": "Routine official update"
       }
     },
@@ -518,7 +499,7 @@
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "digest",
-        "score": 2,
+        "score": 1,
         "reason": "Routine official update"
       }
     },
@@ -537,67 +518,124 @@
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "digest",
-        "score": 2,
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "b2314f97e658b8a57d3faca5d3f74c993fb00a19",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
         "reason": "Routine official update"
       }
     }
   ],
   "newItems": [
     {
-      "id": "1a2f8317b3f69a263dfd93801009fdb62ad7c6b4",
+      "id": "6e284665bda6dfbe44e29e240f4dde61d70c7f8e",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSk5UblFTSHU2MFhYaXlqdmNEaUdVd0tvdDVFcmNlaENaY3VtR2lac2VfS1VDRWlON0tjcjNKdjZNV1hxT2pvV0RrV19kbzBEX2lRVEJpTHhVczZXdmZyeDBIcUVUZVFXc3R4c0ZoeTZvQW1fV3NaenRFQlFOa0hEWW9ISm81eEhSWXRhMUhCNjVBVFdhaVUzR05PdUw?oc=5",
+      "title": "Entergy Sues 14 Louisiana Owners for Meta AI Power Line",
+      "summary": "",
+      "publishedAt": "2026-12-24T15:35:40.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "a9445e98e4d5917978c5d131cfe53815e47f8979",
       "company": "Anthropic",
       "sourceKind": "external",
       "sourceId": "external-anthropic-major",
       "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk1kcFBJa0lBV2Z1YVNMdUlGYmg1M3hJN3NOUFBqczBPT2RCVHo1LVZ1WTJMa1pzLU1kUVVuWlludUF3SWY5WVJuZDZ0dHZOU3pjaFN3cUs1eFdkRTFEbEdDMC1ocm5KVU4tbmUzUjR6YTRDQnhGdWtjWnZwZy0wQldMVWdtVVhkXzRoMG9ycVZVSklSVXc?oc=5",
-      "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmtSRFFueXgwejY1UGNYNEFQUjdkUWFrd1kwLWU5bVdSdzJUVHMwY3RCazA0aHVjVnZXd3BndjFIWTktRVN2SjhWQmhvLUM2SzJ5Z0tVU1J3VkZXOGdsUjcxOVBjUDF5WG1qTTFoa0FGaFRUa1h5eHhLTXdHbldSajRXMV9uMy1jM2d6NWQtRzhUQ3hEUUdyT1J3cnRYU2JKemc?oc=5",
+      "title": "How Anthropic and Rivals Are Building a Quasi Safety Regulator With the White House",
       "summary": "",
-      "publishedAt": "2026-12-22T23:09:29.000Z",
-      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "publisher": "The Information",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 6,
-        "reason": "Flagship model or product launch"
+        "score": 7,
+        "reason": "Corporate move or major external event"
       }
     },
     {
-      "id": "640c3975e11602417b4bc86e3092079e4bccfe5a",
-      "company": "Anthropic",
+      "id": "a894a387e75aad30d60d282d2757b7fe43e8fe4c",
+      "company": "Meta",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQnd0dXF1S1pLd0FMQlhHT0pjcXA5Smc5MG1LTzVRQUZRZzJjYktFRWUxRmhyOHJnamNTTFFQUGRfNHF3SV9ESFNSZ21vU2VpZUNueUo4QWVCcTJBUmhqU0YxU0hlRHZwTGlGY3pwbWlsVnJkX1N3TkJkRk1Za3VTZWx5dnpUQTFEdHhvQ2czZXM1NlFCeERiSGZmQjBoUQ?oc=5",
-      "title": "ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUtwdi1rRC03Q2RhMGtqb2dhVWFuUkJLRjFRNVF1cUI4MjAzVkplRGNzSG9ubEJkNGNYSEtqb3FPREVYQUEyTzVrS3dLOURRVWxQLXg5MlFWZHZKUVRqLXp5V0I4VDJuVG9LODFPTjUzS0xiczJRUG1jbUQ4MlhHM1JTYjFCSG13SFF5ZlJXLWZkNFVZdm1weUZSVWVxbURhdG1RUUYxOFZvTV83?oc=5",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
       "summary": "",
-      "publishedAt": "2026-12-23T04:45:00.000Z",
+      "publishedAt": "2026-12-24T13:45:26.000Z",
+      "publisher": "TechCrunch",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "fcbe64ec8045bd6434ddc2040563a99084ff5796",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHU1V2oxSGd6YWNPVWxHSDhXVU9qNGNuWmtGTE9yT1Q4emxHRk1NQVlkalJpUkMzY3ZCbVBDMzFpZEsyV2kxUzJsMFBaQS1qalFlN2JfRVpXcG16S1prWHNvOGRjOGVDTGJCb2tuOHl4T1AzcVN0OUUxN0xZYlU0TkUzN2EwQ0NWc2RBVFdxUFRaY3EyWFlZejZn?oc=5",
+      "title": "Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued",
+      "summary": "",
+      "publishedAt": "2026-12-24T13:30:00.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 5,
-        "reason": "Safety, security, or policy update"
+        "score": 7,
+        "reason": "Corporate move or major external event"
       }
     },
     {
-      "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
+      "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
       "company": "OpenAI",
       "sourceKind": "official",
       "sourceId": "openai-newsroom",
       "sourceLabel": "OpenAI Newsroom",
       "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/animating-worlds",
-      "title": "Animating worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
+        "bucket": "digest",
+        "score": 2,
+        "reason": "Routine official update"
       }
     }
   ],

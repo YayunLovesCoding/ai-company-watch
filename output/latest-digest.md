@@ -1,35 +1,49 @@
 # AI Company Watch
 
-Generated: Dec 23, 2026, 11:50 AM PST
+Generated: Dec 24, 2026, 11:51 AM PST
 Lookback window: 7 day(s)
 Sources checked: 12
-Items fetched: 37
+Items fetched: 34
 Items kept: 24
-New items: 3
-External items kept: 10
-Official items kept: 14
+New items: 5
+External items kept: 7
+Official items kept: 17
 
 ## Critical External News
 
-### Anthropic - Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research
-Source: Major External News - Anthropic
+### Meta - Entergy Sues 14 Louisiana Owners for Meta AI Power Line
+Source: Major External News - Meta
 Publisher: Yahoo Finance
-Published: Dec 22, 2026
-Why it matters: Flagship model or product launch
-Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk1kcFBJa0lBV2Z1YVNMdUlGYmg1M3hJN3NOUFBqczBPT2RCVHo1LVZ1WTJMa1pzLU1kUVVuWlludUF3SWY5WVJuZDZ0dHZOU3pjaFN3cUs1eFdkRTFEbEdDMC1ocm5KVU4tbmUzUjR6YTRDQnhGdWtjWnZwZy0wQldMVWdtVVhkXzRoMG9ycVZVSklSVXc?oc=5
+Published: Dec 24, 2026
+Why it matters: Corporate move or major external event
+Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOSk5UblFTSHU2MFhYaXlqdmNEaUdVd0tvdDVFcmNlaENaY3VtR2lac2VfS1VDRWlON0tjcjNKdjZNV1hxT2pvV0RrV19kbzBEX2lRVEJpTHhVczZXdmZyeDBIcUVUZVFXc3R4c0ZoeTZvQW1fV3NaenRFQlFOa0hEWW9ISm81eEhSWXRhMUhCNjVBVFdhaVUzR05PdUw?oc=5
 
-### Anthropic - ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’
+### Anthropic - How Anthropic and Rivals Are Building a Quasi Safety Regulator With the White House
 Source: Major External News - Anthropic
+Publisher: The Information
+Published: Dec 24, 2026
+Why it matters: Corporate move or major external event
+Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmtSRFFueXgwejY1UGNYNEFQUjdkUWFrd1kwLWU5bVdSdzJUVHMwY3RCazA0aHVjVnZXd3BndjFIWTktRVN2SjhWQmhvLUM2SzJ5Z0tVU1J3VkZXOGdsUjcxOVBjUDF5WG1qTTFoa0FGaFRUa1h5eHhLTXdHbldSajRXMV9uMy1jM2d6NWQtRzhUQ3hEUUdyT1J3cnRYU2JKemc?oc=5
+
+### Meta - Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks
+Source: Major External News - Meta
+Publisher: TechCrunch
+Published: Dec 24, 2026
+Why it matters: Corporate move or major external event
+Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUtwdi1rRC03Q2RhMGtqb2dhVWFuUkJLRjFRNVF1cUI4MjAzVkplRGNzSG9ubEJkNGNYSEtqb3FPREVYQUEyTzVrS3dLOURRVWxQLXg5MlFWZHZKUVRqLXp5V0I4VDJuVG9LODFPTjUzS0xiczJRUG1jbUQ4MlhHM1JTYjFCSG13SFF5ZlJXLWZkNFVZdm1weUZSVWVxbURhdG1RUUYxOFZvTV83?oc=5
+
+### Meta - Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued
+Source: Major External News - Meta
 Publisher: Yahoo Finance
-Published: Dec 22, 2026
-Why it matters: Safety, security, or policy update
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxQQnd0dXF1S1pLd0FMQlhHT0pjcXA5Smc5MG1LTzVRQUZRZzJjYktFRWUxRmhyOHJnamNTTFFQUGRfNHF3SV9ESFNSZ21vU2VpZUNueUo4QWVCcTJBUmhqU0YxU0hlRHZwTGlGY3pwbWlsVnJkX1N3TkJkRk1Za3VTZWx5dnpUQTFEdHhvQ2czZXM1NlFCeERiSGZmQjBoUQ?oc=5
+Published: Dec 24, 2026
+Why it matters: Corporate move or major external event
+Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHU1V2oxSGd6YWNPVWxHSDhXVU9qNGNuWmtGTE9yT1Q4emxHRk1NQVlkalJpUkMzY3ZCbVBDMzFpZEsyV2kxUzJsMFBaQS1qalFlN2JfRVpXcG16S1prWHNvOGRjOGVDTGJCb2tuOHl4T1AzcVN0OUUxN0xZYlU0TkUzN2EwQ0NWc2RBVFdxUFRaY3EyWFlZejZn?oc=5
 
-## Critical Official Updates
+## Official Company Updates
 
-### OpenAI - Animating worlds
+### OpenAI - A Sonnet for Another Machine
 Source: OpenAI Newsroom
 Published: Dec 22, 2026
-Why it matters: Flagship model or product launch
-Summary: A deeper preview of how artists can use AI to create and refine fully editable animations.
-Link: https://openai.com/index/animating-worlds
+Why it matters: Routine official update
+Summary: OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
+Link: https://openai.com/index/surprising-agent-behavior-in-eim1
