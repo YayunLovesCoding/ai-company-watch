@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:38:21.244Z",
+  "generatedAt": "2026-12-26T18:41:13.683Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,53 +76,15 @@
     }
   ],
   "totals": {
-    "fetched": 38,
+    "fetched": 31,
     "deduped": 24,
-    "new": 2,
+    "new": 3,
     "byKind": {
-      "official": 13,
-      "external": 11
+      "official": 20,
+      "external": 4
     }
   },
   "items": [
-    {
-      "id": "4125b5ae81493095a993ba2780ed9a40553eb100",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVk1eGlYa2N2ZlY5MzJUMzVGZUJsZmtISmdFaEFrT0N1VkxyX1Voc01Gck1pYV9LSGE2bHhkR19sbHJXTlluODRPR2dVRmhqd2lRRzI2NUdqWEZNdmVZY0lpWmFDb3ZPS3lGQlR0M3hqNjV3eFRGQmRIb2hJX2pudDF0Rjh4ekxSOG5qR3BkaEVsRG5HbVFDWW1NcmxNa3hGOVZVaQ?oc=5",
-      "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
-      "summary": "",
-      "publishedAt": "2026-12-25T19:07:40.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "6e284665bda6dfbe44e29e240f4dde61d70c7f8e",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSk5UblFTSHU2MFhYaXlqdmNEaUdVd0tvdDVFcmNlaENaY3VtR2lac2VfS1VDRWlON0tjcjNKdjZNV1hxT2pvV0RrV19kbzBEX2lRVEJpTHhVczZXdmZyeDBIcUVUZVFXc3R4c0ZoeTZvQW1fV3NaenRFQlFOa0hEWW9ISm81eEhSWXRhMUhCNjVBVFdhaVUzR05PdUw?oc=5",
-      "title": "Entergy Sues 14 Louisiana Owners for Meta AI Power Line",
-      "summary": "",
-      "publishedAt": "2026-12-24T15:35:40.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
     {
       "id": "a9445e98e4d5917978c5d131cfe53815e47f8979",
       "company": "Anthropic",
@@ -138,84 +100,8 @@
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 7,
+        "score": 6,
         "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "a894a387e75aad30d60d282d2757b7fe43e8fe4c",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUtwdi1rRC03Q2RhMGtqb2dhVWFuUkJLRjFRNVF1cUI4MjAzVkplRGNzSG9ubEJkNGNYSEtqb3FPREVYQUEyTzVrS3dLOURRVWxQLXg5MlFWZHZKUVRqLXp5V0I4VDJuVG9LODFPTjUzS0xiczJRUG1jbUQ4MlhHM1JTYjFCSG13SFF5ZlJXLWZkNFVZdm1weUZSVWVxbURhdG1RUUYxOFZvTV83?oc=5",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "summary": "",
-      "publishedAt": "2026-12-24T13:45:26.000Z",
-      "publisher": "TechCrunch",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "fcbe64ec8045bd6434ddc2040563a99084ff5796",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHU1V2oxSGd6YWNPVWxHSDhXVU9qNGNuWmtGTE9yT1Q4emxHRk1NQVlkalJpUkMzY3ZCbVBDMzFpZEsyV2kxUzJsMFBaQS1qalFlN2JfRVpXcG16S1prWHNvOGRjOGVDTGJCb2tuOHl4T1AzcVN0OUUxN0xZYlU0TkUzN2EwQ0NWc2RBVFdxUFRaY3EyWFlZejZn?oc=5",
-      "title": "Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued",
-      "summary": "",
-      "publishedAt": "2026-12-24T13:30:00.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "1a2f8317b3f69a263dfd93801009fdb62ad7c6b4",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk1kcFBJa0lBV2Z1YVNMdUlGYmg1M3hJN3NOUFBqczBPT2RCVHo1LVZ1WTJMa1pzLU1kUVVuWlludUF3SWY5WVJuZDZ0dHZOU3pjaFN3cUs1eFdkRTFEbEdDMC1ocm5KVU4tbmUzUjR6YTRDQnhGdWtjWnZwZy0wQldMVWdtVVhkXzRoMG9ycVZVSklSVXc?oc=5",
-      "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research",
-      "summary": "",
-      "publishedAt": "2026-12-22T23:09:29.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "b4e5251d7c77f3ce81e63e163aa5e4e52584bc92",
-      "company": "Google",
-      "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFlIZWppcDJyNS13NnZJcmFkbFFTSURiRzhjRk0yZFFTNWwwYjlTMjFlRVpKYjUzOEZYMVpzNURkTndCZEsyR0prSzFIRHdYX0tYdkhyVEhET1FtaWNscWswZ0pRUGV4NEkyX08xQ2ZfVmxqZmRHWWJycW9Fa01zRzl5ekxHRWRlU0xJcjVFeHBQYmkxZkhZ?oc=5",
-      "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
-      "summary": "",
-      "publishedAt": "2026-12-24T17:38:21.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
       }
     },
     {
@@ -230,25 +116,6 @@
       "summary": "",
       "publishedAt": "2026-12-22T03:50:00.000Z",
       "publisher": "CNBC",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "b0fe1d7f278db5f69c14dc5d0b9f79c9a2b316c6",
-      "company": "OpenAI",
-      "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
-      "title": "The security nightmare hiding inside OpenAI's Skydive",
-      "summary": "",
-      "publishedAt": "2026-12-19T15:09:09.000Z",
-      "publisher": "Axios",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -295,25 +162,6 @@
       }
     },
     {
-      "id": "2d45cb4228140f28e2781953db727422dcedc4d1",
-      "company": "Meta",
-      "sourceKind": "official",
-      "sourceId": "meta-newsroom",
-      "sourceLabel": "Meta Newsroom",
-      "homepageUrl": "https://about.fb.com/news/",
-      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
-      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-      "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone an...",
-      "publishedAt": "2026-12-18T20:00:47.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
       "id": "9afed0143cc7325c98daa02e3bb6b28355f79d10",
       "company": "Anthropic",
       "sourceKind": "official",
@@ -333,25 +181,6 @@
       }
     },
     {
-      "id": "c492a147600f902c0eaf09a023674b56ce55330c",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV3F6UzMtYXVWR0xPTWpuNlBWYzVkR0NkUENoN19PZG43aDMwWWwyMmJoS3p5YUlCN2p6ZVZKSTZyc2dvQ2UzWklTb3l0Q2t2azBBTGlOS3dlUWVzYmM3WXExVzlJek1ud1lOaWhwZDJyN2VxdlRLUEtpOVV6OHQxRms3a25hcU1nWWc?oc=5",
-      "title": "Nscale probes collapse at West Virginia Anthropic site amid funding woes",
-      "summary": "",
-      "publishedAt": "2026-12-22T09:49:28.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
       "id": "9a268a2a5004de0cfede68ca7f1ba3004da535be",
       "company": "Meta",
       "sourceKind": "external",
@@ -362,6 +191,25 @@
       "title": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
       "summary": "",
       "publishedAt": "2026-12-22T09:09:42.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 3,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "c18afa1627df007ad6b9743dd7648c07b526a989",
+      "company": "Meta",
+      "sourceKind": "external",
+      "sourceId": "external-meta-major",
+      "sourceLabel": "Major External News - Meta",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGdUQk9ZZW9zZHhIMGp6SlB0YWE0d0s3bWF2YkdkT2xtOEY5eE0xQ3VGYUtaSDFoUDYtZGdjVDVTM0VKRGVCR3dfeE5kX3ZmbkUxY1hGa0R4cEkzN29kZi1jUHE5WTdSVDR5Mm9tNWN2VVFBZEVOS09qNVI5Q3E3bUt2QlRqTnNYSjJBVUI5eUJpQ3hqd0cyaWtnTQ?oc=5",
+      "title": "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
+      "summary": "",
+      "publishedAt": "2026-12-21T21:30:08.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
@@ -540,45 +388,216 @@
         "score": 1,
         "reason": "Routine official update"
       }
+    },
+    {
+      "id": "28d968d7b7b008c06ca7a23da717a787f52f92ef",
+      "company": "OpenAI",
+      "sourceKind": "official",
+      "sourceId": "openai-newsroom",
+      "sourceLabel": "OpenAI Newsroom",
+      "homepageUrl": "https://openai.com/newsroom/",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "b2314f97e658b8a57d3faca5d3f74c993fb00a19",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "publisher": "",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "10310c209328b333bcb74674a62790ce398884c7",
+      "company": "Anthropic",
+      "sourceKind": "official",
+      "sourceId": "anthropic-news",
+      "sourceLabel": "Anthropic News",
+      "homepageUrl": "https://www.anthropic.com/news",
+      "url": "https://www.anthropic.com/news/announcements",
+      "title": "Announcements",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "86405d6d1e9fb8559f0d3e78eba555777c29c5d8",
+      "company": "Anthropic",
+      "sourceKind": "official",
+      "sourceId": "anthropic-news",
+      "sourceLabel": "Anthropic News",
+      "homepageUrl": "https://www.anthropic.com/news",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "94cadd3b5f06d67bb9439dd7ff5fe8761d01ee23",
+      "company": "Anthropic",
+      "sourceKind": "official",
+      "sourceId": "anthropic-news",
+      "sourceLabel": "Anthropic News",
+      "homepageUrl": "https://www.anthropic.com/news",
+      "url": "https://www.anthropic.com/news/features",
+      "title": "Features",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "b76a749dab2b653813031b08c10f3c46ae5e91e3",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools",
+      "title": "Developer tools",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "b0d59d0ca7b39045f2d1ffda0415bcc4338380c0",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app",
+      "title": "Gemini app",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "4a07e653570fb61c178d1e91fa9cc72d3a5abd8e",
+      "company": "Meta",
+      "sourceKind": "official",
+      "sourceId": "meta-newsroom",
+      "sourceLabel": "Meta Newsroom",
+      "homepageUrl": "https://about.fb.com/news/",
+      "url": "https://about.fb.com/news/tag/ray-ban-meta-glasses",
+      "title": "AI Glasses",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
     }
   ],
   "newItems": [
     {
-      "id": "4125b5ae81493095a993ba2780ed9a40553eb100",
-      "company": "Microsoft",
-      "sourceKind": "external",
-      "sourceId": "external-microsoft-major",
-      "sourceLabel": "Major External News - Microsoft",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVk1eGlYa2N2ZlY5MzJUMzVGZUJsZmtISmdFaEFrT0N1VkxyX1Voc01Gck1pYV9LSGE2bHhkR19sbHJXTlluODRPR2dVRmhqd2lRRzI2NUdqWEZNdmVZY0lpWmFDb3ZPS3lGQlR0M3hqNjV3eFRGQmRIb2hJX2pudDF0Rjh4ekxSOG5qR3BkaEVsRG5HbVFDWW1NcmxNa3hGOVZVaQ?oc=5",
-      "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+      "id": "86405d6d1e9fb8559f0d3e78eba555777c29c5d8",
+      "company": "Anthropic",
+      "sourceKind": "official",
+      "sourceId": "anthropic-news",
+      "sourceLabel": "Anthropic News",
+      "homepageUrl": "https://www.anthropic.com/news",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
       "summary": "",
-      "publishedAt": "2026-12-25T19:07:40.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
       "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
       }
     },
     {
-      "id": "b4e5251d7c77f3ce81e63e163aa5e4e52584bc92",
-      "company": "Google",
-      "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFlIZWppcDJyNS13NnZJcmFkbFFTSURiRzhjRk0yZFFTNWwwYjlTMjFlRVpKYjUzOEZYMVpzNURkTndCZEsyR0prSzFIRHdYX0tYdkhyVEhET1FtaWNscWswZ0pRUGV4NEkyX08xQ2ZfVmxqZmRHWWJycW9Fa01zRzl5ekxHRWRlU0xJcjVFeHBQYmkxZkhZ?oc=5",
-      "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
+      "id": "94cadd3b5f06d67bb9439dd7ff5fe8761d01ee23",
+      "company": "Anthropic",
+      "sourceKind": "official",
+      "sourceId": "anthropic-news",
+      "sourceLabel": "Anthropic News",
+      "homepageUrl": "https://www.anthropic.com/news",
+      "url": "https://www.anthropic.com/news/features",
+      "title": "Features",
       "summary": "",
-      "publishedAt": "2026-12-24T17:38:21.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
       "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "4a07e653570fb61c178d1e91fa9cc72d3a5abd8e",
+      "company": "Meta",
+      "sourceKind": "official",
+      "sourceId": "meta-newsroom",
+      "sourceLabel": "Meta Newsroom",
+      "homepageUrl": "https://about.fb.com/news/",
+      "url": "https://about.fb.com/news/tag/ray-ban-meta-glasses",
+      "title": "AI Glasses",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
       }
     }
   ],

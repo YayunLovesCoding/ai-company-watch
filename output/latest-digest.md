@@ -1,28 +1,30 @@
 # AI Company Watch
 
-Generated: Dec 25, 2026, 11:38 AM PST
+Generated: Dec 26, 2026, 10:41 AM PST
 Lookback window: 7 day(s)
 Sources checked: 12
-Items fetched: 38
+Items fetched: 31
 Items kept: 24
-New items: 2
-External items kept: 11
-Official items kept: 13
+New items: 3
+External items kept: 4
+Official items kept: 20
 
-## Critical External News
+## Official Company Updates
 
-### Microsoft - Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?
-Source: Major External News - Microsoft
-Publisher: Yahoo Finance
-Published: Dec 25, 2026
-Why it matters: Corporate move or major external event
-Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVk1eGlYa2N2ZlY5MzJUMzVGZUJsZmtISmdFaEFrT0N1VkxyX1Voc01Gck1pYV9LSGE2bHhkR19sbHJXTlluODRPR2dVRmhqd2lRRzI2NUdqWEZNdmVZY0lpWmFDb3ZPS3lGQlR0M3hqNjV3eFRGQmRIb2hJX2pudDF0Rjh4ekxSOG5qR3BkaEVsRG5HbVFDWW1NcmxNa3hGOVZVaQ?oc=5
+### Anthropic - Donating Agent Skills to the Agentic AI Foundation
+Source: Anthropic News
+Published: Unknown
+Why it matters: Routine official update
+Link: https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
 
-## Important External News
+### Anthropic - Features
+Source: Anthropic News
+Published: Unknown
+Why it matters: Routine official update
+Link: https://www.anthropic.com/news/features
 
-### Google - Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off
-Source: Major External News - Google
-Publisher: Yahoo Finance
-Published: Dec 24, 2026
-Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFlIZWppcDJyNS13NnZJcmFkbFFTSURiRzhjRk0yZFFTNWwwYjlTMjFlRVpKYjUzOEZYMVpzNURkTndCZEsyR0prSzFIRHdYX0tYdkhyVEhET1FtaWNscWswZ0pRUGV4NEkyX08xQ2ZfVmxqZmRHWWJycW9Fa01zRzl5ekxHRWRlU0xJcjVFeHBQYmkxZkhZ?oc=5
+### Meta - AI Glasses
+Source: Meta Newsroom
+Published: Unknown
+Why it matters: Routine official update
+Link: https://about.fb.com/news/tag/ray-ban-meta-glasses
