@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:44:44.955Z",
+  "generatedAt": "2026-12-28T23:41:27.477Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,50 +76,31 @@
     }
   ],
   "totals": {
-    "fetched": 33,
+    "fetched": 32,
     "deduped": 24,
-    "new": 2,
+    "new": 1,
     "byKind": {
-      "official": 18,
-      "external": 6
+      "official": 21,
+      "external": 3
     }
   },
   "items": [
     {
-      "id": "6e284665bda6dfbe44e29e240f4dde61d70c7f8e",
-      "company": "Meta",
+      "id": "d3080329f296ac829e509d38901f2a7e273962fc",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSk5UblFTSHU2MFhYaXlqdmNEaUdVd0tvdDVFcmNlaENaY3VtR2lac2VfS1VDRWlON0tjcjNKdjZNV1hxT2pvV0RrV19kbzBEX2lRVEJpTHhVczZXdmZyeDBIcUVUZVFXc3R4c0ZoeTZvQW1fV3NaenRFQlFOa0hEWW9ISm81eEhSWXRhMUhCNjVBVFdhaVUzR05PdUw?oc=5",
-      "title": "Entergy Sues 14 Louisiana Owners for Meta AI Power Line",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
       "summary": "",
-      "publishedAt": "2026-12-24T15:35:40.000Z",
-      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-28T20:49:47.000Z",
+      "publisher": "Reuters",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 6,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "fcbe64ec8045bd6434ddc2040563a99084ff5796",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHU1V2oxSGd6YWNPVWxHSDhXVU9qNGNuWmtGTE9yT1Q4emxHRk1NQVlkalJpUkMzY3ZCbVBDMzFpZEsyV2kxUzJsMFBaQS1qalFlN2JfRVpXcG16S1prWHNvOGRjOGVDTGJCb2tuOHl4T1AzcVN0OUUxN0xZYlU0TkUzN2EwQ0NWc2RBVFdxUFRaY3EyWFlZejZn?oc=5",
-      "title": "Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued",
-      "summary": "",
-      "publishedAt": "2026-12-24T13:30:00.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 6,
+        "score": 7,
         "reason": "Corporate move or major external event"
       }
     },
@@ -181,25 +162,6 @@
       }
     },
     {
-      "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/voyager",
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
       "id": "9afed0143cc7325c98daa02e3bb6b28355f79d10",
       "company": "Anthropic",
       "sourceKind": "official",
@@ -216,44 +178,6 @@
         "bucket": "important",
         "score": 4,
         "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "b4e5251d7c77f3ce81e63e163aa5e4e52584bc92",
-      "company": "Google",
-      "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFlIZWppcDJyNS13NnZJcmFkbFFTSURiRzhjRk0yZFFTNWwwYjlTMjFlRVpKYjUzOEZYMVpzNURkTndCZEsyR0prSzFIRHdYX0tYdkhyVEhET1FtaWNscWswZ0pRUGV4NEkyX08xQ2ZfVmxqZmRHWWJycW9Fa01zRzl5ekxHRWRlU0xJcjVFeHBQYmkxZkhZ?oc=5",
-      "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
-      "summary": "",
-      "publishedAt": "2026-12-24T17:38:21.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "9a268a2a5004de0cfede68ca7f1ba3004da535be",
-      "company": "Meta",
-      "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG1rbzRQU3NqWm5TXzl2bU1lMHhpX2swNE5uWnJjZzJNYVotSlJwRG81NG9NNkNTam81eXJoaWd1SElLMmZVbE1XWURGSzRQLXU2dWdYeG5TUDQxLU5YbG9zLUR2dXZVUHBIbTkwcGNtcTkzWlltbDFIeFBiZmtQV3k1dDVWTDhqR25BME1tS3lIVW5ZdWlfcGJR?oc=5",
-      "title": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
-      "summary": "",
-      "publishedAt": "2026-12-22T09:09:42.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
       }
     },
     {
@@ -447,25 +371,6 @@
       }
     },
     {
-      "id": "b2314f97e658b8a57d3faca5d3f74c993fb00a19",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
       "id": "10310c209328b333bcb74674a62790ce398884c7",
       "company": "Anthropic",
       "sourceKind": "official",
@@ -540,45 +445,121 @@
         "score": 1,
         "reason": "Routine official update"
       }
+    },
+    {
+      "id": "b0d59d0ca7b39045f2d1ffda0415bcc4338380c0",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app",
+      "title": "Gemini app",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "2c69a856ecbec7beed9dda4250b4219ab2cc7362",
+      "company": "Google",
+      "sourceKind": "official",
+      "sourceId": "google-ai",
+      "sourceLabel": "Google AI",
+      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models",
+      "title": "Gemini models",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "4a07e653570fb61c178d1e91fa9cc72d3a5abd8e",
+      "company": "Meta",
+      "sourceKind": "official",
+      "sourceId": "meta-newsroom",
+      "sourceLabel": "Meta Newsroom",
+      "homepageUrl": "https://about.fb.com/news/",
+      "url": "https://about.fb.com/news/tag/ray-ban-meta-glasses",
+      "title": "AI Glasses",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "2d45cb4228140f28e2781953db727422dcedc4d1",
+      "company": "Meta",
+      "sourceKind": "official",
+      "sourceId": "meta-newsroom",
+      "sourceLabel": "Meta Newsroom",
+      "homepageUrl": "https://about.fb.com/news/",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "708d63d6d7c24a24764785572fa15d6fba8d3a32",
+      "company": "Meta",
+      "sourceKind": "official",
+      "sourceId": "meta-newsroom",
+      "sourceLabel": "Meta Newsroom",
+      "homepageUrl": "https://about.fb.com/news/",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
     }
   ],
   "newItems": [
     {
-      "id": "ab5b663ab7f6fa7ba786d3d0bec94b7ed37c2655",
-      "company": "Meta",
+      "id": "d3080329f296ac829e509d38901f2a7e273962fc",
+      "company": "OpenAI",
       "sourceKind": "external",
-      "sourceId": "external-meta-major",
-      "sourceLabel": "Major External News - Meta",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTRXT05zTDB2QzRFSUgtMXZ0VUFSVGs3ZXlITEcwdGtOdGFFdHpjWTJ0dDhwYjNlZnptTGhOY1g4ODNjREdnandORFhGN2NVdVdHZWp3bXNkZk1BSEtONHJPWFI2R1RKYmhDbnoxSFBPZFBGX2pmck5vSG9xNHd2SGFIVVQ1aVlEVGVnd3ZSNDNFLWFXVlgybjRIWmJNNEhFZGc5NWdpZDlOeE53YlJzYVdsZ1lIMktuZnFrMHowTQ?oc=5",
-      "title": "Louisiana landowners sued over project to power Meta data center",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
       "summary": "",
-      "publishedAt": "2026-12-22T14:39:00.000Z",
-      "publisher": "AP News",
+      "publishedAt": "2026-12-28T20:49:47.000Z",
+      "publisher": "Reuters",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 6,
+        "score": 7,
         "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "4ad33186ef3775240484f210cb79eee35127974d",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmUtZkJsMzhUaVpPTVdKT1FXU0NGOVhuRVd4U2NFRUhBU0w1STEzQ1BQd3dkMVJWTnppNEt6d0x6TlJOdmZmTmRZR2MtMlZFMm1ZSVBoM0tWQ1JzbkZsd2tvQ0h6dVZqMGVkMzVxOUM1TnBzRE13WFY4a1BhNE83SkRZUUJrc3V5c0E?oc=5",
-      "title": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
-      "summary": "",
-      "publishedAt": "2026-12-27T13:59:40.000Z",
-      "publisher": "Yahoo Finance Singapore",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
       }
     }
   ],
