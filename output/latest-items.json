@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:05:31.914Z",
+  "generatedAt": "2026-12-30T23:44:24.903Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,7 +76,7 @@
     }
   ],
   "totals": {
-    "fetched": 33,
+    "fetched": 32,
     "deduped": 24,
     "new": 6,
     "byKind": {
@@ -106,21 +106,40 @@
     },
     {
       "id": "d3080329f296ac829e509d38901f2a7e273962fc",
-      "company": "OpenAI",
+      "company": "Microsoft",
       "sourceKind": "external",
-      "sourceId": "external-openai-major",
-      "sourceLabel": "Major External News - OpenAI",
+      "sourceId": "external-microsoft-major",
+      "sourceLabel": "Major External News - Microsoft",
       "homepageUrl": "https://news.google.com/",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
       "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
       "summary": "",
-      "publishedAt": "2026-12-28T17:07:00.000Z",
+      "publishedAt": "2026-12-28T17:13:59.000Z",
       "publisher": "Reuters",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 7,
+        "score": 6,
         "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "775c520f02870df0f264c9549aa26fa16ed46aad",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnZfY0dadHEteGFwUTk5N1JuOV80UHpTRUdrUXduYVFJOXNHNGdQbWZxcDE3VGtxVlp0OThlYWc1MVFESzJkVHBkVWtfLUkza1FxSlBUSDYzWVB5VllqNTFVTUlsb3Q4T3JucTZiTGVCWGVMLUVhVG00QXR5M2E5Y19PWVFxT0gycnZXM01jLU5HSzcyeEhYRkFjSU8zZVc5VUxQaXlQVzNibmtZRFE?oc=5",
+      "title": "Watch Hacker steals Gemini AI code, alarming security experts",
+      "summary": "",
+      "publishedAt": "2026-12-30T20:25:39.000Z",
+      "publisher": "Bloomberg",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Safety, security, or policy update"
       }
     },
     {
@@ -162,16 +181,16 @@
       }
     },
     {
-      "id": "05278eb8bc1cba355b447d7fa6e0b1b7713768ad",
-      "company": "Google",
+      "id": "ea558b141bd9cc9fb88295428fe1b52afe152fef",
+      "company": "Anthropic",
       "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
       "summary": "",
-      "publishedAt": "2026-12-29T18:53:10.000Z",
+      "publishedAt": "2026-12-30T19:59:09.000Z",
       "publisher": "Reuters",
       "discoveryMethod": "feed",
       "classification": {
@@ -181,36 +200,17 @@
       }
     },
     {
-      "id": "eb57dd30be8c125e9fb771692cb55764d91aafad",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpsbE43TE5iT2FOdVEtVl9oU3AyWkJ6TEdLZ1gwcVJwRjlaTUMxdzlaWWx6TGFIWDM3aXIxNG5vSFpzR2h3aUlxX0lpVXFCX184Y01aNTliaXFEYmRlTWtCRTZwRXd5cmM4MnB5OUczSHdBUl90TjE4N3hLd3dWTndBRHVpVDBWbVVhcGloWG5lT0lFWmNMYVZpa2ZDanNoTHRnY1ZBVzFLRF9IWVJzNHBiSDRsTmdfNU93?oc=5",
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "summary": "",
-      "publishedAt": "2026-12-29T16:16:00.000Z",
-      "publisher": "CNBC",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "99ba1458013ffbcad35d6c9e973e6ccf2cd215e3",
+      "id": "783c892eac0672595ff48fe4f7a33cc152860037",
       "company": "Google",
       "sourceKind": "external",
       "sourceId": "external-google-major",
       "sourceLabel": "Major External News - Google",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTlsdHZHN3RBVXZWX2VhV213b2I2QUdFbWJsQlY5eVE1WENyTjhfLXhCMmhuMlU2eEZSRHVTN3NUeEhYdWkxQmVPcW11VlltNlFyb1VwN3BzYzVCMERSZk5VS3kyclZkSDJlZmtzTGRXUFkyOF9SWkxpYWZ3U2lIR0hlejRDckxDZzdJVVBR?oc=5",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "summary": "",
-      "publishedAt": "2026-12-29T16:11:44.000Z",
-      "publisher": "CNBC",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "publisher": "The Verge",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -219,22 +219,22 @@
       }
     },
     {
-      "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/animating-worlds",
-      "title": "Animating worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "publisher": "",
+      "id": "ea38727cf39246b623f996f2ba2450de4a7565c8",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU29XRmE3b09nT3RtSjh4MGNQR1ZfSzA5ck5ZOXlEWGN5WFRXUWRmR1lMdVFPWmdDLTAtSnlTTEdHOTNEci1zam1sQWJmaGFpUkY0Q2R0R0JYOEhxeVVWZmZEdk1YSFBic3Yya09VUWZ2NGJOd005LXR5dVMzQS1sUy1OZGtoRjV3VzcyMVZwcHNZaFJERXpGcVFMWGNnLWt2UGdMZWdaRzF6LXhLemVmNXdSdEw?oc=5",
+      "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+      "summary": "",
+      "publishedAt": "2026-12-29T22:14:31.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 4,
-        "reason": "Flagship model or product launch"
+        "reason": "Trusted external coverage"
       }
     },
     {
@@ -254,25 +254,6 @@
         "bucket": "important",
         "score": 4,
         "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "b4e5251d7c77f3ce81e63e163aa5e4e52584bc92",
-      "company": "Google",
-      "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFlIZWppcDJyNS13NnZJcmFkbFFTSURiRzhjRk0yZFFTNWwwYjlTMjFlRVpKYjUzOEZYMVpzNURkTndCZEsyR0prSzFIRHdYX0tYdkhyVEhET1FtaWNscWswZ0pRUGV4NEkyX08xQ2ZfVmxqZmRHWWJycW9Fa01zRzl5ekxHRWRlU0xJcjVFeHBQYmkxZkhZ?oc=5",
-      "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
-      "summary": "",
-      "publishedAt": "2026-12-24T17:38:21.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 3,
-        "reason": "Trusted external coverage"
       }
     },
     {
@@ -330,25 +311,6 @@
         "bucket": "important",
         "score": 3,
         "reason": "Safety, security, or policy update"
-      }
-    },
-    {
-      "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
-      "company": "OpenAI",
-      "sourceKind": "official",
-      "sourceId": "openai-newsroom",
-      "sourceLabel": "OpenAI Newsroom",
-      "homepageUrl": "https://openai.com/newsroom/",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
       }
     },
     {
@@ -540,77 +502,77 @@
         "score": 1,
         "reason": "Routine official update"
       }
+    },
+    {
+      "id": "3979d01651ea4f2d6e03bf4db0de0a08961f6f09",
+      "company": "Microsoft",
+      "sourceKind": "official",
+      "sourceId": "microsoft-ai",
+      "sourceLabel": "Microsoft AI",
+      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
+      "url": "https://news.microsoft.com/source/features/ai/a-former-marine-had-an-idea-to-help-fellow-veterans-ai-helped-him-build-it",
+      "title": "Read the story titled A former Marine had an idea to help fellow veterans: AI helped him build it",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "e38a3ad2196f1022dbb630a6ec269bedf0ae16be",
+      "company": "Microsoft",
+      "sourceKind": "official",
+      "sourceId": "microsoft-ai",
+      "sourceLabel": "Microsoft AI",
+      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
+      "url": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care",
+      "title": "Read the story titled Before the ambulance arrives: How AI is helping the NHS rethink patient care",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
     }
   ],
   "newItems": [
     {
-      "id": "3b5f492668324b48e227f4aa56e4df3f4ba5a0db",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnhqUVZDZzd6UzNFbmRMdjlsRUg5TnV6dXBpdUdFN1lsUmoxU3ZoUnpwUjkyVjV1R01ma0NKZHpua2lXZGRtcVZsVlhZeUJfQUN6UGctSzdQeVdXbk5UUm8wcDZfQnlwaXhWODRlVXhIWVVuWXc3QjhNSFprbENUeWQ5SHphbnU2c1hUYWxWbXNQc0E?oc=5",
-      "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing",
-      "summary": "",
-      "publishedAt": "2026-12-29T20:02:00.000Z",
-      "publisher": "The Information",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 7,
-        "reason": "Corporate move or major external event"
-      }
-    },
-    {
-      "id": "0a64d9598dfbb48a26870451a417ca9872ac71fe",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "title": "60 of our biggest announcements in 2026",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "5b47fd950137b897dad4e09b49f559e31e397cbd",
-      "company": "Google",
-      "sourceKind": "official",
-      "sourceId": "google-ai",
-      "sourceLabel": "Google AI",
-      "homepageUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "title": "The latest AI news we announced in December 2026",
-      "summary": "Here are Google’s latest AI updates from December 2026",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "publisher": "",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "critical",
-        "score": 5,
-        "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "05278eb8bc1cba355b447d7fa6e0b1b7713768ad",
+      "id": "775c520f02870df0f264c9549aa26fa16ed46aad",
       "company": "Google",
       "sourceKind": "external",
       "sourceId": "external-google-major",
       "sourceLabel": "Major External News - Google",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnZfY0dadHEteGFwUTk5N1JuOV80UHpTRUdrUXduYVFJOXNHNGdQbWZxcDE3VGtxVlp0OThlYWc1MVFESzJkVHBkVWtfLUkza1FxSlBUSDYzWVB5VllqNTFVTUlsb3Q4T3JucTZiTGVCWGVMLUVhVG00QXR5M2E5Y19PWVFxT0gycnZXM01jLU5HSzcyeEhYRkFjSU8zZVc5VUxQaXlQVzNibmtZRFE?oc=5",
+      "title": "Watch Hacker steals Gemini AI code, alarming security experts",
       "summary": "",
-      "publishedAt": "2026-12-29T18:53:10.000Z",
+      "publishedAt": "2026-12-30T20:25:39.000Z",
+      "publisher": "Bloomberg",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 5,
+        "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "ea558b141bd9cc9fb88295428fe1b52afe152fef",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "summary": "",
+      "publishedAt": "2026-12-30T19:59:09.000Z",
       "publisher": "Reuters",
       "discoveryMethod": "feed",
       "classification": {
@@ -620,17 +582,17 @@
       }
     },
     {
-      "id": "eb57dd30be8c125e9fb771692cb55764d91aafad",
-      "company": "Anthropic",
+      "id": "783c892eac0672595ff48fe4f7a33cc152860037",
+      "company": "Google",
       "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpsbE43TE5iT2FOdVEtVl9oU3AyWkJ6TEdLZ1gwcVJwRjlaTUMxdzlaWWx6TGFIWDM3aXIxNG5vSFpzR2h3aUlxX0lpVXFCX184Y01aNTliaXFEYmRlTWtCRTZwRXd5cmM4MnB5OUczSHdBUl90TjE4N3hLd3dWTndBRHVpVDBWbVVhcGloWG5lT0lFWmNMYVZpa2ZDanNoTHRnY1ZBVzFLRF9IWVJzNHBiSDRsTmdfNU93?oc=5",
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTlsdHZHN3RBVXZWX2VhV213b2I2QUdFbWJsQlY5eVE1WENyTjhfLXhCMmhuMlU2eEZSRHVTN3NUeEhYdWkxQmVPcW11VlltNlFyb1VwN3BzYzVCMERSZk5VS3kyclZkSDJlZmtzTGRXUFkyOF9SWkxpYWZ3U2lIR0hlejRDckxDZzdJVVBR?oc=5",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "summary": "",
-      "publishedAt": "2026-12-29T16:16:00.000Z",
-      "publisher": "CNBC",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "publisher": "The Verge",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
@@ -639,22 +601,60 @@
       }
     },
     {
-      "id": "99ba1458013ffbcad35d6c9e973e6ccf2cd215e3",
+      "id": "ea38727cf39246b623f996f2ba2450de4a7565c8",
       "company": "Google",
       "sourceKind": "external",
       "sourceId": "external-google-major",
       "sourceLabel": "Major External News - Google",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU29XRmE3b09nT3RtSjh4MGNQR1ZfSzA5ck5ZOXlEWGN5WFRXUWRmR1lMdVFPWmdDLTAtSnlTTEdHOTNEci1zam1sQWJmaGFpUkY0Q2R0R0JYOEhxeVVWZmZEdk1YSFBic3Yya09VUWZ2NGJOd005LXR5dVMzQS1sUy1OZGtoRjV3VzcyMVZwcHNZaFJERXpGcVFMWGNnLWt2UGdMZWdaRzF6LXhLemVmNXdSdEw?oc=5",
+      "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
       "summary": "",
-      "publishedAt": "2026-12-29T16:11:44.000Z",
-      "publisher": "CNBC",
+      "publishedAt": "2026-12-29T22:14:31.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "important",
         "score": 4,
         "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "3979d01651ea4f2d6e03bf4db0de0a08961f6f09",
+      "company": "Microsoft",
+      "sourceKind": "official",
+      "sourceId": "microsoft-ai",
+      "sourceLabel": "Microsoft AI",
+      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
+      "url": "https://news.microsoft.com/source/features/ai/a-former-marine-had-an-idea-to-help-fellow-veterans-ai-helped-him-build-it",
+      "title": "Read the story titled A former Marine had an idea to help fellow veterans: AI helped him build it",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
+      }
+    },
+    {
+      "id": "e38a3ad2196f1022dbb630a6ec269bedf0ae16be",
+      "company": "Microsoft",
+      "sourceKind": "official",
+      "sourceId": "microsoft-ai",
+      "sourceLabel": "Microsoft AI",
+      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
+      "url": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care",
+      "title": "Read the story titled Before the ambulance arrives: How AI is helping the NHS rethink patient care",
+      "summary": "",
+      "publishedAt": null,
+      "publisher": "",
+      "discoveryMethod": "anchor",
+      "classification": {
+        "bucket": "digest",
+        "score": 1,
+        "reason": "Routine official update"
       }
     }
   ],
