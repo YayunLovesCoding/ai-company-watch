@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:44:24.903Z",
+  "generatedAt": "2026-12-31T20:48:54.282Z",
   "lookbackDays": 7,
   "sourcesChecked": [
     {
@@ -76,15 +76,53 @@
     }
   ],
   "totals": {
-    "fetched": 32,
+    "fetched": 35,
     "deduped": 24,
-    "new": 6,
+    "new": 5,
     "byKind": {
-      "official": 18,
-      "external": 6
+      "official": 16,
+      "external": 8
     }
   },
   "items": [
+    {
+      "id": "bf98cb83908624d9f9c5f636adfcbfb382d58d42",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWMtamhrSWV5TkdvcEUyTUJzS21fOFZqcEdOckJrblR0eTZpUkdwMVJ1WUhpOS1fSld2a01NUEVQZ1ExMnNSUmJDVmMzUUJiSklNREQ1cWtoU3JqTUUyMHlHYnRJSDByQzFUVm1CV3JvMGF2c29DSmdJN0tKeFozRVB1QUFNdm5UM0ZDUFRLNU1RemFvbmZPX21MY0dTbG9aMmhCZ2Q3eVQ?oc=5",
+      "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
+      "summary": "",
+      "publishedAt": "2026-12-30T23:22:50.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "e7b04293868b92325f6f957bc4a820cf2763026b",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
+      "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+      "summary": "",
+      "publishedAt": "2026-12-31T15:51:17.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Flagship model or product launch"
+      }
+    },
     {
       "id": "3b5f492668324b48e227f4aa56e4df3f4ba5a0db",
       "company": "Anthropic",
@@ -100,7 +138,7 @@
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
-        "score": 7,
+        "score": 6,
         "reason": "Corporate move or major external event"
       }
     },
@@ -124,22 +162,79 @@
       }
     },
     {
-      "id": "775c520f02870df0f264c9549aa26fa16ed46aad",
+      "id": "048b877adffc6df65dd7cb8d9bc5efde3a9f6278",
       "company": "Google",
       "sourceKind": "external",
       "sourceId": "external-google-major",
       "sourceLabel": "Major External News - Google",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnZfY0dadHEteGFwUTk5N1JuOV80UHpTRUdrUXduYVFJOXNHNGdQbWZxcDE3VGtxVlp0OThlYWc1MVFESzJkVHBkVWtfLUkza1FxSlBUSDYzWVB5VllqNTFVTUlsb3Q4T3JucTZiTGVCWGVMLUVhVG00QXR5M2E5Y19PWVFxT0gycnZXM01jLU5HSzcyeEhYRkFjSU8zZVc5VUxQaXlQVzNibmtZRFE?oc=5",
-      "title": "Watch Hacker steals Gemini AI code, alarming security experts",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUE1S25zY05HeXFIWVRXT0Y3RlJfempxVlJBU1dKU1duTmhVODl5QnM4SlVIMnhqSlA1bHF1WnZIOFpBc3FjanE1cjFsaWdOcjh5WlNLdXR3OFowRjRpU1NlMUlxdGtyOWRlLXhFdmZuQ0xiX092QVFpMHNiV1BsMTFFWDhJRjZSenJGb1IzN3RkVXJHT2c?oc=5",
+      "title": "Why Google's Gemini 4 security breach matters",
       "summary": "",
-      "publishedAt": "2026-12-30T20:25:39.000Z",
-      "publisher": "Bloomberg",
+      "publishedAt": "2026-12-31T15:39:35.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
         "score": 5,
         "reason": "Safety, security, or policy update"
+      }
+    },
+    {
+      "id": "1628834b5293a87e7d5b22070452547598b93e2f",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlQtQjhpU1NvUUFrWlFUN0FsdDdTMUpMbTVYVlR3QWsxdnoxbHl6LW4tNldHNDlUQXpLTXJkRUZQeDlKQkx4aktzSGtDdmI2cGg1Tk1pcG1RdnhybGFVWUZsY1RWbE1lU251NjBYemoyXzdtZVJ5M0pQT0pfdC1Tc1VfVUNXdElYZ2MxQWNickRTNmxGNjRIUzd3MGpGSTYx?oc=5",
+      "title": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
+      "summary": "",
+      "publishedAt": "2026-12-31T12:39:42.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "ea558b141bd9cc9fb88295428fe1b52afe152fef",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "summary": "",
+      "publishedAt": "2026-12-31T03:49:07.000Z",
+      "publisher": "Reuters",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
+      }
+    },
+    {
+      "id": "9a86a77a53122b789be05cc3e596bdcafba486a4",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3IwelE4R3lJamVZRkxCcWp1UkNJZHB0YzgwWG5OZXpCSTlNcm9CZnp0dGhjUWVlazlpS0hYZDRlYzQ2RmNBQjJwTnZBRktUMHJwTE5qV08yLU9ta01DUEZFVE16TUFEeWxqTXptdjQwU2Q5b21NSlZVS0xBRDlMUmlNWXpmLWtRdFRNYkVXTDE3aU16?oc=5",
+      "title": "OpenAI’s Jalapeño Chip Is Getting Real",
+      "summary": "",
+      "publishedAt": "2026-12-31T01:00:00.000Z",
+      "publisher": "The Information",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
       }
     },
     {
@@ -156,8 +251,8 @@
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
+        "bucket": "important",
+        "score": 4,
         "reason": "Flagship model or product launch"
       }
     },
@@ -175,66 +270,9 @@
       "publisher": "",
       "discoveryMethod": "feed",
       "classification": {
-        "bucket": "critical",
-        "score": 5,
+        "bucket": "important",
+        "score": 4,
         "reason": "Flagship model or product launch"
-      }
-    },
-    {
-      "id": "ea558b141bd9cc9fb88295428fe1b52afe152fef",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "summary": "",
-      "publishedAt": "2026-12-30T19:59:09.000Z",
-      "publisher": "Reuters",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "783c892eac0672595ff48fe4f7a33cc152860037",
-      "company": "Google",
-      "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTlsdHZHN3RBVXZWX2VhV213b2I2QUdFbWJsQlY5eVE1WENyTjhfLXhCMmhuMlU2eEZSRHVTN3NUeEhYdWkxQmVPcW11VlltNlFyb1VwN3BzYzVCMERSZk5VS3kyclZkSDJlZmtzTGRXUFkyOF9SWkxpYWZ3U2lIR0hlejRDckxDZzdJVVBR?oc=5",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "",
-      "publishedAt": "2026-12-30T14:28:47.000Z",
-      "publisher": "The Verge",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "ea38727cf39246b623f996f2ba2450de4a7565c8",
-      "company": "Google",
-      "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU29XRmE3b09nT3RtSjh4MGNQR1ZfSzA5ck5ZOXlEWGN5WFRXUWRmR1lMdVFPWmdDLTAtSnlTTEdHOTNEci1zam1sQWJmaGFpUkY0Q2R0R0JYOEhxeVVWZmZEdk1YSFBic3Yya09VUWZ2NGJOd005LXR5dVMzQS1sUy1OZGtoRjV3VzcyMVZwcHNZaFJERXpGcVFMWGNnLWt2UGdMZWdaRzF6LXhLemVmNXdSdEw?oc=5",
-      "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-      "summary": "",
-      "publishedAt": "2026-12-29T22:14:31.000Z",
-      "publisher": "Yahoo Finance",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
       }
     },
     {
@@ -502,59 +540,59 @@
         "score": 1,
         "reason": "Routine official update"
       }
-    },
-    {
-      "id": "3979d01651ea4f2d6e03bf4db0de0a08961f6f09",
-      "company": "Microsoft",
-      "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/features/ai/a-former-marine-had-an-idea-to-help-fellow-veterans-ai-helped-him-build-it",
-      "title": "Read the story titled A former Marine had an idea to help fellow veterans: AI helped him build it",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "e38a3ad2196f1022dbb630a6ec269bedf0ae16be",
-      "company": "Microsoft",
-      "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care",
-      "title": "Read the story titled Before the ambulance arrives: How AI is helping the NHS rethink patient care",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
     }
   ],
   "newItems": [
     {
-      "id": "775c520f02870df0f264c9549aa26fa16ed46aad",
+      "id": "bf98cb83908624d9f9c5f636adfcbfb382d58d42",
       "company": "Google",
       "sourceKind": "external",
       "sourceId": "external-google-major",
       "sourceLabel": "Major External News - Google",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnZfY0dadHEteGFwUTk5N1JuOV80UHpTRUdrUXduYVFJOXNHNGdQbWZxcDE3VGtxVlp0OThlYWc1MVFESzJkVHBkVWtfLUkza1FxSlBUSDYzWVB5VllqNTFVTUlsb3Q4T3JucTZiTGVCWGVMLUVhVG00QXR5M2E5Y19PWVFxT0gycnZXM01jLU5HSzcyeEhYRkFjSU8zZVc5VUxQaXlQVzNibmtZRFE?oc=5",
-      "title": "Watch Hacker steals Gemini AI code, alarming security experts",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWMtamhrSWV5TkdvcEUyTUJzS21fOFZqcEdOckJrblR0eTZpUkdwMVJ1WUhpOS1fSld2a01NUEVQZ1ExMnNSUmJDVmMzUUJiSklNREQ1cWtoU3JqTUUyMHlHYnRJSDByQzFUVm1CV3JvMGF2c29DSmdJN0tKeFozRVB1QUFNdm5UM0ZDUFRLNU1RemFvbmZPX21MY0dTbG9aMmhCZ2Q3eVQ?oc=5",
+      "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
       "summary": "",
-      "publishedAt": "2026-12-30T20:25:39.000Z",
-      "publisher": "Bloomberg",
+      "publishedAt": "2026-12-30T23:22:50.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 7,
+        "reason": "Corporate move or major external event"
+      }
+    },
+    {
+      "id": "e7b04293868b92325f6f957bc4a820cf2763026b",
+      "company": "Anthropic",
+      "sourceKind": "external",
+      "sourceId": "external-anthropic-major",
+      "sourceLabel": "Major External News - Anthropic",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
+      "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+      "summary": "",
+      "publishedAt": "2026-12-31T15:51:17.000Z",
+      "publisher": "Yahoo Finance",
+      "discoveryMethod": "feed",
+      "classification": {
+        "bucket": "critical",
+        "score": 6,
+        "reason": "Flagship model or product launch"
+      }
+    },
+    {
+      "id": "048b877adffc6df65dd7cb8d9bc5efde3a9f6278",
+      "company": "Google",
+      "sourceKind": "external",
+      "sourceId": "external-google-major",
+      "sourceLabel": "Major External News - Google",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUE1S25zY05HeXFIWVRXT0Y3RlJfempxVlJBU1dKU1duTmhVODl5QnM4SlVIMnhqSlA1bHF1WnZIOFpBc3FjanE1cjFsaWdOcjh5WlNLdXR3OFowRjRpU1NlMUlxdGtyOWRlLXhFdmZuQ0xiX092QVFpMHNiV1BsMTFFWDhJRjZSenJGb1IzN3RkVXJHT2c?oc=5",
+      "title": "Why Google's Gemini 4 security breach matters",
+      "summary": "",
+      "publishedAt": "2026-12-31T15:39:35.000Z",
+      "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
         "bucket": "critical",
@@ -563,54 +601,16 @@
       }
     },
     {
-      "id": "ea558b141bd9cc9fb88295428fe1b52afe152fef",
-      "company": "Anthropic",
-      "sourceKind": "external",
-      "sourceId": "external-anthropic-major",
-      "sourceLabel": "Major External News - Anthropic",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "summary": "",
-      "publishedAt": "2026-12-30T19:59:09.000Z",
-      "publisher": "Reuters",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "783c892eac0672595ff48fe4f7a33cc152860037",
+      "id": "1628834b5293a87e7d5b22070452547598b93e2f",
       "company": "Google",
       "sourceKind": "external",
       "sourceId": "external-google-major",
       "sourceLabel": "Major External News - Google",
       "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTlsdHZHN3RBVXZWX2VhV213b2I2QUdFbWJsQlY5eVE1WENyTjhfLXhCMmhuMlU2eEZSRHVTN3NUeEhYdWkxQmVPcW11VlltNlFyb1VwN3BzYzVCMERSZk5VS3kyclZkSDJlZmtzTGRXUFkyOF9SWkxpYWZ3U2lIR0hlejRDckxDZzdJVVBR?oc=5",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlQtQjhpU1NvUUFrWlFUN0FsdDdTMUpMbTVYVlR3QWsxdnoxbHl6LW4tNldHNDlUQXpLTXJkRUZQeDlKQkx4aktzSGtDdmI2cGg1Tk1pcG1RdnhybGFVWUZsY1RWbE1lU251NjBYemoyXzdtZVJ5M0pQT0pfdC1Tc1VfVUNXdElYZ2MxQWNickRTNmxGNjRIUzd3MGpGSTYx?oc=5",
+      "title": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
       "summary": "",
-      "publishedAt": "2026-12-30T14:28:47.000Z",
-      "publisher": "The Verge",
-      "discoveryMethod": "feed",
-      "classification": {
-        "bucket": "important",
-        "score": 4,
-        "reason": "Trusted external coverage"
-      }
-    },
-    {
-      "id": "ea38727cf39246b623f996f2ba2450de4a7565c8",
-      "company": "Google",
-      "sourceKind": "external",
-      "sourceId": "external-google-major",
-      "sourceLabel": "Major External News - Google",
-      "homepageUrl": "https://news.google.com/",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU29XRmE3b09nT3RtSjh4MGNQR1ZfSzA5ck5ZOXlEWGN5WFRXUWRmR1lMdVFPWmdDLTAtSnlTTEdHOTNEci1zam1sQWJmaGFpUkY0Q2R0R0JYOEhxeVVWZmZEdk1YSFBic3Yya09VUWZ2NGJOd005LXR5dVMzQS1sUy1OZGtoRjV3VzcyMVZwcHNZaFJERXpGcVFMWGNnLWt2UGdMZWdaRzF6LXhLemVmNXdSdEw?oc=5",
-      "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-      "summary": "",
-      "publishedAt": "2026-12-29T22:14:31.000Z",
+      "publishedAt": "2026-12-31T12:39:42.000Z",
       "publisher": "Yahoo Finance",
       "discoveryMethod": "feed",
       "classification": {
@@ -620,41 +620,22 @@
       }
     },
     {
-      "id": "3979d01651ea4f2d6e03bf4db0de0a08961f6f09",
-      "company": "Microsoft",
-      "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/features/ai/a-former-marine-had-an-idea-to-help-fellow-veterans-ai-helped-him-build-it",
-      "title": "Read the story titled A former Marine had an idea to help fellow veterans: AI helped him build it",
+      "id": "9a86a77a53122b789be05cc3e596bdcafba486a4",
+      "company": "OpenAI",
+      "sourceKind": "external",
+      "sourceId": "external-openai-major",
+      "sourceLabel": "Major External News - OpenAI",
+      "homepageUrl": "https://news.google.com/",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3IwelE4R3lJamVZRkxCcWp1UkNJZHB0YzgwWG5OZXpCSTlNcm9CZnp0dGhjUWVlazlpS0hYZDRlYzQ2RmNBQjJwTnZBRktUMHJwTE5qV08yLU9ta01DUEZFVE16TUFEeWxqTXptdjQwU2Q5b21NSlZVS0xBRDlMUmlNWXpmLWtRdFRNYkVXTDE3aU16?oc=5",
+      "title": "OpenAI’s Jalapeño Chip Is Getting Real",
       "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
+      "publishedAt": "2026-12-31T01:00:00.000Z",
+      "publisher": "The Information",
+      "discoveryMethod": "feed",
       "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
-      }
-    },
-    {
-      "id": "e38a3ad2196f1022dbb630a6ec269bedf0ae16be",
-      "company": "Microsoft",
-      "sourceKind": "official",
-      "sourceId": "microsoft-ai",
-      "sourceLabel": "Microsoft AI",
-      "homepageUrl": "https://news.microsoft.com/source/topics/ai/",
-      "url": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care",
-      "title": "Read the story titled Before the ambulance arrives: How AI is helping the NHS rethink patient care",
-      "summary": "",
-      "publishedAt": null,
-      "publisher": "",
-      "discoveryMethod": "anchor",
-      "classification": {
-        "bucket": "digest",
-        "score": 1,
-        "reason": "Routine official update"
+        "bucket": "important",
+        "score": 4,
+        "reason": "Trusted external coverage"
       }
     }
   ],

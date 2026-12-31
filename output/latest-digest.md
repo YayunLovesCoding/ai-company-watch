@@ -1,56 +1,49 @@
 # AI Company Watch
 
-Generated: Dec 30, 2026, 3:44 PM PST
+Generated: Dec 31, 2026, 12:48 PM PST
 Lookback window: 7 day(s)
 Sources checked: 12
-Items fetched: 32
+Items fetched: 35
 Items kept: 24
-New items: 6
-External items kept: 6
-Official items kept: 18
+New items: 5
+External items kept: 8
+Official items kept: 16
 
 ## Critical External News
 
-### Google - Watch Hacker steals Gemini AI code, alarming security experts
+### Google - Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners
 Source: Major External News - Google
-Publisher: Bloomberg
+Publisher: Yahoo Finance
 Published: Dec 30, 2026
+Why it matters: Corporate move or major external event
+Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWMtamhrSWV5TkdvcEUyTUJzS21fOFZqcEdOckJrblR0eTZpUkdwMVJ1WUhpOS1fSld2a01NUEVQZ1ExMnNSUmJDVmMzUUJiSklNREQ1cWtoU3JqTUUyMHlHYnRJSDByQzFUVm1CV3JvMGF2c29DSmdJN0tKeFozRVB1QUFNdm5UM0ZDUFRLNU1RemFvbmZPX21MY0dTbG9aMmhCZ2Q3eVQ?oc=5
+
+### Anthropic - Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta
+Source: Major External News - Anthropic
+Publisher: Yahoo Finance
+Published: Dec 31, 2026
+Why it matters: Flagship model or product launch
+Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5
+
+### Google - Why Google's Gemini 4 security breach matters
+Source: Major External News - Google
+Publisher: Yahoo Finance
+Published: Dec 31, 2026
 Why it matters: Safety, security, or policy update
-Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnZfY0dadHEteGFwUTk5N1JuOV80UHpTRUdrUXduYVFJOXNHNGdQbWZxcDE3VGtxVlp0OThlYWc1MVFESzJkVHBkVWtfLUkza1FxSlBUSDYzWVB5VllqNTFVTUlsb3Q4T3JucTZiTGVCWGVMLUVhVG00QXR5M2E5Y19PWVFxT0gycnZXM01jLU5HSzcyeEhYRkFjSU8zZVc5VUxQaXlQVzNibmtZRFE?oc=5
+Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUE1S25zY05HeXFIWVRXT0Y3RlJfempxVlJBU1dKU1duTmhVODl5QnM4SlVIMnhqSlA1bHF1WnZIOFpBc3FjanE1cjFsaWdOcjh5WlNLdXR3OFowRjRpU1NlMUlxdGtyOWRlLXhFdmZuQ0xiX092QVFpMHNiV1BsMTFFWDhJRjZSenJGb1IzN3RkVXJHT2c?oc=5
 
 ## Important External News
 
-### Anthropic - EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says
-Source: Major External News - Anthropic
-Publisher: Reuters
-Published: Dec 30, 2026
-Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5
-
-### Google - Google’s Gemini AI code breach is being investigated by the FBI
-Source: Major External News - Google
-Publisher: The Verge
-Published: Dec 30, 2026
-Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTlsdHZHN3RBVXZWX2VhV213b2I2QUdFbWJsQlY5eVE1WENyTjhfLXhCMmhuMlU2eEZSRHVTN3NUeEhYdWkxQmVPcW11VlltNlFyb1VwN3BzYzVCMERSZk5VS3kyclZkSDJlZmtzTGRXUFkyOF9SWkxpYWZ3U2lIR0hlejRDckxDZzdJVVBR?oc=5
-
-### Google - Google's Gemini breach: Can AI labs protect their most valuable asset?
+### Google - Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.
 Source: Major External News - Google
 Publisher: Yahoo Finance
-Published: Dec 29, 2026
+Published: Dec 31, 2026
 Why it matters: Trusted external coverage
-Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQU29XRmE3b09nT3RtSjh4MGNQR1ZfSzA5ck5ZOXlEWGN5WFRXUWRmR1lMdVFPWmdDLTAtSnlTTEdHOTNEci1zam1sQWJmaGFpUkY0Q2R0R0JYOEhxeVVWZmZEdk1YSFBic3Yya09VUWZ2NGJOd005LXR5dVMzQS1sUy1OZGtoRjV3VzcyMVZwcHNZaFJERXpGcVFMWGNnLWt2UGdMZWdaRzF6LXhLemVmNXdSdEw?oc=5
+Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlQtQjhpU1NvUUFrWlFUN0FsdDdTMUpMbTVYVlR3QWsxdnoxbHl6LW4tNldHNDlUQXpLTXJkRUZQeDlKQkx4aktzSGtDdmI2cGg1Tk1pcG1RdnhybGFVWUZsY1RWbE1lU251NjBYemoyXzdtZVJ5M0pQT0pfdC1Tc1VfVUNXdElYZ2MxQWNickRTNmxGNjRIUzd3MGpGSTYx?oc=5
 
-## Official Company Updates
-
-### Microsoft - Read the story titled A former Marine had an idea to help fellow veterans: AI helped him build it
-Source: Microsoft AI
-Published: Unknown
-Why it matters: Routine official update
-Link: https://news.microsoft.com/source/features/ai/a-former-marine-had-an-idea-to-help-fellow-veterans-ai-helped-him-build-it
-
-### Microsoft - Read the story titled Before the ambulance arrives: How AI is helping the NHS rethink patient care
-Source: Microsoft AI
-Published: Unknown
-Why it matters: Routine official update
-Link: https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care
+### OpenAI - OpenAI’s Jalapeño Chip Is Getting Real
+Source: Major External News - OpenAI
+Publisher: The Information
+Published: Dec 30, 2026
+Why it matters: Trusted external coverage
+Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3IwelE4R3lJamVZRkxCcWp1UkNJZHB0YzgwWG5OZXpCSTlNcm9CZnp0dGhjUWVlazlpS0hYZDRlYzQ2RmNBQjJwTnZBRktUMHJwTE5qV08yLU9ta01DUEZFVE16TUFEeWxqTXptdjQwU2Q5b21NSlZVS0xBRDlMUmlNWXpmLWtRdFRNYkVXTDE3aU16?oc=5
